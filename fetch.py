@@ -145,7 +145,7 @@ def conv_player(p):
             "super": [t.get("name") for t in p.get("troops", []) if t.get("superTroopIsActive")],
             "ach": {}, "eqAll": [], "achAll": p.get("achievements", []),
             "labels": [l.get("name") for l in p.get("labels", [])],
-            "legend": ls, "fetched": datetime.now(timezone.utc).isoformat()}
+            "legend": ls}
 
 def main():
     if not TOKEN:
@@ -209,9 +209,18 @@ def main():
              "trophies": m["trophies"], "donations": m["donations"],
              "received": m["received"], "rank": m["rank"],
              "capitalContributions": m["capitalContributions"]} for m in clan["memberList"]]
-    history.append({"ts": now, "clanTag": TAG, "clanName": clan["name"],
-                    "memberCount": clan["memberCount"], "points": clan["points"],
-                    "members_snapshot": snap})
+    # Snapshot riwayat maksimal 1x per jam (biar repo hemat & grafik tren tetap jalan)
+    hist_due = True
+    if history:
+        try:
+            last = datetime.fromisoformat(str(history[-1].get("ts")).replace("Z", "+00:00"))
+            hist_due = (datetime.now(timezone.utc) - last).total_seconds() >= 55 * 60
+        except Exception:
+            hist_due = True
+    if hist_due:
+        history.append({"ts": now, "clanTag": TAG, "clanName": clan["name"],
+                        "memberCount": clan["memberCount"], "points": clan["points"],
+                        "members_snapshot": snap})
     history = history[-200:]
     weekly_top = [[m["name"], m["donations"]] for m in
                   sorted(clan["memberList"], key=lambda x: -x["donations"]) if m["donations"] > 0][:10]
@@ -229,17 +238,33 @@ def main():
                      "minWarsPromote": 2, "strikeWarn": 2, "strikeKick": 4, "strikeWars": 10,
                      "strikeRaids": 4, "gamesCap": 4000, "gamesMin": 500},
             "activity": {TAG: [0] * 24}}
-    json.dump(data, open("data.json", "w"), ensure_ascii=False, indent=1)
-
     players = {}
     for m in clan["memberList"]:
         p = api(f"/players/{enc(m['tag'])}")
         if p: players[m["tag"]] = conv_player(p)
-    json.dump({"generated": now, "players": players},
-              open("players.json", "w"), ensure_ascii=False, indent=1)
+    players_wrap = {"generated": now, "players": players}
+
+    # Hemat repo: kalau tidak ada perubahan material (abaikan stempel waktu
+    # 'generated'/'fetched'), file TIDAK ditulis ulang -> tidak ada commit baru
+    # -> GitHub Pages tidak perlu publish ulang.
+    def canon(o):
+        if isinstance(o, dict):
+            return {k: canon(v) for k, v in o.items() if k not in ("generated", "fetched")}
+        if isinstance(o, list):
+            return [canon(v) for v in o]
+        return o
+    old_players = {}
+    if os.path.exists("players.json"):
+        try: old_players = json.load(open("players.json"))
+        except Exception: old_players = {}
+    if old and canon(data) == canon(old) and canon(players_wrap) == canon(old_players):
+        print("Tidak ada perubahan material — file tidak ditulis ulang.")
+        return
+
+    json.dump(data, open("data.json", "w"), ensure_ascii=False, indent=1)
+    json.dump(players_wrap, open("players.json", "w"), ensure_ascii=False, indent=1)
     print(f"OK: {clan['name']} anggota={clan['memberCount']} war={war['state'] if war else '-'} "
           f"pemain={len(players)} warlog={len(warlog)}")
 
 if __name__ == "__main__":
     main()
-                              
