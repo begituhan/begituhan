@@ -6,7 +6,7 @@
   try {
     if (typeof location === 'undefined' || !location.hostname) return;   // file:// atau pengujian: biarkan
     if (OFFICIAL_HOSTS.indexOf(location.hostname) !== -1) return;
-    document.documentElement.innerHTML = '<body style="margin:0;display:grid;place-items:center;min-height:100vh;background:#0e0c16;color:#eee;font-family:sans-serif;text-align:center;padding:24px"><div><h2>Salinan tidak resmi</h2><p>Halaman ini bukan dari situs resmi Cunyuk of War.<br>Buka <a style="color:#f2b93b" href="https://cykside.github.io/coc-web/">situs resmi</a>.</p></div></body>';
+    document.documentElement.innerHTML = '<body style="margin:0;display:grid;place-items:center;min-height:100vh;background:#0e0c16;color:#eee;font-family:sans-serif;text-align:center;padding:24px"><div><h2>Salinan tidak resmi</h2><p>Halaman ini bukan dari situs resmi BIG COMBAT.<br>Buka <a style="color:#f2b93b" href="https://begituhan.github.io/begituhan/">situs resmi</a>.</p></div></body>';
     throw new Error('domain tidak resmi');
   } catch (e) { if (e && e.message === 'domain tidak resmi') throw e; }
 })();
