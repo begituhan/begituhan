@@ -891,10 +891,8 @@
       <details class="upp-opt"${BKNAME ? ' open' : ''}><summary>Opsi: nama pemain</summary><input id="bkName" type="text" maxlength="40" value="${esc(BKNAME)}" placeholder="Nama pemain (opsional)" aria-label="Nama pemain" style="width:100%;box-sizing:border-box;margin-top:8px"></details>
       <div class="small">Simpan cadangan menyimpan semua pemain yang ditandai jadi satu berkas di HP, tanpa internet.</div>`;
   }
-  // Dashboard Clan berbayar dijual lewat chat Facebook (belum dirilis di Play Store).
-  const FB_URL = 'https://www.facebook.com/share/1HRtGsSXst/';
-  const fbBtn = '<a class="fbbtn" href="' + FB_URL + '" target="_blank" rel="noopener noreferrer">Pesan lewat Facebook</a>';
-  const freeBox = () => `<div class="freebox"><b>Gratis</b><span>Tab Desa gratis dan jalan offline. Dashboard Clan lengkap berbayar.</span><a class="fbbtn" href="${FB_URL}" target="_blank" rel="noopener noreferrer" aria-label="Pesan lewat Facebook">Pesan di FB</a></div>`;
+  const fbBtn = '';
+  const freeBox = () => `<div class="freebox"><b>Gratis</b><span>Tab Desa gratis dan jalan offline. Dashboard Clan lengkap berbayar.</span></div>`;
   const guideVillage = open => !open ? '' : `<div class="vguide"><b class="vg-t">Cara pakai (3 langkah)</b>
     <ol class="planlist">
       <li><b>Di game:</b> buka Pengaturan, lalu Pengaturan lainnya, lalu <b>Ekspor data desa</b>. Salin teks hasilnya.</li>
@@ -904,7 +902,7 @@
     <div class="small">Data desa hanya disimpan di HP ini dan tidak dikirim ke server. Mengimpor ulang pemain yang sama menggantikan data lamanya.</div></div>`;
   const homeGuide = () => `<div class="plans">
       <div class="plan plan-free"><b>Gratis</b><span>Tab <b>Desa</b>: impor data desa, timer upgrade, notifikasi saat selesai, dan ekspor. Jalan offline di HP.</span></div>
-      <div class="plan plan-paid"><b>Berbayar</b><span>Dashboard Clan lengkap (war, CWL, donasi, anggota, Capital Raid, notifikasi klan) dan semua alat lain di daftar ini. Dipesan lewat chat Facebook, belum ada di Play Store.</span>${fbBtn}</div>
+      <div class="plan plan-paid"><b>Berbayar</b><span>Dashboard Clan lengkap (war, CWL, donasi, anggota, Capital Raid, notifikasi klan) dan semua alat lain di daftar ini. </span>${fbBtn}</div>
     </div>
     <details class="pfold" open><summary>Baru pakai Alat? Mulai dari sini</summary>
     <ol class="planlist">
@@ -915,8 +913,8 @@
   function buildIcs(list) {
     const z = t => new Date(t).toISOString().replace(/[-:]/g, '').replace(/\.\d{3}/, '');
     const ic = x => String(x).replace(/[\\;,]/g, '\\$&').replace(/\n/g, '\\n');
-    const L = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//cunyuk-of-war//upgrade//ID', 'CALSCALE:GREGORIAN'];
-    list.forEach(u => L.push('BEGIN:VEVENT', 'UID:' + u.key.replace(/[^A-Za-z0-9|]/g, '') + '@cunyuk-of-war', 'DTSTAMP:' + z(Date.now()), 'DTSTART:' + z(u.at), 'DTEND:' + z(u.at + 600000),
+    const L = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//big-combat//upgrade//ID', 'CALSCALE:GREGORIAN'];
+    list.forEach(u => L.push('BEGIN:VEVENT', 'UID:' + u.key.replace(/[^A-Za-z0-9|]/g, '') + '@big-combat', 'DTSTAMP:' + z(Date.now()), 'DTSTART:' + z(u.at), 'DTEND:' + z(u.at + 600000),
       'SUMMARY:' + ic((u.title || 'Upgrade selesai') + ': ' + u.who + ' - ' + u.label), 'BEGIN:VALARM', 'TRIGGER:PT0S', 'ACTION:DISPLAY', 'DESCRIPTION:' + ic(u.label), 'END:VALARM', 'END:VEVENT'));
     L.push('END:VCALENDAR'); return L.join('\r\n') + '\r\n';
   }
@@ -2038,7 +2036,7 @@
       else if (a === 'vview') { try { window.AndroidBridge.setFeedView(act.dataset.v, !!act.checked); } catch (er) { /* abaikan */ } render(); return; }
       else if (a === 'vtest') { testNotif().then(m => { VMSG = m; render(); }); return; }
       else if (a === 'vnotif') { unlockAudio(); if (typeof Notification !== 'undefined') Notification.requestPermission().then(p => { scheduleNotifs(); if (p === 'granted') testNotif().then(m => { VMSG = m; render(); }); else render(); }); return; }
-      else if (a === 'vexp') { try { localStorage.setItem(LASTEXP, String(Date.now())); } catch (er) { /* abaikan */ } download(`cadangan-cunyuk-${new Date().toISOString().slice(0, 10)}.json`, JSON.stringify(buildExport(), null, 2), 'application/json'); const nn = exportKeys().filter(x => !pname(x)); VMSG = nn.length ? `Berkas diekspor. Nama belum ada untuk ${nn.map(x => '#' + x).join(', ')}. Isi kolom Nama pemain saat impor agar ikut tersimpan di berkas.` : ''; }
+      else if (a === 'vexp') { try { localStorage.setItem(LASTEXP, String(Date.now())); } catch (er) { /* abaikan */ } download(`cadangan-bigcombat-${new Date().toISOString().slice(0, 10)}.json`, JSON.stringify(buildExport(), null, 2), 'application/json'); const nn = exportKeys().filter(x => !pname(x)); VMSG = nn.length ? `Berkas diekspor. Nama belum ada untuk ${nn.map(x => '#' + x).join(', ')}. Isi kolom Nama pemain saat impor agar ikut tersimpan di berkas.` : ''; }
       else if (a === 'vmenu') { VMENU = !VMENU; }
       else if (a === 'vleg') { LEG = !LEG; }
       else if (a === 'vguide') { GUIDE = !GUIDE; }
