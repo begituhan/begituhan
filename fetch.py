@@ -4,8 +4,8 @@ Jalan di GitHub Actions. Token dibaca dari env COC_TOKEN (GitHub Secret).
 Semua request lewat proxy RoyaleAPI (cocproxy.royaleapi.dev) karena API key
 Supercell dikunci IP; IP proxy yang di-whitelist saat bikin key: 45.79.218.79
 Hanya pakai library standar Python."""
-import json, os, sys, urllib.request, urllib.error
-from datetime import datetime, timezone
+import hashlib, json, os, re, sys, urllib.request, urllib.error
+from datetime import datetime, timedelta, timezone
 from urllib.parse import quote
 
 TAG = "#LJVCL2R2"
@@ -116,6 +116,78 @@ def conv_raids(rs, want_current=True):
            for it in items]
     return curd, log
 
+# ===== Pengingat war belum serang -> notifications.json =====
+# Aplikasi (FeedService) membaca notifications.json dari situs ini dan
+# menampilkan item baru sebagai notifikasi Android. Item pengingat dibuat
+# sekali per tahap sisa waktu (6 jam / 2 jam / 1 jam sebelum war berakhir),
+# id-nya deterministik dari waktu akhir war + tahap, jadi tidak dobel
+# walau fetcher jalan berkali-kali.
+AMBANG_INGAT = [3600, 2 * 3600, 6 * 3600]  # detik, urut kecil -> besar
+
+def parse_api_dt(s):
+    if not s: return None
+    m = re.match(r"^(\d{4})(\d{2})(\d{2})T(\d{2})(\d{2})(\d{2})", str(s))
+    if m:
+        y, mo, d, h, mi, se = map(int, m.groups())
+        return datetime(y, mo, d, h, mi, se, tzinfo=timezone.utc)
+    try:
+        return datetime.fromisoformat(str(s).replace("Z", "+00:00"))
+    except Exception:
+        return None
+
+def fmt_sisa(sec):
+    h = int(sec // 3600); mnt = int((sec % 3600) // 60)
+    return f"{h}j {mnt:02d}m" if h else f"{mnt} menit"
+
+def war_reminder(w, is_cwl, now_dt):
+    """Satu item pengingat (atau None) untuk war yang sedang berjalan."""
+    if not w or w.get("state") != "inWar": return None
+    end = parse_api_dt(w.get("end"))
+    if not end: return None
+    sisa = (end - now_dt).total_seconds()
+    if sisa <= 0: return None
+    ambang = next((a for a in AMBANG_INGAT if sisa <= a), None)
+    if ambang is None: return None
+    per = w.get("perMember") or 2
+    idle = []
+    for m in (w.get("us") or {}).get("members") or []:
+        used = len(m.get("attacks") or [])
+        if used < per: idle.append((m.get("name") or "?", used, per))
+    if not idle: return None
+    nama = ", ".join(f"{n} ({u}/{p})" for n, u, p in idle[:10])
+    if len(idle) > 10: nama += f", +{len(idle) - 10} lagi"
+    them = (w.get("them") or {}).get("name") or "lawan"
+    jenis = "CWL" if is_cwl else "War"
+    iid = hashlib.sha1(f"{TAG}|{w.get('end')}|{ambang}|{jenis}".encode()).hexdigest()[:12]
+    return {"id": iid, "ts": int(now_dt.timestamp() * 1000), "kind": "war_start",
+            "title": f"⏰ Pengingat {jenis} — BIG COMBAT",
+            "body": f"Sisa {fmt_sisa(sisa)} vs {them}. Belum serang tuntas ({len(idle)}): {nama}",
+            "clan": TAG, "view": "war"}
+
+def update_notifications(new_items, now_dt):
+    """Gabung item baru ke notifications.json. Hanya item milik BIG COMBAT
+    yang disimpan (item klan lain dari versi lama dibuang). File hanya
+    ditulis kalau isinya berubah, supaya tidak ada commit percuma."""
+    path = "notifications.json"
+    old_items = []
+    if os.path.exists(path):
+        try: old_items = json.load(open(path)).get("items", [])
+        except Exception: old_items = []
+    items = [it for it in old_items if it.get("clan") == TAG]
+    have = {it.get("id") for it in items}
+    added = 0
+    for it in new_items:
+        if it and it.get("id") not in have:
+            items.append(it); have.add(it.get("id")); added += 1
+    batas = int((now_dt - timedelta(days=7)).timestamp() * 1000)
+    items = [it for it in items if (it.get("ts") or 0) >= batas]
+    items.sort(key=lambda it: -(it.get("ts") or 0))
+    items = items[:300]
+    if items != old_items:
+        json.dump({"updated": now_dt.isoformat(), "items": items},
+                  open(path, "w"), ensure_ascii=False, indent=1)
+    return added
+
 def conv_player(p):
     heroes, bbheroes = [], []
     for it in p.get("heroes", []):
@@ -185,6 +257,17 @@ def main():
                     "clans": [{"tag": c.get("tag"), "name": c.get("name"), "level": c.get("clanLevel")}
                               for c in lg.get("clans", [])],
                     "rounds": rounds})
+
+    # Pengingat war/CWL belum serang -> notifications.json.
+    # Sengaja SEBELUM cek "tidak ada perubahan material" di bawah: pengingat
+    # ini tergantung waktu berjalan, bukan perubahan data, dan commit-nya
+    # ditangani langkah git di workflow walau data.json tidak berubah.
+    now_dt = datetime.now(timezone.utc)
+    calon = [war_reminder(war, False, now_dt)]
+    for cw in (cwl.get("wars") or {}).values():
+        calon.append(war_reminder(cw, True, now_dt))
+    n_ing = update_notifications(calon, now_dt)
+    if n_ing: print(f"Pengingat war baru: {n_ing} item ditambahkan ke notifications.json")
 
     # Riwayat + perubahan (JOIN/LEFT/DON) dari snapshot sebelumnya
     history = old.get("history", []) if isinstance(old.get("history"), list) else []
