@@ -2,7 +2,7 @@
 // Pencegah ringan terhadap salinan yang di-host di domain lain. Bukan proteksi mutlak: JavaScript di sisi klien selalu bisa dibaca dan diubah.
 // Tambahkan domain sendiri (mis. domain kustom) ke OFFICIAL_HOSTS.
 (function () {
-  const OFFICIAL_HOSTS = ['cykside.github.io', 'appassets.androidplatform.net', 'localhost', '127.0.0.1'];
+  const OFFICIAL_HOSTS = ['begituhan.github.io', 'cykside.github.io', 'appassets.androidplatform.net', 'localhost', '127.0.0.1'];
   try {
     if (typeof location === 'undefined' || !location.hostname) return;   // file:// atau pengujian: biarkan
     if (OFFICIAL_HOSTS.indexOf(location.hostname) !== -1) return;
