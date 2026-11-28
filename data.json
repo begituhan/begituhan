@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T22:39:42.303839+00:00",
+ "generated": "2026-11-28T23:24:44.287480+00:00",
  "clans": {
   "#LJVCL2R2": {
    "tag": "#LJVCL2R2",
@@ -209,7 +209,7 @@
      "role": "member",
      "th": 17,
      "trophies": 570,
-     "donations": 69,
+     "donations": 129,
      "received": 0,
      "rank": 15,
      "capitalContributions": 0,
@@ -223,7 +223,7 @@
      "th": 15,
      "trophies": 59,
      "donations": 555,
-     "received": 2452,
+     "received": 2482,
      "rank": 16,
      "capitalContributions": 0,
      "league": "Unranked",
@@ -262,7 +262,7 @@
      "th": 16,
      "trophies": 80,
      "donations": 249,
-     "received": 1475,
+     "received": 1505,
      "rank": 19,
      "capitalContributions": 0,
      "league": "Unranked",
@@ -625,7 +625,7 @@
  "wars": {
   "#LJVCL2R2": {
    "state": "inWar",
-   "fetched": "2026-11-28T22:39:42.303839+00:00",
+   "fetched": "2026-11-28T23:24:44.287480+00:00",
    "size": 35,
    "perMember": 2,
    "prepStart": "20261127T095845.000Z",
@@ -808,7 +808,7 @@
       "name": "M R A",
       "th": 15,
       "pos": 15,
-      "defended": 0,
+      "defended": 1,
       "attacks": [
        {
         "stars": 3,
@@ -827,7 +827,7 @@
       "name": "Lemon",
       "th": 14,
       "pos": 16,
-      "defended": 0,
+      "defended": 1,
       "attacks": [
        {
         "stars": 3,
@@ -1103,9 +1103,9 @@
     "tag": "#2JVQRJR2U",
     "name": "EMPIRE KNIGHTS",
     "level": 15,
-    "stars": 49,
-    "pct": 49.714287,
-    "attacks": 18,
+    "stars": 55,
+    "pct": 55.42857,
+    "attacks": 20,
     "badge": "https://api-assets.clashofclans.com/badges/200/ljaGVQ1T3avwmT2GTkwf2hLCywDIsKioVi5_nraLEoQ.png",
     "members": [
      {
@@ -1313,7 +1313,18 @@
       "th": 16,
       "pos": 19,
       "defended": 1,
-      "attacks": []
+      "attacks": [
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 50
+       },
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 51
+       }
+      ]
      },
      {
       "tag": "#G2GVJJRGQ",
@@ -3593,6 +3604,10 @@
     {
      "ts": "2026-11-28T22:39:42.303839+00:00",
      "text": "LEFT: APIN (LY2YVR0UJ)"
+    },
+    {
+     "ts": "2026-11-28T23:24:44.287480+00:00",
+     "text": "DON: Rizkal 43 69 -> 129 (+60)"
     }
    ],
    "warlogTried": true
