@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T21:07:35.050669+00:00",
+ "generated": "2026-11-28T21:54:53.737291+00:00",
  "clans": {
   "#LJVCL2R2": {
    "tag": "#LJVCL2R2",
@@ -53,8 +53,8 @@
      "role": "admin",
      "th": 19,
      "trophies": 441,
-     "donations": 2703,
-     "received": 5575,
+     "donations": 2761,
+     "received": 5688,
      "rank": 3,
      "capitalContributions": 0,
      "league": "Unranked",
@@ -235,8 +235,8 @@
      "role": "member",
      "th": 17,
      "trophies": 0,
-     "donations": 0,
-     "received": 0,
+     "donations": 66,
+     "received": 58,
      "rank": 17,
      "capitalContributions": 0,
      "league": "Unranked",
@@ -352,7 +352,7 @@
      "role": "admin",
      "th": 14,
      "trophies": 541,
-     "donations": 6868,
+     "donations": 6925,
      "received": 2532,
      "rank": 26,
      "capitalContributions": 0,
@@ -482,7 +482,7 @@
      "role": "coLeader",
      "th": 13,
      "trophies": 323,
-     "donations": 1173,
+     "donations": 1230,
      "received": 3576,
      "rank": 36,
      "capitalContributions": 0,
@@ -613,7 +613,7 @@
      "th": 11,
      "trophies": 0,
      "donations": 24,
-     "received": 351,
+     "received": 418,
      "rank": 46,
      "capitalContributions": 0,
      "league": "Unranked",
@@ -638,7 +638,7 @@
  "wars": {
   "#LJVCL2R2": {
    "state": "inWar",
-   "fetched": "2026-11-28T21:07:35.050669+00:00",
+   "fetched": "2026-11-28T21:54:53.737291+00:00",
    "size": 35,
    "perMember": 2,
    "prepStart": "20261127T095845.000Z",
@@ -648,9 +648,9 @@
     "tag": "#LJVCL2R2",
     "name": "BIG COMBAT",
     "level": 17,
-    "stars": 58,
-    "pct": 56.485714,
-    "attacks": 24,
+    "stars": 61,
+    "pct": 59.342857,
+    "attacks": 25,
     "badge": "https://api-assets.clashofclans.com/badges/200/rFuAMjgD5EDpj56_YzG1_ag3VBhNesN8wCh6ZstfE7Y.png",
     "members": [
      {
@@ -678,6 +678,11 @@
         "stars": 3,
         "pct": 100,
         "order": 25
+       },
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 43
        }
       ]
      },
@@ -770,7 +775,7 @@
       "name": "R-1Az",
       "th": 15,
       "pos": 12,
-      "defended": 0,
+      "defended": 1,
       "attacks": [
        {
         "stars": 3,
@@ -1079,9 +1084,9 @@
     "tag": "#2JVQRJR2U",
     "name": "EMPIRE KNIGHTS",
     "level": 15,
-    "stars": 46,
-    "pct": 46.857143,
-    "attacks": 17,
+    "stars": 49,
+    "pct": 49.714287,
+    "attacks": 18,
     "badge": "https://api-assets.clashofclans.com/badges/200/ljaGVQ1T3avwmT2GTkwf2hLCywDIsKioVi5_nraLEoQ.png",
     "members": [
      {
@@ -1143,7 +1148,7 @@
       "name": "Ayu",
       "th": 17,
       "pos": 5,
-      "defended": 0,
+      "defended": 1,
       "attacks": [
        {
         "stars": 3,
@@ -1219,6 +1224,11 @@
         "stars": 3,
         "pct": 100,
         "order": 22
+       },
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 42
        }
       ]
      },
@@ -1469,8 +1479,8 @@
    "end": "20261130T070000.000Z",
    "totalLoot": null,
    "raidsCompleted": 6,
-   "totalAttacks": 102,
-   "districtsDestroyed": 34,
+   "totalAttacks": 106,
+   "districtsDestroyed": 35,
    "members": [
     {
      "tag": "#GRJ2R2CQJ",
@@ -1531,9 +1541,9 @@
     {
      "tag": "#9UCPCYGR2",
      "name": "DamSatoru",
-     "attacks": 2,
+     "attacks": 6,
      "limit": 6,
-     "looted": 4649
+     "looted": 13804
     },
     {
      "tag": "#R8RGYVYG9",
@@ -3383,9 +3393,9 @@
      {
       "tag": "#9UCPCYGR2",
       "name": "DamSatoru",
-      "attacks": 2,
+      "attacks": 6,
       "limit": 6,
-      "looted": 4649
+      "looted": 13804
      },
      {
       "tag": "#R8RGYVYG9",
@@ -3497,7 +3507,7 @@
     ],
     [
      "Lemon",
-     6868
+     6925
     ],
     [
      "Andy Af",
@@ -3509,7 +3519,7 @@
     ],
     [
      "DamSatoru",
-     2703
+     2761
     ],
     [
      "Sudi Yampit 劉家揚",
@@ -3529,13 +3539,29 @@
     ],
     [
      "IZAMLORD",
-     1173
+     1230
     ]
    ],
    "changes": [
     {
      "ts": "2026-11-28T20:47:36.880347+00:00",
      "text": "LEFT: Bamian (P0UG9Y988)"
+    },
+    {
+     "ts": "2026-11-28T21:54:53.737291+00:00",
+     "text": "DON: DamSatoru 2703 -> 2761 (+58)"
+    },
+    {
+     "ts": "2026-11-28T21:54:53.737291+00:00",
+     "text": "DON: APIN 0 -> 66 (+66)"
+    },
+    {
+     "ts": "2026-11-28T21:54:53.737291+00:00",
+     "text": "DON: Lemon 6868 -> 6925 (+57)"
+    },
+    {
+     "ts": "2026-11-28T21:54:53.737291+00:00",
+     "text": "DON: IZAMLORD 1173 -> 1230 (+57)"
     }
    ],
    "warlogTried": true
