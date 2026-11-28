@@ -275,11 +275,13 @@
   // ---------- Dialog ----------
   const ST = { tab: 'card', kind: 'war', pal: 'teal', txt: 'war', tag: true, token: 0 };
   try { const p = localStorage.getItem('cow_share_pal'); if (p && PAL[p]) ST.pal = p; } catch (e) { /* abaikan */ }
-  let dlg = null, canvas = null, iconImg;
+  let dlg = null, canvas = null, iconImg, ovl = null;
 
   const CSS = `
-.cow-share{width:min(94vw,540px);max-height:92dvh;padding:0;border:1px solid var(--line);border-radius:20px;background:var(--surface);color:var(--text);overflow:auto}
-.cow-share::backdrop{background:rgba(0,0,0,.6)}
+.cow-share-wrap{position:fixed;inset:0;z-index:2147483000;display:flex;align-items:center;justify-content:center}
+.cow-share-wrap[hidden]{display:none}
+.cow-share-backdrop{position:absolute;inset:0;background:rgba(0,0,0,.6)}
+.cow-share{position:relative;width:min(94vw,540px);max-height:92vh;max-height:92dvh;padding:0;border:1px solid var(--line);border-radius:20px;background:var(--surface);color:var(--text);overflow:auto}
 .cow-share .cs-in{padding:16px}
 .cow-share .cs-top{display:flex;align-items:center;gap:10px;margin-bottom:12px}
 .cow-share .cs-top h3{margin:0;flex:1;font-size:1.05rem}
@@ -300,19 +302,22 @@
 
   const seg = (g, cur, opts) => `<div class="seg" role="group">${opts.map(([v, l]) => `<button type="button" data-cs="${g}:${v}" aria-pressed="${String(cur) === String(v)}">${esc(l)}</button>`).join('')}</div>`;
 
+  function closeDlg() { if (ovl) ovl.hidden = true; ST.token++; }
   function build() {
     if (dlg) return dlg;
     injectCss();
-    dlg = document.createElement('dialog'); dlg.id = 'cowShareDlg'; dlg.className = 'cow-share'; dlg.setAttribute('aria-label', L('Kartu & pengumuman', 'Cards & announcements'));
+    ovl = document.createElement('div'); ovl.className = 'cow-share-wrap'; ovl.hidden = true;
+    const bd = document.createElement('div'); bd.className = 'cow-share-backdrop'; bd.addEventListener('click', closeDlg);
+    dlg = document.createElement('div'); dlg.id = 'cowShareDlg'; dlg.className = 'cow-share'; dlg.setAttribute('role', 'dialog'); dlg.setAttribute('aria-label', L('Kartu & pengumuman', 'Cards & announcements'));
     dlg.addEventListener('click', e => {
-      if (e.target === dlg) { dlg.close(); return; }
       const b = e.target.closest('button[data-cs]'); if (b) { const [g, v] = b.dataset.cs.split(':'); onSeg(g, v); return; }
-      if (e.target.closest('.cs-x')) { dlg.close(); return; }
+      if (e.target.closest('.cs-x')) { closeDlg(); return; }
       const a = e.target.closest('[data-act]'); if (a) act(a.dataset.act, a);
     });
     dlg.addEventListener('change', e => { if (e.target.id === 'csTag') { ST.tag = e.target.checked; fillText(); } });
-    dlg.addEventListener('close', () => { ST.token++; });
-    document.body.appendChild(dlg);
+    document.addEventListener('keydown', e => { if (e.key === 'Escape' && ovl && !ovl.hidden) closeDlg(); });
+    ovl.appendChild(bd); ovl.appendChild(dlg);
+    document.body.appendChild(ovl);
     return dlg;
   }
   function onSeg(g, v) {
@@ -391,7 +396,7 @@
     if (mode === 'join') { ST.tab = 'text'; ST.txt = 'join'; } else if (mode === 'text') ST.tab = 'text'; else if (mode === 'war' || mode === 'card') ST.tab = 'card';
     if (ST.tab === 'card' && !(hasWar(currentWar(clanKey())) || cwlOf(clanKey()))) ST.tab = 'text';   // tanpa war/CWL, langsung ke tab Teks
     render();
-    if (!dlg.open) { try { dlg.showModal(); } catch (e) { dlg.setAttribute('open', ''); } }
+    if (ovl) ovl.hidden = false;
   }
 
   // ---------- Tombol masuk ----------
@@ -404,7 +409,7 @@
   }
   document.addEventListener('click', e => { const b = e.target.closest('[data-cow-share]'); if (b) { e.preventDefault(); open(b.dataset.cowShare); } });
   ['warBox', 'heroWar', 'joinBox'].forEach(id => { const el = $(id); if (el) new MutationObserver(inject).observe(el, { childList: true }); });
-  const sel = $('clanSelect'); if (sel) sel.addEventListener('change', () => { if (dlg && dlg.open) render(); });
+  const sel = $('clanSelect'); if (sel) sel.addEventListener('change', () => { if (dlg && ovl && !ovl.hidden) render(); });
   inject();
 
   window.cowShare = { open, textWar, textRemind, textCwl, textJoin, verdict, outcome, memberStats, ranked, setLang: l => { GEN = l; } };
