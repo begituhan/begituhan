@@ -24,7 +24,6 @@ jobs:
         run: |
           git config user.name "bigcombat-bot"
           git config user.email "bot@users.noreply.github.com"
-          git add data.json players.json
+          git add data.json players.json notifications.json
           git diff --cached --quiet || git commit -m "Update data BIG COMBAT"
           git push
-          
