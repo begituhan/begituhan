@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T02:38:24.396417+00:00",
+ "generated": "2026-11-29T03:39:09.385556+00:00",
  "players": {
   "#LYP2VCU28": {
    "tag": "#LYP2VCU28",
@@ -13808,10 +13808,10 @@
     {
      "name": "Unbreakable",
      "stars": 1,
-     "value": 188,
+     "value": 189,
      "target": 250,
      "info": "Successfully defend against 250 attacks",
-     "completionInfo": "Total defenses won: 188",
+     "completionInfo": "Total defenses won: 189",
      "village": "home"
     },
     {
@@ -14774,10 +14774,10 @@
     {
      "name": "Nice and Tidy",
      "stars": 3,
-     "value": 7337,
+     "value": 7339,
      "target": 500,
      "info": "Remove 500 obstacles (trees, rocks, bushes)",
-     "completionInfo": "Total obstacles removed: 7337",
+     "completionInfo": "Total obstacles removed: 7339",
      "village": "home"
     },
     {
@@ -18487,14 +18487,14 @@
      "m": 115,
      "eq": [
       [
-       "Healer Puppet",
-       17,
-       18
-      ],
-      [
        "Giant Arrow",
        18,
        18
+      ],
+      [
+       "Action Figure",
+       17,
+       27
       ]
      ]
     },
@@ -26311,7 +26311,7 @@
    "th": 14,
    "thWeapon": 1,
    "xp": 156,
-   "trophies": 29,
+   "trophies": 56,
    "best": 2514,
    "warStars": 626,
    "atkWins": 0,
@@ -27368,9 +27368,9 @@
        18
       ],
       [
-       "Fireball",
-       18,
-       27
+       "Eternal Tome",
+       15,
+       18
       ]
      ]
     },
@@ -27774,19 +27774,19 @@
     {
      "name": "Gold Grab",
      "stars": 3,
-     "value": 885803402,
+     "value": 885909914,
      "target": 100000000,
      "info": "Steal 100000000 Gold",
-     "completionInfo": "Total Gold looted: 885803402",
+     "completionInfo": "Total Gold looted: 885909914",
      "village": "home"
     },
     {
      "name": "Elixir Escapade",
      "stars": 3,
-     "value": 904011543,
+     "value": 904123143,
      "target": 100000000,
      "info": "Steal 100000000 elixir",
-     "completionInfo": "Total Elixir looted: 904011543",
+     "completionInfo": "Total Elixir looted: 904123143",
      "village": "home"
     },
     {
@@ -27873,10 +27873,10 @@
     {
      "name": "Heroic Heist",
      "stars": 3,
-     "value": 8062737,
+     "value": 8062987,
      "target": 1000000,
      "info": "Steal 1000000 Dark Elixir",
-     "completionInfo": "Total Dark Elixir looted: 8062737",
+     "completionInfo": "Total Dark Elixir looted: 8062987",
      "village": "home"
     },
     {
@@ -30635,10 +30635,10 @@
     {
      "name": "Nice and Tidy",
      "stars": 3,
-     "value": 8430,
+     "value": 8432,
      "target": 500,
      "info": "Remove 500 obstacles (trees, rocks, bushes)",
-     "completionInfo": "Total obstacles removed: 8430",
+     "completionInfo": "Total obstacles removed: 8432",
      "village": "home"
     },
     {
@@ -43685,7 +43685,7 @@
     },
     {
      "n": "Minion Prince",
-     "l": 8,
+     "l": 9,
      "m": 100,
      "eq": [
       [
