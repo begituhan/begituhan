@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T23:24:44.287480+00:00",
+ "generated": "2026-11-29T00:13:38.637486+00:00",
  "players": {
   "#LYP2VCU28": {
    "tag": "#LYP2VCU28",
@@ -15263,7 +15263,7 @@
     "level": 17
    },
    "bbHall": 10,
-   "bbTrophies": 3508,
+   "bbTrophies": 3486,
    "bbBest": 3677,
    "heroes": [
     {
@@ -16084,10 +16084,10 @@
     {
      "name": "Un-Build It",
      "stars": 2,
-     "value": 1197,
+     "value": 1201,
      "target": 2000,
      "info": "Destroy 2000 Builder Halls in Builder Battles",
-     "completionInfo": "Total Builder Halls destroyed: 1197",
+     "completionInfo": "Total Builder Halls destroyed: 1201",
      "village": "builderBase"
     },
     {
@@ -20507,7 +20507,7 @@
    "name": "Mrc",
    "th": 13,
    "thWeapon": 1,
-   "xp": 143,
+   "xp": 144,
    "trophies": 279,
    "best": 5000,
    "warStars": 511,
@@ -20833,6 +20833,11 @@
      "n": "Super Minion",
      "l": 1,
      "m": 12
+    },
+    {
+     "n": "Apprentice Warden",
+     "l": 1,
+     "m": 4
     },
     {
      "n": "Super Hog Rider",
@@ -40176,7 +40181,7 @@
    "heroes": [
     {
      "n": "Barbarian King",
-     "l": 58,
+     "l": 59,
      "m": 115,
      "eq": [
       [
@@ -40862,10 +40867,10 @@
     {
      "name": "Well Seasoned",
      "stars": 2,
-     "value": 47350,
+     "value": 47500,
      "target": 50000,
      "info": "Earn 50000 points in Season Challenges",
-     "completionInfo": "Total Season Challenges points: 47350",
+     "completionInfo": "Total Season Challenges points: 47500",
      "village": "home"
     },
     {
