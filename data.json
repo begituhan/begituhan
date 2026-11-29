@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T15:22:57.580436+00:00",
+ "generated": "2026-11-29T16:17:19.847766+00:00",
  "clans": {
   "#LJVCL2R2": {
    "tag": "#LJVCL2R2",
@@ -104,8 +104,8 @@
      "name": "天堂YMIR",
      "role": "admin",
      "th": 18,
-     "trophies": 699,
-     "donations": 1763,
+     "trophies": 722,
+     "donations": 1765,
      "received": 356,
      "rank": 7,
      "capitalContributions": 0,
@@ -143,7 +143,7 @@
      "name": "NABHAN04",
      "role": "admin",
      "th": 17,
-     "trophies": 263,
+     "trophies": 283,
      "donations": 0,
      "received": 0,
      "rank": 10,
@@ -561,8 +561,21 @@
      "th": 12,
      "trophies": 327,
      "donations": 219,
-     "received": 1734,
+     "received": 1736,
      "rank": 42,
+     "capitalContributions": 0,
+     "league": "Unranked",
+     "leagueIcon": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
+    },
+    {
+     "tag": "#G8LU9UGQG",
+     "name": "Yandex",
+     "role": "member",
+     "th": 12,
+     "trophies": 280,
+     "donations": 311,
+     "received": 855,
+     "rank": 43,
      "capitalContributions": 0,
      "league": "Unranked",
      "leagueIcon": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
@@ -575,19 +588,6 @@
      "trophies": 159,
      "donations": 215,
      "received": 3720,
-     "rank": 43,
-     "capitalContributions": 0,
-     "league": "Unranked",
-     "leagueIcon": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
-    },
-    {
-     "tag": "#G8LU9UGQG",
-     "name": "Yandex",
-     "role": "member",
-     "th": 12,
-     "trophies": 80,
-     "donations": 311,
-     "received": 855,
      "rank": 44,
      "capitalContributions": 0,
      "league": "Unranked",
@@ -664,7 +664,7 @@
  "wars": {
   "#LJVCL2R2": {
    "state": "preparation",
-   "fetched": "2026-11-29T15:22:57.580436+00:00",
+   "fetched": "2026-11-29T16:17:19.847766+00:00",
    "size": 30,
    "perMember": 2,
    "prepStart": "20261129T100853.000Z",
@@ -1181,8 +1181,8 @@
    "end": "20261130T070000.000Z",
    "totalLoot": null,
    "raidsCompleted": 7,
-   "totalAttacks": 120,
-   "districtsDestroyed": 40,
+   "totalAttacks": 126,
+   "districtsDestroyed": 41,
    "members": [
     {
      "tag": "#GRJ2R2CQJ",
@@ -1218,6 +1218,13 @@
      "attacks": 6,
      "limit": 6,
      "looted": 10565
+    },
+    {
+     "tag": "#R2QRY2UVR",
+     "name": "IZAMLORD.ID",
+     "attacks": 6,
+     "limit": 6,
+     "looted": 11817
     },
     {
      "tag": "#2RJ98J2QP",
@@ -3093,6 +3100,13 @@
       "looted": 10565
      },
      {
+      "tag": "#R2QRY2UVR",
+      "name": "IZAMLORD.ID",
+      "attacks": 6,
+      "limit": 6,
+      "looted": 11817
+     },
+     {
       "tag": "#2RJ98J2QP",
       "name": "Andy Af",
       "attacks": 6,
@@ -3275,7 +3289,7 @@
     ],
     [
      "天堂YMIR",
-     1763
+     1765
     ],
     [
      "Setya",
@@ -3490,6 +3504,10 @@
     {
      "ts": "2026-11-29T15:22:57.580436+00:00",
      "text": "DON: Andy Af 3845 -> 3915 (+70)"
+    },
+    {
+     "ts": "2026-11-29T16:17:19.847766+00:00",
+     "text": "DON: 天堂YMIR 1763 -> 1765 (+2)"
     }
    ],
    "warlogTried": true
