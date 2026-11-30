@@ -84,8 +84,12 @@ def conv_war(w, fetched):
             "them": conv_war_side(w.get("opponent"))}
 
 def conv_warlog(wl):
+    # API memberi warlog terbaru->terlama, tapi aplikasi mengharapkan urutan
+    # kronologis (terlama->terbaru) seperti data asli pembuat: renderWarLog
+    # membaliknya untuk menampilkan 10 war terakhir, dan sistem strike
+    # mengambil irisan terakhir daftar. Jadi daftar dibalik di sini.
     out = []
-    for e in (wl or {}).get("items", []):
+    for e in reversed((wl or {}).get("items", [])):
         us, them = e.get("clan") or {}, e.get("opponent") or {}
         res = e.get("result")
         out.append({"id": e.get("endTime"), "end": e.get("endTime"),
@@ -109,11 +113,13 @@ def conv_raids(rs, want_current=True):
             "totalLoot": cur.get("totalLoot"), "raidsCompleted": cur.get("raidsCompleted"),
             "totalAttacks": cur.get("totalAttacks"), "districtsDestroyed": cur.get("enemyDistrictsDestroyed"),
             "members": members}
+    # Sama seperti warlog: aplikasi mengharapkan log raid kronologis
+    # (terlama->terbaru); API memberi terbaru->terlama, jadi dibalik.
     log = [{"id": it.get("startTime"), "end": it.get("endTime"), "totalLoot": it.get("totalLoot"),
             "members": [{"tag": m.get("tag"), "name": m.get("name"), "attacks": m.get("attacks", 0),
                          "limit": m.get("attackLimit", 0) + m.get("bonusAttackLimit", 0),
                          "looted": m.get("capitalResourcesLooted", 0)} for m in it.get("members", [])]}
-           for it in items]
+           for it in reversed(items)]
     return curd, log
 
 # ===== Pengingat war belum serang -> notifications.json =====
