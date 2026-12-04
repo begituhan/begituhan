@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T20:38:45.652785+00:00",
+ "generated": "2026-12-04T21:34:44.642282+00:00",
  "players": {
   "#LYP2VCU28": {
    "tag": "#LYP2VCU28",
@@ -8927,7 +8927,7 @@
     },
     {
      "n": "Grand Warden",
-     "l": 69,
+     "l": 70,
      "m": 90,
      "eq": [
       [
@@ -12170,9 +12170,9 @@
        18
       ],
       [
-       "Eternal Tome",
-       17,
-       18
+       "Fireball",
+       24,
+       27
       ]
      ]
     },
@@ -12237,7 +12237,7 @@
     },
     {
      "n": "Battle Copter",
-     "l": 32,
+     "l": 33,
      "m": 35,
      "eq": []
     }
@@ -12659,8 +12659,8 @@
    "siege": [],
    "pets": [],
    "super": [
-    "Super Barbarian",
-    "Rocket Balloon"
+    "Rocket Balloon",
+    "Super Minion"
    ],
    "ach": {},
    "eqAll": [],
@@ -12857,10 +12857,10 @@
     {
      "name": "Clan War Wealth",
      "stars": 3,
-     "value": 1023930510,
+     "value": 1025094510,
      "target": 100000000,
      "info": "Collect 100000000 Gold from the Clan Castle",
-     "completionInfo": "Total Gold collected in Clan War bonuses: 1023930510",
+     "completionInfo": "Total Gold collected in Clan War bonuses: 1025094510",
      "village": "home"
     },
     {
@@ -13019,10 +13019,10 @@
     {
      "name": "Superb Work",
      "stars": 3,
-     "value": 320,
+     "value": 322,
      "target": 250,
      "info": "Boost a Super Troop 250 times",
-     "completionInfo": "Total times Super Troops boosted: 320",
+     "completionInfo": "Total times Super Troops boosted: 322",
      "village": "home"
     },
     {
@@ -35352,7 +35352,7 @@
     },
     {
      "n": "Golem",
-     "l": 8,
+     "l": 9,
      "m": 16
     },
     {
