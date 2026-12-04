@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T05:48:42.242623+00:00",
+ "generated": "2026-12-04T06:51:42.200464+00:00",
  "players": {
   "#LYP2VCU28": {
    "tag": "#LYP2VCU28",
@@ -2314,7 +2314,7 @@
     },
     {
      "n": "Minion Prince",
-     "l": 85,
+     "l": 86,
      "m": 100,
      "eq": [
       [
@@ -2821,6 +2821,11 @@
     },
     {
      "n": "Angry Spell",
+     "l": 1,
+     "m": 4
+    },
+    {
+     "n": "Heroic Spell",
      "l": 1,
      "m": 4
     }
@@ -4446,7 +4451,7 @@
    "name": "DamSatoru",
    "th": 19,
    "thWeapon": null,
-   "xp": 210,
+   "xp": 211,
    "trophies": 316,
    "best": 5011,
    "warStars": 1093,
@@ -4893,6 +4898,11 @@
     },
     {
      "n": "Minion Squad",
+     "l": 1,
+     "m": 3
+    },
+    {
+     "n": "Balloon Squad",
      "l": 1,
      "m": 3
     },
@@ -13261,9 +13271,9 @@
        18
       ],
       [
-       "Fireball",
-       24,
-       27
+       "Eternal Tome",
+       16,
+       18
       ]
      ]
     },
@@ -13278,9 +13288,9 @@
        27
       ],
       [
-       "Seeking Shield",
-       14,
-       18
+       "Electro Boots",
+       17,
+       27
       ]
      ]
     },
@@ -13646,7 +13656,7 @@
     },
     {
      "n": "Poison Lizard",
-     "l": 5,
+     "l": 6,
      "m": 15
     },
     {
@@ -13750,8 +13760,8 @@
    "siege": [],
    "pets": [],
    "super": [
-    "Rocket Balloon",
-    "Super Minion"
+    "Super Barbarian",
+    "Rocket Balloon"
    ],
    "ach": {},
    "eqAll": [],
@@ -13786,10 +13796,10 @@
     {
      "name": "Nice and Tidy",
      "stars": 3,
-     "value": 7353,
+     "value": 7355,
      "target": 500,
      "info": "Remove 500 obstacles (trees, rocks, bushes)",
-     "completionInfo": "Total obstacles removed: 7353",
+     "completionInfo": "Total obstacles removed: 7355",
      "village": "home"
     },
     {
@@ -14110,10 +14120,10 @@
     {
      "name": "Superb Work",
      "stars": 3,
-     "value": 319,
+     "value": 320,
      "target": 250,
      "info": "Boost a Super Troop 250 times",
-     "completionInfo": "Total times Super Troops boosted: 319",
+     "completionInfo": "Total times Super Troops boosted: 320",
      "village": "home"
     },
     {
@@ -32610,7 +32620,7 @@
     },
     {
      "n": "Royal Champion",
-     "l": 20,
+     "l": 21,
      "m": 60,
      "eq": [
       [
@@ -32987,10 +32997,10 @@
     {
      "name": "Nice and Tidy",
      "stars": 3,
-     "value": 738,
+     "value": 740,
      "target": 500,
      "info": "Remove 500 obstacles (trees, rocks, bushes)",
-     "completionInfo": "Total obstacles removed: 738",
+     "completionInfo": "Total obstacles removed: 740",
      "village": "home"
     },
     {
@@ -33275,10 +33285,10 @@
     {
      "name": "Well Seasoned",
      "stars": 3,
-     "value": 58175,
+     "value": 58185,
      "target": 50000,
      "info": "Earn 50000 points in Season Challenges",
-     "completionInfo": "Total Season Challenges points: 58175",
+     "completionInfo": "Total Season Challenges points: 58185",
      "village": "home"
     },
     {
@@ -35872,10 +35882,10 @@
     {
      "name": "Nice and Tidy",
      "stars": 3,
-     "value": 8475,
+     "value": 8478,
      "target": 500,
      "info": "Remove 500 obstacles (trees, rocks, bushes)",
-     "completionInfo": "Total obstacles removed: 8475",
+     "completionInfo": "Total obstacles removed: 8478",
      "village": "home"
     },
     {
@@ -36034,10 +36044,10 @@
     {
      "name": "Clan War Wealth",
      "stars": 3,
-     "value": 320453430,
+     "value": 324421554,
      "target": 100000000,
      "info": "Collect 100000000 Gold from the Clan Castle",
-     "completionInfo": "Total Gold collected in Clan War bonuses: 320453430",
+     "completionInfo": "Total Gold collected in Clan War bonuses: 324421554",
      "village": "home"
     },
     {
@@ -38183,7 +38193,7 @@
    "th": 13,
    "thWeapon": 1,
    "xp": 91,
-   "trophies": 41,
+   "trophies": 67,
    "best": 431,
    "warStars": 120,
    "atkWins": 0,
@@ -42824,7 +42834,7 @@
     },
     {
      "n": "Archer Queen",
-     "l": 39,
+     "l": 40,
      "m": 115,
      "eq": [
       [
@@ -45903,10 +45913,10 @@
     {
      "name": "Unbreakable",
      "stars": 1,
-     "value": 80,
+     "value": 81,
      "target": 250,
      "info": "Successfully defend against 250 attacks",
-     "completionInfo": "Total defenses won: 80",
+     "completionInfo": "Total defenses won: 81",
      "village": "home"
     },
     {
