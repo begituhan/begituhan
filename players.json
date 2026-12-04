@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T14:14:42.297774+00:00",
+ "generated": "2026-12-04T15:27:57.574803+00:00",
  "players": {
   "#LYP2VCU28": {
    "tag": "#LYP2VCU28",
@@ -7,7 +7,7 @@
    "th": 19,
    "thWeapon": null,
    "xp": 235,
-   "trophies": 394,
+   "trophies": 413,
    "best": 5103,
    "warStars": 1830,
    "atkWins": 0,
@@ -1025,10 +1025,10 @@
     {
      "name": "Supercharger",
      "stars": 3,
-     "value": 104,
+     "value": 105,
      "target": 75,
      "info": "Supercharge buildings 75 times",
-     "completionInfo": "Total Supercharges: 104",
+     "completionInfo": "Total Supercharges: 105",
      "village": "home"
     },
     {
@@ -25299,10 +25299,10 @@
     {
      "name": "Well Seasoned",
      "stars": 3,
-     "value": 53010,
+     "value": 53050,
      "target": 50000,
      "info": "Earn 50000 points in Season Challenges",
-     "completionInfo": "Total Season Challenges points: 53010",
+     "completionInfo": "Total Season Challenges points: 53050",
      "village": "home"
     },
     {
@@ -25490,7 +25490,7 @@
    "warPref": "in",
    "donations": 899,
    "received": 124,
-   "capital": 907980,
+   "capital": 921367,
    "league": "Unranked",
    "leagueIcon": "",
    "clan": {
@@ -26358,10 +26358,10 @@
     {
      "name": "Most Valuable Clanmate",
      "stars": 2,
-     "value": 907980,
+     "value": 921367,
      "target": 2000000,
      "info": "Contribute 2000000 Capital Gold to upgrades in the Clan Capital",
-     "completionInfo": "Total Capital Gold contributed: 907980",
+     "completionInfo": "Total Capital Gold contributed: 921367",
      "village": "clanCapital"
     },
     {
@@ -26479,14 +26479,14 @@
    "xp": 93,
    "trophies": 106,
    "best": 2124,
-   "warStars": 1077,
+   "warStars": 1080,
    "atkWins": 0,
    "defWins": 0,
    "role": "member",
    "warPref": "in",
    "donations": 57,
    "received": 162,
-   "capital": 983066,
+   "capital": 1006707,
    "league": "Unranked",
    "leagueIcon": "",
    "clan": {
@@ -26647,7 +26647,7 @@
     },
     {
      "n": "Healer",
-     "l": 7,
+     "l": 8,
      "m": 12
     },
     {
@@ -26861,6 +26861,11 @@
      "m": 9
     },
     {
+     "n": "Furnace",
+     "l": 1,
+     "m": 4
+    },
+    {
      "n": "Barch Squad",
      "l": 1,
      "m": 3
@@ -26995,7 +27000,10 @@
    ],
    "siege": [],
    "pets": [],
-   "super": [],
+   "super": [
+    "Super Wall Breaker",
+    "Super Yeti"
+   ],
    "ach": {},
    "eqAll": [],
    "achAll": [
@@ -27047,19 +27055,19 @@
     {
      "name": "Gold Grab",
      "stars": 3,
-     "value": 737377160,
+     "value": 745686767,
      "target": 100000000,
      "info": "Steal 100000000 Gold",
-     "completionInfo": "Total Gold looted: 737377160",
+     "completionInfo": "Total Gold looted: 745686767",
      "village": "home"
     },
     {
      "name": "Elixir Escapade",
      "stars": 3,
-     "value": 792245176,
+     "value": 797403443,
      "target": 100000000,
      "info": "Steal 100000000 elixir",
-     "completionInfo": "Total Elixir looted: 792245176",
+     "completionInfo": "Total Elixir looted: 797403443",
      "village": "home"
     },
     {
@@ -27083,37 +27091,37 @@
     {
      "name": "Wall Buster",
      "stars": 3,
-     "value": 24197,
+     "value": 24302,
      "target": 2000,
      "info": "Destroy 2000 Walls in Multiplayer battles",
-     "completionInfo": "Total Walls destroyed: 24197",
+     "completionInfo": "Total Walls destroyed: 24302",
      "village": "home"
     },
     {
      "name": "Humiliator",
      "stars": 2,
-     "value": 903,
+     "value": 907,
      "target": 2000,
      "info": "Destroy 2000 Town Halls in Multiplayer battles",
-     "completionInfo": "Total Town Halls destroyed: 903",
+     "completionInfo": "Total Town Halls destroyed: 907",
      "village": "home"
     },
     {
      "name": "Union Buster",
      "stars": 3,
-     "value": 4211,
+     "value": 4230,
      "target": 2500,
      "info": "Destroy 2500 Builder's Huts in Multiplayer battles",
-     "completionInfo": "Total Builder's Huts destroyed: 4211",
+     "completionInfo": "Total Builder's Huts destroyed: 4230",
      "village": "home"
     },
     {
      "name": "Conqueror",
      "stars": 2,
-     "value": 1012,
+     "value": 1016,
      "target": 5000,
      "info": "Win 5000 Multiplayer battles",
-     "completionInfo": "Total multiplayer battles won: 1012",
+     "completionInfo": "Total multiplayer battles won: 1016",
      "village": "home"
     },
     {
@@ -27137,19 +27145,19 @@
     {
      "name": "Mortar Mauler",
      "stars": 2,
-     "value": 3521,
+     "value": 3537,
      "target": 5000,
      "info": "Destroy 5000 Mortars in Multiplayer battles",
-     "completionInfo": "Total Mortars destroyed: 3521",
+     "completionInfo": "Total Mortars destroyed: 3537",
      "village": "home"
     },
     {
      "name": "Heroic Heist",
      "stars": 3,
-     "value": 7151114,
+     "value": 7234174,
      "target": 1000000,
      "info": "Steal 1000000 Dark Elixir",
-     "completionInfo": "Total Dark Elixir looted: 7151114",
+     "completionInfo": "Total Dark Elixir looted: 7234174",
      "village": "home"
     },
     {
@@ -27164,46 +27172,46 @@
     {
      "name": "X-Bow Exterminator",
      "stars": 2,
-     "value": 2377,
+     "value": 2393,
      "target": 2500,
      "info": "Destroy 2500 X-Bows in Multiplayer battles",
-     "completionInfo": "Total X-Bows destroyed: 2377",
+     "completionInfo": "Total X-Bows destroyed: 2393",
      "village": "home"
     },
     {
      "name": "Firefighter",
      "stars": 2,
-     "value": 1447,
+     "value": 1459,
      "target": 5000,
      "info": "Destroy 5000 Inferno Towers in Multiplayer battles",
-     "completionInfo": "Total Inferno Towers destroyed: 1447",
+     "completionInfo": "Total Inferno Towers destroyed: 1459",
      "village": "home"
     },
     {
      "name": "War Hero",
      "stars": 3,
-     "value": 1077,
+     "value": 1080,
      "target": 1000,
      "info": "Score 1000 Stars for your clan in Clan War battles",
-     "completionInfo": "Total Stars scored for clan in Clan War battles: 1077",
+     "completionInfo": "Total Stars scored for clan in Clan War battles: 1080",
      "village": "home"
     },
     {
      "name": "Clan War Wealth",
      "stars": 3,
-     "value": 579102951,
+     "value": 584520675,
      "target": 100000000,
      "info": "Collect 100000000 Gold from the Clan Castle",
-     "completionInfo": "Total Gold collected in Clan War bonuses: 579102951",
+     "completionInfo": "Total Gold collected in Clan War bonuses: 584520675",
      "village": "home"
     },
     {
      "name": "Anti-Artillery",
      "stars": 2,
-     "value": 476,
+     "value": 480,
      "target": 2000,
      "info": "Destroy 2000 Eagle or Inferno Artilleries in Multiplayer battles",
-     "completionInfo": "Total Eagle or Inferno Artilleries destroyed: 476",
+     "completionInfo": "Total Eagle or Inferno Artilleries destroyed: 480",
      "village": "home"
     },
     {
@@ -27299,10 +27307,10 @@
     {
      "name": "War League Legend",
      "stars": 3,
-     "value": 318,
+     "value": 321,
      "target": 250,
      "info": "Score 250 Stars for your clan in War League battles",
-     "completionInfo": "Total Stars scored for clan in War League battles: 318",
+     "completionInfo": "Total Stars scored for clan in War League battles: 321",
      "village": "home"
     },
     {
@@ -27317,46 +27325,46 @@
     {
      "name": "Well Seasoned",
      "stars": 3,
-     "value": 86255,
+     "value": 86485,
      "target": 50000,
      "info": "Earn 50000 points in Season Challenges",
-     "completionInfo": "Total Season Challenges points: 86255",
+     "completionInfo": "Total Season Challenges points: 86485",
      "village": "home"
     },
     {
      "name": "Shattered and Scattered",
      "stars": 2,
-     "value": 462,
+     "value": 470,
      "target": 4000,
      "info": "Destroy 4000 Scattershots in Multiplayer battles",
-     "completionInfo": "Total Scattershots destroyed: 462",
+     "completionInfo": "Total Scattershots destroyed: 470",
      "village": "home"
     },
     {
      "name": "Not So Easy This Time",
      "stars": 2,
-     "value": 368,
+     "value": 372,
      "target": 2000,
      "info": "Destroy 2000 weaponized Town Halls in Multiplayer battles",
-     "completionInfo": "Weaponized Town Halls destroyed: 368",
+     "completionInfo": "Weaponized Town Halls destroyed: 372",
      "village": "home"
     },
     {
      "name": "Bust This!",
      "stars": 2,
-     "value": 405,
+     "value": 420,
      "target": 2500,
      "info": "Destroy 2500 weaponized Builder's Huts in Multiplayer battles",
-     "completionInfo": "Total weaponized Builder's Huts destroyed: 405",
+     "completionInfo": "Total weaponized Builder's Huts destroyed: 420",
      "village": "home"
     },
     {
      "name": "Superb Work",
      "stars": 2,
-     "value": 144,
+     "value": 146,
      "target": 250,
      "info": "Boost a Super Troop 250 times",
-     "completionInfo": "Total times Super Troops boosted: 144",
+     "completionInfo": "Total times Super Troops boosted: 146",
      "village": "home"
     },
     {
@@ -27371,37 +27379,37 @@
     {
      "name": "Aggressive Capitalism",
      "stars": 2,
-     "value": 807665,
+     "value": 818425,
      "target": 1000000,
      "info": "Loot 1000000 Capital Gold during Raid attacks",
-     "completionInfo": "Total Capital Gold looted: 807665",
+     "completionInfo": "Total Capital Gold looted: 818425",
      "village": "clanCapital"
     },
     {
      "name": "Most Valuable Clanmate",
      "stars": 2,
-     "value": 983066,
+     "value": 1006707,
      "target": 2000000,
      "info": "Contribute 2000000 Capital Gold to upgrades in the Clan Capital",
-     "completionInfo": "Total Capital Gold contributed: 983066",
+     "completionInfo": "Total Capital Gold contributed: 1006707",
      "village": "clanCapital"
     },
     {
      "name": "Counterspell",
      "stars": 1,
-     "value": 95,
+     "value": 103,
      "target": 400,
      "info": "Destroy 400 Spell Towers in Multiplayer Battles",
-     "completionInfo": "Total Spell Towers Destroyed: 95",
+     "completionInfo": "Total Spell Towers Destroyed: 103",
      "village": "home"
     },
     {
      "name": "Monolith Masher",
      "stars": 1,
-     "value": 55,
+     "value": 58,
      "target": 200,
      "info": "Destroy 200 Monoliths in Multiplayer Battles",
-     "completionInfo": "Total Monoliths Destroyed: 55",
+     "completionInfo": "Total Monoliths Destroyed: 58",
      "village": "home"
     },
     {
@@ -27469,11 +27477,11 @@
     },
     {
      "name": "Crafter’s Nightmare",
-     "stars": 1,
-     "value": 197,
-     "target": 200,
-     "info": "Destroy 200 Crafted Defenses in Multiplayer Battles",
-     "completionInfo": "Total Crafted Defenses Destroyed: 197",
+     "stars": 2,
+     "value": 201,
+     "target": 2000,
+     "info": "Destroy 2000 Crafted Defenses in Multiplayer Battles",
+     "completionInfo": "Total Crafted Defenses Destroyed: 201",
      "village": "home"
     },
     {
@@ -29437,7 +29445,7 @@
    "warPref": "in",
    "donations": 248,
    "received": 525,
-   "capital": 671639,
+   "capital": 686981,
    "league": "Unranked",
    "leagueIcon": "",
    "clan": {
@@ -29957,10 +29965,10 @@
     {
      "name": "Nice and Tidy",
      "stars": 3,
-     "value": 3071,
+     "value": 3073,
      "target": 500,
      "info": "Remove 500 obstacles (trees, rocks, bushes)",
-     "completionInfo": "Total obstacles removed: 3071",
+     "completionInfo": "Total obstacles removed: 3073",
      "village": "home"
     },
     {
@@ -30308,10 +30316,10 @@
     {
      "name": "Most Valuable Clanmate",
      "stars": 2,
-     "value": 671639,
+     "value": 686981,
      "target": 2000000,
      "info": "Contribute 2000000 Capital Gold to upgrades in the Clan Capital",
-     "completionInfo": "Total Capital Gold contributed: 671639",
+     "completionInfo": "Total Capital Gold contributed: 686981",
      "village": "clanCapital"
     },
     {
@@ -33853,10 +33861,10 @@
     {
      "name": "Unbreakable",
      "stars": 3,
-     "value": 682,
+     "value": 683,
      "target": 500,
      "info": "Successfully defend against 500 attacks",
-     "completionInfo": "Total defenses won: 682",
+     "completionInfo": "Total defenses won: 683",
      "village": "home"
     },
     {
@@ -39780,7 +39788,7 @@
    "warPref": "in",
    "donations": 30,
    "received": 0,
-   "capital": 343486,
+   "capital": 355836,
    "league": "Unranked",
    "leagueIcon": "",
    "clan": {
@@ -40562,10 +40570,10 @@
     {
      "name": "Most Valuable Clanmate",
      "stars": 1,
-     "value": 343486,
+     "value": 355836,
      "target": 500000,
      "info": "Contribute 500000 Capital Gold to upgrades in the Clan Capital",
-     "completionInfo": "Total Capital Gold contributed: 343486",
+     "completionInfo": "Total Capital Gold contributed: 355836",
      "village": "clanCapital"
     },
     {
@@ -41556,7 +41564,7 @@
    "warPref": "out",
    "donations": 0,
    "received": 70,
-   "capital": 256651,
+   "capital": 267651,
    "league": "Unranked",
    "leagueIcon": "",
    "clan": {
@@ -42324,10 +42332,10 @@
     {
      "name": "Most Valuable Clanmate",
      "stars": 1,
-     "value": 256651,
+     "value": 267651,
      "target": 500000,
      "info": "Contribute 500000 Capital Gold to upgrades in the Clan Capital",
-     "completionInfo": "Total Capital Gold contributed: 256651",
+     "completionInfo": "Total Capital Gold contributed: 267651",
      "village": "clanCapital"
     },
     {
@@ -43307,7 +43315,7 @@
    "warPref": "out",
    "donations": 40,
    "received": 132,
-   "capital": 227782,
+   "capital": 240609,
    "league": "Unranked",
    "leagueIcon": "",
    "clan": {
@@ -43706,10 +43714,10 @@
     {
      "name": "Nice and Tidy",
      "stars": 2,
-     "value": 459,
+     "value": 460,
      "target": 500,
      "info": "Remove 500 obstacles (trees, rocks, bushes)",
-     "completionInfo": "Total obstacles removed: 459",
+     "completionInfo": "Total obstacles removed: 460",
      "village": "home"
     },
     {
@@ -44057,10 +44065,10 @@
     {
      "name": "Most Valuable Clanmate",
      "stars": 1,
-     "value": 227782,
+     "value": 240609,
      "target": 500000,
      "info": "Contribute 500000 Capital Gold to upgrades in the Clan Capital",
-     "completionInfo": "Total Capital Gold contributed: 227782",
+     "completionInfo": "Total Capital Gold contributed: 240609",
      "village": "clanCapital"
     },
     {
