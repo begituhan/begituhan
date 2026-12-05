@@ -1236,6 +1236,7 @@ function initUI() {
   // Dipanggil setelah centang klan di Pengaturan notifikasi berubah: perbarui pilihan klan, lalu tampilkan ulang.
   window.__refreshClanSelect = () => { fillSelect(select.value); try { localStorage.setItem('clan', select.value); } catch (e) {} renderAll(); };
   renderAll();
+  autoLoad();
   setInterval(autoLoad, 60000);
   setInterval(showFresh, 30000);
   // Resize chart on window resize to keep layout
