@@ -40,7 +40,7 @@ const COMBOS = [
     note: "Sebar naga satu garis, balon ngikut di belakang. Bekukan Air Defense + Town Hall.",
     tutorial: "https://www.youtube.com/watch?v=flo_bhhSNUY",
     tutorialTitle: "Th19 Dragon Attack Strategy — ASHGAMING COC",
-    link: ""
+    link: "https://link.clashofclans.com/en?action=CopyArmy&army=h1p9e17_39-6p17e49_43-2m1p16e4_34-7p4e52_60i1x63-1x76-1x188-1x135d1x5-2x120-1x9u2x1-1x23-1x63-8x8-5x65-5x57-1x188-1x135-1x75s3x109-1x2-1x70-2x98"
   },
   {
     name: "Root Rider Smash", th: 19, diff: "Sedang",
@@ -51,7 +51,7 @@ const COMBOS = [
     note: "Funnel dua sisi pakai King & Queen, rombongan masuk tengah, Recall buat putaran kedua. Di tutorialnya dibuka pakai Queen Charge + Rocket Backpack Dragon Duke.",
     tutorial: "https://www.youtube.com/watch?v=Rg4CE6xAXIQ",
     tutorialTitle: "NEW TH19 Root Rider Army! Queen Charge Root Rider — Tanjeed Gaming",
-    link: ""
+    link: "https://link.clashofclans.com/en/?action=CopyArmy&army=h4p10e40_50-1p16e17_16-2p8e4_24-7p4e53_60i2x188-1x64-1x147d1x70-1x53u2x58-3x5-5x7-4x110-1x97-3x109-2x4-1x28-5x26-2x10-2x82-6x1-1x75-1x135-1x188s1x2-3x10-2x35-2x120-1x98"
   },
   {
     name: "Balloon Squad TH19", th: 19, diff: "Sulit",
@@ -73,7 +73,7 @@ const COMBOS = [
     note: "Root Rider buka jalan di depan, Valkyrie sapu di belakangnya, Healer jaga rombongan tetap hidup. Aktifkan Eternal Tome Warden pas rombongan masuk inti base.",
     tutorial: "https://www.youtube.com/watch?v=oJkMMkvVO5I",
     tutorialTitle: "This ROOT RIDER Army Just Won't Stop 3-Starring — TH18 Legend 1",
-    link: ""
+    link: "https://link.clashofclans.com/en?action=CopyArmy&army=h7p4e52_53-1p9e17_48-2p8e24_4-4p10e40_13i1x1-1x10-2x109-1x188-1x135d1x70-2x120u2x58-4x110-3x12-2x5-1x97-5x7-8x57-4x26-1x23-3x82-2x1-2x10-1x87-1x135-1x75s4x35-1x9-1x53-1x5-3x10"
   },
   {
     name: "LaLo Fireball (LavaLoon)", th: 18, diff: "Sulit",
@@ -84,7 +84,7 @@ const COMBOS = [
     note: "Varian LaLo TH18 yang lagi meta: buka pakai Fireball Warden + Log Launcher buat ngambil pertahanan kunci, baru Lava nutupin Balon masuk. Timing Fireball-nya penentu — tonton tutorialnya dulu sebelum coba di war.",
     tutorial: "https://www.youtube.com/watch?v=ZAZIq1QpwqU",
     tutorialTitle: "Best TH18 Attack Strategy — Fireball Lavaloon — Blueprint CoC",
-    link: ""
+    link: "https://link.clashofclans.com/en?action=CopyArmy&army=h6p17e43_49-4p4e6_13-2m1p16e5_22-7p11e60_52i1x63-1x76-2x188d1x53-1x98u3x76-33x5-3x63-1x23-1x12-4x1-1x188s3x35-2x10-1x120-2x5-2x109-1x9"
   },
   {
     name: "E-Drag Spam", th: 17, diff: "Mudah",
@@ -95,7 +95,7 @@ const COMBOS = [
     note: "Cari base rapat biar rantai listriknya nyambung. Warden mode udara.",
     tutorial: "https://www.youtube.com/watch?v=londC8DSbV0",
     tutorialTitle: "Th17 Electro Dragon Attack Strategy — Clash With Akash",
-    link: ""
+    link: "https://link.clashofclans.com/en?action=CopyArmy&army=h6p4e44_43-1p9e48_20-2m1p2e4_24-4p10e40_13i2x75-4x84-3x10-1x1d1x98-1x35u9x59-1x23-12x5s11x35"
   },
   {
     name: "Root Rider Valkyrie", th: 17, diff: "Sedang",
@@ -106,7 +106,7 @@ const COMBOS = [
     note: "Tutorialnya ngebahas 4 varian (Fireball, Log Launcher, Double Overgrowth, RC Charge). Mulai dari varian Log Launcher dulu yang paling gampang.",
     tutorial: "https://www.youtube.com/watch?v=LCRZzIAhoeY",
     tutorialTitle: "EVERY ROOT RIDER VALK Army in TH17 — Blueprint CoC",
-    link: ""
+    link: "https://link.clashofclans.com/en?action=CopyArmy&army=h0p4e32_14-1p9e48_17-2p16e34_4-4p10e13_40i1x135-1x87-2x53-2x10-3x5d1x2-1x9u5x26-4x1-5x110-4x7-6x12-1x97-2x82-2x15-4x5-1x58-2x28-1x135-1x87-1x75s1x5-1x17-1x53-1x70-5x35"
   },
   {
     name: "Rank Naga TH15", th: 15, diff: "Sulit",
