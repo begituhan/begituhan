@@ -1,0 +1,197 @@
+// ============================================================
+// STRATEGI BIG COMBAT — data base war & kombo serangan.
+// Tambah entri baru cukup edit file ini:
+//   BASES  -> tab "Base War"   (gambar layout + link base + isi CC)
+//   COMBOS -> tab "Kombo Serangan" (resep pasukan + link tutorial)
+// ============================================================
+
+// Format entri BASES (isiCC = rekomendasi isian Clan Castle buat bertahan):
+// {
+//   name: "Base War Anti Bintang 3",
+//   th: 19,
+//   tags: ["War / CWL", "Anti Darat"],
+//   note: "Dipakai M R A — 2x war terakhir cuma kena 1 bintang.",
+//   isiCC: "2× Ice Golem + 1× Baby Dragon",
+//   img: "assets/base/nama-file.jpg",        // screenshot layout dari game
+//   link: "https://link.clashofclans.com/…"  // link base dari dalam game
+// },
+const BASES = [
+];
+
+// Format entri COMBOS:
+// {
+//   name, th, diff ("Mudah"|"Sedang"|"Sulit"),
+//   troops: [[nama, jumlah], ...], spells: [[nama, jumlah], ...],
+//   cc: "CC: … · Mesin: …",
+//   note: "cara main singkat",
+//   tutorial: "https://www.youtube.com/watch?v=…", tutorialTitle: "judul video",
+//   link: ""   // link kombo (CopyArmy) dari game — kosongkan kalau belum ada
+// }
+const COMBOS = [
+  {
+    name: "DragLoon Spam", th: 19, diff: "Mudah",
+    troops: [["Naga", 8], ["Balon", 14], ["Mesin", 1]],
+    spells: [["Rage", 2], ["Freeze", 4], ["Poison", 1]],
+    cc: "CC: 2 Balon + Rage",
+    note: "Sebar naga satu garis, balon ngikut di belakang. Bekukan Air Defense + Town Hall.",
+    tutorial: "https://www.youtube.com/watch?v=flo_bhhSNUY",
+    tutorialTitle: "Th19 Dragon Attack Strategy — ASHGAMING COC",
+    link: ""
+  },
+  {
+    name: "Root Rider Smash", th: 19, diff: "Sedang",
+    troops: [["Root Rider", 9], ["Valkyrie", 10], ["Penyihir", 2]],
+    spells: [["Heal", 2], ["Rage", 1], ["Freeze", 3], ["Recall", 1]],
+    cc: "CC: Siege Barracks + P.E.K.K.A",
+    note: "Funnel dua sisi pakai King & Queen, rombongan masuk tengah, Recall buat putaran kedua. Di tutorialnya dibuka pakai Queen Charge + Rocket Backpack Dragon Duke.",
+    tutorial: "https://www.youtube.com/watch?v=Rg4CE6xAXIQ",
+    tutorialTitle: "NEW TH19 Root Rider Army! Queen Charge Root Rider — Tanjeed Gaming",
+    link: ""
+  },
+  {
+    name: "Root Rider Valkyrie", th: 18, diff: "Sedang",
+    troops: [["Root Rider", 8], ["Valkyrie", 10], ["Healer", 4]],
+    spells: [["Rage", 2], ["Heal", 1], ["Freeze", 2], ["Overgrowth", 1], ["Poison", 1]],
+    cc: "CC: Troop Launcher + Valkyrie",
+    note: "Root Rider buka jalan di depan, Valkyrie sapu di belakangnya, Healer jaga rombongan tetap hidup. Aktifkan Eternal Tome Warden pas rombongan masuk inti base.",
+    tutorial: "https://www.youtube.com/watch?v=oJkMMkvVO5I",
+    tutorialTitle: "This ROOT RIDER Army Just Won't Stop 3-Starring — TH18 Legend 1",
+    link: ""
+  },
+  {
+    name: "LaLo Fireball (LavaLoon)", th: 18, diff: "Sulit",
+    troops: [["Lava", 3], ["Balon", 28], ["Minion", 5]],
+    spells: [["Haste", 3], ["Freeze", 3], ["Rage", 1], ["Poison", 1]],
+    cc: "CC: Battle Blimp + Balon",
+    note: "Varian LaLo TH18 yang lagi meta: buka pakai Fireball Warden + Log Launcher buat ngambil pertahanan kunci, baru Lava nutupin Balon masuk. Timing Fireball-nya penentu — tonton tutorialnya dulu sebelum coba di war.",
+    tutorial: "https://www.youtube.com/watch?v=ZAZIq1QpwqU",
+    tutorialTitle: "Best TH18 Attack Strategy — Fireball Lavaloon — Blueprint CoC",
+    link: ""
+  },
+  {
+    name: "E-Drag Spam", th: 17, diff: "Mudah",
+    troops: [["E-Drag", 7], ["Balon", 8], ["Mesin", 1]],
+    spells: [["Rage", 3], ["Freeze", 3], ["Zap", 2]],
+    cc: "CC: Balon + Freeze",
+    note: "Cari base rapat biar rantai listriknya nyambung. Warden mode udara.",
+    tutorial: "https://www.youtube.com/watch?v=londC8DSbV0",
+    tutorialTitle: "Th17 Electro Dragon Attack Strategy — Clash With Akash",
+    link: ""
+  },
+  {
+    name: "Root Rider Valkyrie", th: 17, diff: "Sedang",
+    troops: [["Root Rider", 7], ["Valkyrie", 12], ["Penyihir", 3]],
+    spells: [["Heal", 2], ["Rage", 1], ["Freeze", 2], ["Overgrowth", 1], ["Poison", 1]],
+    cc: "CC: Siege Barracks + Valkyrie",
+    note: "Tutorialnya ngebahas 4 varian (Fireball, Log Launcher, Double Overgrowth, RC Charge). Mulai dari varian Log Launcher dulu yang paling gampang.",
+    tutorial: "https://www.youtube.com/watch?v=LCRZzIAhoeY",
+    tutorialTitle: "EVERY ROOT RIDER VALK Army in TH17 — Blueprint CoC",
+    link: ""
+  }
+];
+
+// ---------------- render ----------------
+const TILE_COLORS = {
+  "Naga": "#2563eb", "Balon": "#7c3aed", "E-Drag": "#0ea5e9", "Root Rider": "#65a30d",
+  "Valkyrie": "#dc2626", "Lava": "#991b1b", "Miner": "#b45309", "Hog": "#78350f",
+  "Pekka": "#334155", "Golem": "#57534e", "Penyihir": "#6d28d9", "Healer": "#db2777",
+  "Minion": "#0369a1", "Mesin": "#64748b",
+  "Rage": "#e11d48", "Freeze": "#38bdf8", "Zap": "#facc15", "Heal": "#4ade80",
+  "Poison": "#a3e635", "Haste": "#fb923c", "Recall": "#94a3b8", "Overgrowth": "#16a34a"
+};
+const $ = id => document.getElementById(id);
+const esc = s => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+
+function toast(msg) {
+  const t = $("stToast"); t.textContent = msg; t.classList.add("show");
+  setTimeout(() => t.classList.remove("show"), 1800);
+}
+function copyLink(url) {
+  const done = () => toast("Link tersalin ✅");
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(url).then(done).catch(() => fallbackCopy(url, done));
+  } else fallbackCopy(url, done);
+}
+function fallbackCopy(text, done) {
+  const ta = document.createElement("textarea");
+  ta.value = text; ta.style.position = "fixed"; ta.style.opacity = "0";
+  document.body.appendChild(ta); ta.select();
+  try { document.execCommand("copy"); done(); } catch (e) { toast("Gagal menyalin — tahan link-nya buat salin manual"); }
+  ta.remove();
+}
+
+function tiles(list) {
+  return list.map(([n, c]) =>
+    `<div class="st-tile"><div class="st-tile-box" style="background:${TILE_COLORS[n] || "#475569"}">${esc(n)}</div><div class="st-tile-n">×${c}</div></div>`
+  ).join("");
+}
+
+function renderBases() {
+  const box = $("baseList");
+  $("baseEmpty").hidden = BASES.length > 0;
+  box.innerHTML = BASES.map(b => `
+    <article class="st-card">
+      ${b.img ? `<img class="st-img" src="${esc(b.img)}" alt="Layout ${esc(b.name)}" loading="lazy">` : ""}
+      <div class="st-card-top">
+        <span class="st-name">${esc(b.name)}</span>
+        <span class="st-badges"><span class="st-th">TH${b.th}</span></span>
+      </div>
+      <div class="st-tags">${(b.tags || []).map(t => `<span class="st-tag">${esc(t)}</span>`).join("")}</div>
+      ${b.note ? `<div class="st-note">${esc(b.note)}</div>` : ""}
+      ${b.isiCC ? `<div><span class="st-cc">🛡️ Isi CC: <b>${esc(b.isiCC)}</b></span></div>` : ""}
+      <div class="st-actions">
+        ${b.link ? `<a class="st-btn gold" href="${esc(b.link)}" target="_blank" rel="noopener">⚔️ Buka di Game</a>
+        <button type="button" class="st-btn" data-copy="${esc(b.link)}">Salin Link</button>` : ""}
+      </div>
+    </article>`).join("");
+}
+
+let thFilter = "Semua";
+function renderChips() {
+  $("thChips").innerHTML = ["Semua", "TH19", "TH18", "TH17"].map(f =>
+    `<button type="button" class="st-chip" data-f="${f}" aria-pressed="${thFilter === f}">${f}</button>`).join("");
+  document.querySelectorAll(".st-chip").forEach(ch => ch.addEventListener("click", () => {
+    thFilter = ch.dataset.f; renderChips(); renderCombos();
+  }));
+}
+function renderCombos() {
+  const items = COMBOS.filter(c => thFilter === "Semua" || ("TH" + c.th) === thFilter);
+  $("comboList").innerHTML = items.map(c => `
+    <article class="st-card">
+      <div class="st-card-top">
+        <span class="st-name">${esc(c.name)}</span>
+        <span class="st-badges"><span class="st-diff">${esc(c.diff)}</span><span class="st-th">TH${c.th}</span></span>
+      </div>
+      <div class="st-sec">Pasukan</div>
+      <div class="st-tiles">${tiles(c.troops)}</div>
+      <div class="st-sec">Spell</div>
+      <div class="st-tiles">${tiles(c.spells)}</div>
+      ${c.cc ? `<div><span class="st-cc">${esc(c.cc)}</span></div>` : ""}
+      ${c.note ? `<div class="st-note">${esc(c.note)}</div>` : ""}
+      <div class="st-actions">
+        <a class="st-btn red" href="${esc(c.tutorial)}" target="_blank" rel="noopener">▶ Tonton Tutorial</a>
+        ${c.link ? `<a class="st-btn gold" href="${esc(c.link)}" target="_blank" rel="noopener">⚔️ Pakai Kombo Ini</a>
+        <button type="button" class="st-btn" data-copy="${esc(c.link)}">Salin Link</button>` : ""}
+      </div>
+      ${c.link ? "" : `<div class="st-soon">Link kombo menyusul — minta ke leader buat ditambahin.</div>`}
+      ${c.tutorialTitle ? `<div class="st-tut-src">Tutorial: ${esc(c.tutorialTitle)}</div>` : ""}
+    </article>`).join("");
+}
+
+function setTab(which) {
+  const base = which === "base";
+  $("tabBtnBase").setAttribute("aria-selected", base);
+  $("tabBtnKombo").setAttribute("aria-selected", !base);
+  $("panelBase").hidden = !base;
+  $("panelKombo").hidden = base;
+}
+$("tabBtnBase").addEventListener("click", () => setTab("base"));
+$("tabBtnKombo").addEventListener("click", () => setTab("kombo"));
+document.addEventListener("click", e => {
+  const b = e.target.closest("[data-copy]");
+  if (b) copyLink(b.dataset.copy);
+});
+
+renderBases();
+renderChips();
+renderCombos();
