@@ -39,6 +39,18 @@
       b.addEventListener('click', function () { close(); a.click(); });
       sheet.appendChild(b);
     });
+    /* Tautan halaman biasa (tanpa data-view), mis. Strategi: ikut ke lembar sebagai navigasi halaman sungguhan */
+    [].slice.call(nav.querySelectorAll('a[href]')).forEach(function (a) {
+      if (a.dataset.view) return;
+      var href = a.getAttribute('href') || '';
+      if (!href || href.charAt(0) === '#') return;
+      var b = document.createElement('button'); b.type = 'button';
+      var svg = a.querySelector('svg');
+      var info = /strategi/i.test(href) ? 'Base war & kombo serangan' : '';
+      b.innerHTML = (svg ? svg.outerHTML : '') + '<span><b>' + a.textContent.trim() + '</b><small>' + info + '</small></span>';
+      b.addEventListener('click', function () { location.href = a.href; });
+      sheet.appendChild(b);
+    });
     document.body.appendChild(back); document.body.appendChild(sheet);
 
     function close() { root.classList.remove('more-open'); more.setAttribute('aria-expanded', 'false'); }
