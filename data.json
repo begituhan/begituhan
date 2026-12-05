@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T22:28:09.911419+00:00",
+ "generated": "2026-12-05T23:17:32.299964+00:00",
  "clans": {
   "#LJVCL2R2": {
    "tag": "#LJVCL2R2",
@@ -28,7 +28,7 @@
      "th": 19,
      "trophies": 453,
      "donations": 943,
-     "received": 735,
+     "received": 794,
      "rank": 1,
      "capitalContributions": 0,
      "league": "Unranked",
@@ -53,7 +53,7 @@
      "role": "admin",
      "th": 19,
      "trophies": 749,
-     "donations": 1099,
+     "donations": 1225,
      "received": 712,
      "rank": 3,
      "capitalContributions": 0,
@@ -457,7 +457,7 @@
      "th": 13,
      "trophies": 196,
      "donations": 0,
-     "received": 318,
+     "received": 385,
      "rank": 34,
      "capitalContributions": 0,
      "league": "Unranked",
@@ -612,7 +612,7 @@
  "wars": {
   "#LJVCL2R2": {
    "state": "notInWar",
-   "fetched": "2026-12-05T22:28:09.911419+00:00",
+   "fetched": "2026-12-05T23:17:32.299964+00:00",
    "size": null,
    "perMember": null,
    "prepStart": null,
@@ -798,7 +798,7 @@
    "wars": {
     "#8J9LRRP90": {
      "state": "warEnded",
-     "fetched": "2026-12-05T22:28:09.911419+00:00",
+     "fetched": "2026-12-05T23:17:32.299964+00:00",
      "size": 30,
      "perMember": null,
      "prepStart": "20261201T094405.000Z",
@@ -1657,7 +1657,7 @@
     },
     "#8J9G29JCG": {
      "state": "warEnded",
-     "fetched": "2026-12-05T22:28:09.911419+00:00",
+     "fetched": "2026-12-05T23:17:32.299964+00:00",
      "size": 30,
      "perMember": null,
      "prepStart": "20261202T094411.000Z",
@@ -2402,7 +2402,7 @@
     },
     "#8J9J8QRV0": {
      "state": "warEnded",
-     "fetched": "2026-12-05T22:28:09.911419+00:00",
+     "fetched": "2026-12-05T23:17:32.299964+00:00",
      "size": 30,
      "perMember": null,
      "prepStart": "20261203T094515.000Z",
@@ -3201,7 +3201,7 @@
     },
     "#8J9UQGUCG": {
      "state": "inWar",
-     "fetched": "2026-12-05T22:28:09.911419+00:00",
+     "fetched": "2026-12-05T23:17:32.299964+00:00",
      "size": 30,
      "perMember": null,
      "prepStart": "20261204T094548.000Z",
@@ -3964,7 +3964,7 @@
     },
     "#8JP0RRG2U": {
      "state": "preparation",
-     "fetched": "2026-12-05T22:28:09.911419+00:00",
+     "fetched": "2026-12-05T23:17:32.299964+00:00",
      "size": 30,
      "perMember": null,
      "prepStart": "20261205T094555.000Z",
@@ -4476,7 +4476,7 @@
    },
    "season": "2026-12-01",
    "state": "inWar",
-   "fetched": "2026-12-05T22:28:09.911419+00:00",
+   "fetched": "2026-12-05T23:17:32.299964+00:00",
    "clans": [
     {
      "tag": "#2U22UJ29J",
@@ -6441,12 +6441,12 @@
    "diffs": [],
    "weekly_top": [
     [
-     "M R A",
-     1174
+     "Sudi Yampit 劉家揚",
+     1225
     ],
     [
-     "Sudi Yampit 劉家揚",
-     1099
+     "M R A",
+     1174
     ],
     [
      "Mr. Shadow",
@@ -7569,6 +7569,10 @@
     {
      "ts": "2026-12-05T22:28:09.911419+00:00",
      "text": "DON: IZAMLORD.ID 52 -> 62 (+10)"
+    },
+    {
+     "ts": "2026-12-05T23:17:32.299964+00:00",
+     "text": "DON: Sudi Yampit 劉家揚 1099 -> 1225 (+126)"
     }
    ],
    "warlogTried": true
