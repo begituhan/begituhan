@@ -87,6 +87,16 @@ const COMBOS = [
     tutorial: "https://www.youtube.com/watch?v=LCRZzIAhoeY",
     tutorialTitle: "EVERY ROOT RIDER VALK Army in TH17 — Blueprint CoC",
     link: ""
+  },
+  {
+    name: "Rank Naga TH15", th: 15, diff: "Sulit",
+    troops: [["Root Rider", 4], ["Valkyrie", 4], ["Healer", 5], ["Ice Golem", 2], ["Apprentice Warden", 1], ["Rocket Balloon", 4], ["Balon", 3], ["Headhunter", 2], ["Super Barbarian", 5], ["Archer", 4]],
+    spells: [["Invisibility", 4], ["Recall", 1], ["Overgrowth", 1], ["Revive", 1], ["Poison", 1]],
+    cc: "CC: 2 Yeti + 1 Rocket Balloon + 1 Balon + 1 Archer · Spell: 3× Totem · Mesin: Troop Launcher",
+    note: "Kombo push rank dari Bang Maul: Invisibility disiapin buat charge hero (RC/Dragon Duke), lalu Root Rider + Valkyrie masuk di belakang Warden & Healer. Overgrowth buat ngunci kompartemen inti, Revive disimpen buat hero yang tumbang. Link-nya juga nyediain Siege Barracks, Flame Flinger & Stone Slammer — pilih mesinnya pas mau nyerang. Tonton tutorialnya dulu, timing Invisibility-nya penentu.",
+    tutorial: "https://www.youtube.com/watch?v=ceveOteECeQ",
+    tutorialTitle: "Project Rank TH 15. Rank Naga 30. — Bang Maul",
+    link: "https://link.clashofclans.com/id?action=CopyArmy&army=h1p9e17_48-2p8e24_4-4p3e40_13-7p4e52_53i1x1-1x5-1x57-2x53-1x135d3x120u2x58-4x110-4x12-3x5-5x7-1x97-2x82-4x57-5x26-4x1-1x75-1x91-1x62s4x35-1x53-1x9-1x70-1x98"
   }
 ];
 
@@ -97,7 +107,10 @@ const TILE_COLORS = {
   "Pekka": "#334155", "Golem": "#57534e", "Penyihir": "#6d28d9", "Healer": "#db2777",
   "Minion": "#0369a1", "Mesin": "#64748b",
   "Rage": "#e11d48", "Freeze": "#38bdf8", "Zap": "#facc15", "Heal": "#4ade80",
-  "Poison": "#a3e635", "Haste": "#fb923c", "Recall": "#94a3b8", "Overgrowth": "#16a34a"
+  "Poison": "#a3e635", "Haste": "#fb923c", "Recall": "#94a3b8", "Overgrowth": "#16a34a",
+  "Ice Golem": "#7dd3fc", "Apprentice Warden": "#a78bfa", "Headhunter": "#f472b6",
+  "Rocket Balloon": "#c084fc", "Super Barbarian": "#f87171", "Archer": "#f9a8d4",
+  "Invisibility": "#94a3b8", "Revive": "#fda4af"
 };
 // Ikon asli CoC per nama tile -> file di assets/troops/ (PNG render resmi).
 // Kalau file ikon belum ada/gagal dimuat, tile otomatis balik ke kotak nama berwarna.
@@ -194,7 +207,7 @@ function renderBases() {
 
 let thFilter = "Semua";
 function renderChips() {
-  $("thChips").innerHTML = ["Semua", "TH19", "TH18", "TH17"].map(f =>
+  $("thChips").innerHTML = ["Semua", "TH19", "TH18", "TH17", "TH16", "TH15"].map(f =>
     `<button type="button" class="st-chip" data-f="${f}" aria-pressed="${thFilter === f}">${f}</button>`).join("");
   document.querySelectorAll(".st-chip").forEach(ch => ch.addEventListener("click", () => {
     thFilter = ch.dataset.f; renderChips(); renderCombos();
