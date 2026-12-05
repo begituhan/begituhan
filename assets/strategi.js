@@ -11,7 +11,8 @@
 //   th: 19,
 //   tags: ["War / CWL", "Anti Darat"],
 //   note: "Dipakai M R A — 2x war terakhir cuma kena 1 bintang.",
-//   isiCC: "2× Ice Golem + 1× Baby Dragon",
+//   isiCC: "2× Ice Golem + 1× Baby Dragon",   // teks (cadangan)
+//   isiCCTroops: [["Ice Golem", 2], ["Baby Dragon", 1]],  // tampil sbg tile ikon
 //   img: "assets/base/nama-file.jpg",        // screenshot layout dari game
 //   link: "https://link.clashofclans.com/…"  // link base dari dalam game
 // },
@@ -22,7 +23,9 @@ const BASES = [
 // {
 //   name, th, diff ("Mudah"|"Sedang"|"Sulit"),
 //   troops: [[nama, jumlah], ...], spells: [[nama, jumlah], ...],
-//   cc: "CC: … · Mesin: …",
+//   cc: "CC: … · Mesin: …",                       // teks ringkas (cadangan)
+//   ccTroops: [[nama, jumlah], ...],              // isi CC tampil sbg tile ikon
+//   ccSpells: [[nama, jumlah], ...], ccSiege: "nama mesin",
 //   note: "cara main singkat",
 //   tutorial: "https://www.youtube.com/watch?v=…", tutorialTitle: "judul video",
 //   link: ""   // link kombo (CopyArmy) dari game — kosongkan kalau belum ada
@@ -33,6 +36,7 @@ const COMBOS = [
     troops: [["Naga", 8], ["Balon", 14], ["Mesin", 1]],
     spells: [["Rage", 2], ["Freeze", 4], ["Poison", 1]],
     cc: "CC: 2 Balon + Rage",
+    ccTroops: [["Balon", 2]], ccSpells: [["Rage", 1]],
     note: "Sebar naga satu garis, balon ngikut di belakang. Bekukan Air Defense + Town Hall.",
     tutorial: "https://www.youtube.com/watch?v=flo_bhhSNUY",
     tutorialTitle: "Th19 Dragon Attack Strategy — ASHGAMING COC",
@@ -43,6 +47,7 @@ const COMBOS = [
     troops: [["Root Rider", 9], ["Valkyrie", 10], ["Penyihir", 2]],
     spells: [["Heal", 2], ["Rage", 1], ["Freeze", 3], ["Recall", 1]],
     cc: "CC: Siege Barracks + P.E.K.K.A",
+    ccTroops: [["P.E.K.K.A", 1]], ccSiege: "Siege Barracks",
     note: "Funnel dua sisi pakai King & Queen, rombongan masuk tengah, Recall buat putaran kedua. Di tutorialnya dibuka pakai Queen Charge + Rocket Backpack Dragon Duke.",
     tutorial: "https://www.youtube.com/watch?v=Rg4CE6xAXIQ",
     tutorialTitle: "NEW TH19 Root Rider Army! Queen Charge Root Rider — Tanjeed Gaming",
@@ -53,6 +58,7 @@ const COMBOS = [
     troops: [["Root Rider", 8], ["Valkyrie", 10], ["Healer", 4]],
     spells: [["Rage", 2], ["Heal", 1], ["Freeze", 2], ["Overgrowth", 1], ["Poison", 1]],
     cc: "CC: Troop Launcher + Valkyrie",
+    ccTroops: [["Valkyrie", 1]], ccSiege: "Troop Launcher",
     note: "Root Rider buka jalan di depan, Valkyrie sapu di belakangnya, Healer jaga rombongan tetap hidup. Aktifkan Eternal Tome Warden pas rombongan masuk inti base.",
     tutorial: "https://www.youtube.com/watch?v=oJkMMkvVO5I",
     tutorialTitle: "This ROOT RIDER Army Just Won't Stop 3-Starring — TH18 Legend 1",
@@ -63,6 +69,7 @@ const COMBOS = [
     troops: [["Lava", 3], ["Balon", 28], ["Minion", 5]],
     spells: [["Haste", 3], ["Freeze", 3], ["Rage", 1], ["Poison", 1]],
     cc: "CC: Battle Blimp + Balon",
+    ccTroops: [["Balon", 1]], ccSiege: "Battle Blimp",
     note: "Varian LaLo TH18 yang lagi meta: buka pakai Fireball Warden + Log Launcher buat ngambil pertahanan kunci, baru Lava nutupin Balon masuk. Timing Fireball-nya penentu — tonton tutorialnya dulu sebelum coba di war.",
     tutorial: "https://www.youtube.com/watch?v=ZAZIq1QpwqU",
     tutorialTitle: "Best TH18 Attack Strategy — Fireball Lavaloon — Blueprint CoC",
@@ -73,6 +80,7 @@ const COMBOS = [
     troops: [["E-Drag", 7], ["Balon", 8], ["Mesin", 1]],
     spells: [["Rage", 3], ["Freeze", 3], ["Zap", 2]],
     cc: "CC: Balon + Freeze",
+    ccTroops: [["Balon", 1]], ccSpells: [["Freeze", 1]],
     note: "Cari base rapat biar rantai listriknya nyambung. Warden mode udara.",
     tutorial: "https://www.youtube.com/watch?v=londC8DSbV0",
     tutorialTitle: "Th17 Electro Dragon Attack Strategy — Clash With Akash",
@@ -83,6 +91,7 @@ const COMBOS = [
     troops: [["Root Rider", 7], ["Valkyrie", 12], ["Penyihir", 3]],
     spells: [["Heal", 2], ["Rage", 1], ["Freeze", 2], ["Overgrowth", 1], ["Poison", 1]],
     cc: "CC: Siege Barracks + Valkyrie",
+    ccTroops: [["Valkyrie", 1]], ccSiege: "Siege Barracks",
     note: "Tutorialnya ngebahas 4 varian (Fireball, Log Launcher, Double Overgrowth, RC Charge). Mulai dari varian Log Launcher dulu yang paling gampang.",
     tutorial: "https://www.youtube.com/watch?v=LCRZzIAhoeY",
     tutorialTitle: "EVERY ROOT RIDER VALK Army in TH17 — Blueprint CoC",
@@ -93,6 +102,7 @@ const COMBOS = [
     troops: [["Root Rider", 4], ["Valkyrie", 4], ["Healer", 5], ["Ice Golem", 2], ["Apprentice Warden", 1], ["Rocket Balloon", 4], ["Balon", 3], ["Headhunter", 2], ["Super Barbarian", 5], ["Archer", 4]],
     spells: [["Invisibility", 4], ["Recall", 1], ["Overgrowth", 1], ["Revive", 1], ["Poison", 1]],
     cc: "CC: 2 Yeti + 1 Rocket Balloon + 1 Balon + 1 Archer · Spell: 3× Totem · Mesin: Troop Launcher",
+    ccTroops: [["Yeti", 2], ["Rocket Balloon", 1], ["Balon", 1], ["Archer", 1]], ccSpells: [["Totem", 3]], ccSiege: "Troop Launcher",
     note: "Kombo push rank dari Bang Maul: Invisibility disiapin buat charge hero (RC/Dragon Duke), lalu Root Rider + Valkyrie masuk di belakang Warden & Healer. Overgrowth buat ngunci kompartemen inti, Revive disimpen buat hero yang tumbang. Link-nya juga nyediain Siege Barracks, Flame Flinger & Stone Slammer — pilih mesinnya pas mau nyerang. Tonton tutorialnya dulu, timing Invisibility-nya penentu.",
     tutorial: "https://www.youtube.com/watch?v=ceveOteECeQ",
     tutorialTitle: "Project Rank TH 15. Rank Naga 30. — Bang Maul",
@@ -110,7 +120,9 @@ const TILE_COLORS = {
   "Poison": "#a3e635", "Haste": "#fb923c", "Recall": "#94a3b8", "Overgrowth": "#16a34a",
   "Ice Golem": "#7dd3fc", "Apprentice Warden": "#a78bfa", "Headhunter": "#f472b6",
   "Rocket Balloon": "#c084fc", "Super Barbarian": "#f87171", "Archer": "#f9a8d4",
-  "Invisibility": "#94a3b8", "Revive": "#fda4af"
+  "Invisibility": "#94a3b8", "Revive": "#fda4af",
+  "Yeti": "#78716c", "P.E.K.K.A": "#334155", "Totem": "#b45309",
+  "Siege Barracks": "#64748b", "Troop Launcher": "#64748b", "Battle Blimp": "#64748b"
 };
 // Ikon asli CoC per nama tile -> file di assets/troops/ (PNG render resmi).
 // Kalau file ikon belum ada/gagal dimuat, tile otomatis balik ke kotak nama berwarna.
@@ -175,14 +187,35 @@ function fallbackCopy(text, done) {
   ta.remove();
 }
 
-function tiles(list) {
+function tiles(list, mini) {
   return list.map(([n, c]) => {
     const slug = TILE_ICONS[n];
     const img = slug
       ? `<img class="st-tile-img" src="assets/troops/${slug}.png" alt="${esc(n)}" loading="lazy" onload="this.classList.add('ok')" onerror="this.remove()">`
       : "";
-    return `<div class="st-tile"><div class="st-tile-box" style="background:${TILE_COLORS[n] || "#475569"}">${img}<span class="st-tile-fb">${esc(n)}</span></div><div class="st-tile-name">${esc(n)}</div><div class="st-tile-n">×${c}</div></div>`;
+    return `<div class="st-tile${mini ? " mini" : ""}"><div class="st-tile-box" style="background:${TILE_COLORS[n] || "#475569"}">${img}<span class="st-tile-fb">${esc(n)}</span></div><div class="st-tile-name">${esc(n)}</div><div class="st-tile-n">×${c}</div></div>`;
   }).join("");
+}
+
+function siegeChip(name) {
+  const slug = TILE_ICONS[name];
+  const img = slug
+    ? `<img src="assets/troops/${slug}.png" alt="${esc(name)}" loading="lazy" onerror="this.remove()">`
+    : "";
+  return `<span class="st-siege">${img}Mesin: ${esc(name)}</span>`;
+}
+
+// Kotak CC visual: tile mini buat isi CC + spell CC, chip buat mesin.
+// Kalau entri belum punya data terstruktur, tampilkan teks cc lama.
+function ccBox(c) {
+  const list = [...(c.ccTroops || []), ...(c.ccSpells || [])];
+  if (!list.length && !c.ccSiege) {
+    return c.cc ? `<div><span class="st-cc">${esc(c.cc)}</span></div>` : "";
+  }
+  return `<div class="st-ccbox"><div class="st-cc-label">🏰 CC</div>`
+    + (list.length ? `<div class="st-tiles mini">${tiles(list, true)}</div>` : "")
+    + (c.ccSiege ? `<div>${siegeChip(c.ccSiege)}</div>` : "")
+    + `</div>`;
 }
 
 function renderBases() {
@@ -197,7 +230,9 @@ function renderBases() {
       </div>
       <div class="st-tags">${(b.tags || []).map(t => `<span class="st-tag">${esc(t)}</span>`).join("")}</div>
       ${b.note ? `<div class="st-note">${esc(b.note)}</div>` : ""}
-      ${b.isiCC ? `<div><span class="st-cc">🛡️ Isi CC: <b>${esc(b.isiCC)}</b></span></div>` : ""}
+      ${(b.isiCCTroops && b.isiCCTroops.length)
+        ? `<div class="st-ccbox"><div class="st-cc-label">🛡️ Isi CC</div><div class="st-tiles mini">${tiles(b.isiCCTroops, true)}</div></div>`
+        : b.isiCC ? `<div><span class="st-cc">🛡️ Isi CC: <b>${esc(b.isiCC)}</b></span></div>` : ""}
       <div class="st-actions">
         ${b.link ? `<a class="st-btn gold" href="${esc(b.link)}" target="_blank" rel="noopener">⚔️ Buka di Game</a>
         <button type="button" class="st-btn" data-copy="${esc(b.link)}">Salin Link</button>` : ""}
@@ -225,7 +260,7 @@ function renderCombos() {
       <div class="st-tiles">${tiles(c.troops)}</div>
       <div class="st-sec">Spell</div>
       <div class="st-tiles">${tiles(c.spells)}</div>
-      ${c.cc ? `<div><span class="st-cc">${esc(c.cc)}</span></div>` : ""}
+      ${ccBox(c)}
       ${c.note ? `<div class="st-note">${esc(c.note)}</div>` : ""}
       <div class="st-actions">
         <a class="st-btn red" href="${esc(c.tutorial)}" target="_blank" rel="noopener">▶ Tonton Tutorial</a>
