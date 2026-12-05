@@ -102,11 +102,44 @@ const TILE_COLORS = {
 // Ikon asli CoC per nama tile -> file di assets/troops/ (PNG render resmi).
 // Kalau file ikon belum ada/gagal dimuat, tile otomatis balik ke kotak nama berwarna.
 const TILE_ICONS = {
-  "Naga": "dragon", "Balon": "balloon", "Mesin": "mesin", "Root Rider": "root-rider",
-  "Valkyrie": "valkyrie", "Penyihir": "wizard", "Healer": "healer", "Lava": "lava-hound",
-  "Minion": "minion", "E-Drag": "electro-dragon",
-  "Rage": "rage", "Freeze": "freeze", "Poison": "poison", "Heal": "heal",
-  "Recall": "recall", "Overgrowth": "overgrowth", "Haste": "haste", "Zap": "lightning"
+  // Pasukan Elixir
+  "Barbarian": "barbarian", "Archer": "archer", "Giant": "giant", "Goblin": "goblin",
+  "Wall Breaker": "wall-breaker", "WB": "wall-breaker", "Balon": "balloon", "Balloon": "balloon",
+  "Penyihir": "wizard", "Wizard": "wizard", "Healer": "healer", "Naga": "dragon", "Dragon": "dragon",
+  "Pekka": "pekka", "P.E.K.K.A": "pekka", "Baby Dragon": "baby-dragon", "Miner": "miner",
+  "E-Drag": "electro-dragon", "Electro Dragon": "electro-dragon", "Yeti": "yeti",
+  "Dragon Rider": "dragon-rider", "Electro Titan": "electro-titan", "Root Rider": "root-rider",
+  "Thrower": "thrower", "Meteor Golem": "meteor-golem",
+  // Pasukan Dark Elixir
+  "Minion": "minion", "Hog": "hog-rider", "Hog Rider": "hog-rider", "Valkyrie": "valkyrie",
+  "Golem": "golem", "Witch": "witch", "Lava": "lava-hound", "Lava Hound": "lava-hound",
+  "Bowler": "bowler", "Ice Golem": "ice-golem", "Headhunter": "headhunter",
+  "Apprentice Warden": "apprentice-warden", "Druid": "druid", "Furnace": "furnace",
+  "Ruin Witch": "ruin-witch",
+  // Super Troops
+  "Super Barbarian": "super-barbarian", "Super Archer": "super-archer", "Super Giant": "super-giant",
+  "Super Wall Breaker": "super-wall-breaker", "Sneaky Goblin": "sneaky-goblin",
+  "Super Minion": "super-minion", "Super Valkyrie": "super-valkyrie", "Super Wizard": "super-wizard",
+  "Super Witch": "super-witch", "Inferno Dragon": "inferno-dragon", "Super Dragon": "super-dragon",
+  "Rocket Balloon": "rocket-balloon", "Super Bowler": "super-bowler", "Ice Hound": "ice-hound",
+  "Super Hog Rider": "super-hog-rider", "Super Miner": "super-miner", "Super Yeti": "super-yeti",
+  // Mesin Pengepungan
+  "Mesin": "mesin", "Wall Wrecker": "wall-wrecker", "Battle Blimp": "battle-blimp",
+  "Stone Slammer": "stone-slammer", "Siege Barracks": "siege-barracks", "Log Launcher": "log-launcher",
+  "Flame Flinger": "flame-flinger", "Battle Drill": "battle-drill", "Troop Launcher": "troop-launcher",
+  "Sky Wagon": "sky-wagon",
+  // Hero
+  "King": "barbarian-king", "Barbarian King": "barbarian-king", "Queen": "archer-queen",
+  "Archer Queen": "archer-queen", "Warden": "grand-warden", "Grand Warden": "grand-warden",
+  "RC": "royal-champion", "Royal Champion": "royal-champion", "Minion Prince": "minion-prince",
+  "Dragon Duke": "dragon-duke",
+  // Spell Elixir
+  "Zap": "lightning", "Lightning": "lightning", "Heal": "heal", "Rage": "rage", "Jump": "jump",
+  "Freeze": "freeze", "Clone": "clone", "Invisibility": "invisibility", "Recall": "recall",
+  "Revive": "revive", "Totem": "totem", "Heroic": "heroic",
+  // Spell Dark Elixir
+  "Poison": "poison", "Earthquake": "earthquake", "Haste": "haste", "Skeleton": "skeleton",
+  "Bat": "bat", "Overgrowth": "overgrowth", "Ice Block": "ice-block", "Angry": "angry"
 };
 const $ = id => document.getElementById(id);
 const esc = s => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
