@@ -54,6 +54,17 @@ const COMBOS = [
     link: ""
   },
   {
+    name: "Balloon Squad TH19", th: 19, diff: "Sulit",
+    troops: [["Balloon Squad", 15], ["Ice Hound", 1], ["Inferno Dragon", 4], ["Minion Squad", 1]],
+    spells: [["Haste", 4], ["Totem", 3], ["Earthquake", 3], ["Poison", 1]],
+    cc: "CC: 1 Ice Hound + 1 Inferno Dragon + 1 Balon · Spell: 2× Freeze + 1 Overgrowth · Mesin: Sky Wagon",
+    ccTroops: [["Ice Hound", 1], ["Inferno Dragon", 1], ["Balon", 1]], ccSpells: [["Freeze", 2], ["Overgrowth", 1]], ccSiege: "Sky Wagon",
+    note: "Kombo udara Legend League dari Opi: inti serangannya 15 Balloon Squad (1 squad = 4 Balon) dikawal Ice Hound sebagai tank udara dan Inferno Dragon buat ngabisin pertahanan berat. Dibuka pakai charge hero — Dragon Duke pakai Rocket Backpack, Warden mode udara (Life Gem + Eternal Tome). Haste buat ngebut rombongan balon, Earthquake buat ngerusak tembok & bangunan kunci, Minion Squad buat bersih-bersih di akhir. Link-nya juga nyediain 3 pilihan mesin (Troop Launcher, Stone Slammer, Flame Flinger) — pilih pas mau nyerang. Tonton tutorialnya dulu, urutan charge hero-nya penentu.",
+    tutorial: "https://www.youtube.com/watch?v=scduNstk6MA",
+    tutorialTitle: "TH19 META IS BROKEN! Balloon Squad + Rocket Backpack — Opi",
+    link: "https://link.clashofclans.com/en?action=CopyArmy&army=h2m1p16e5_4-6p17e35_43-1p9e48_17-7p4e53_59i2x188-1x76-1x63-1x5d2x5-1x70u15x199-1x76-4x63-1x198-1x135-1x62-1x91s4x11-3x120-3x10-1x9"
+  },
+  {
     name: "Root Rider Valkyrie", th: 18, diff: "Sedang",
     troops: [["Root Rider", 8], ["Valkyrie", 10], ["Healer", 4]],
     spells: [["Rage", 2], ["Heal", 1], ["Freeze", 2], ["Overgrowth", 1], ["Poison", 1]],
@@ -122,6 +133,7 @@ const TILE_COLORS = {
   "Rocket Balloon": "#c084fc", "Super Barbarian": "#f87171", "Archer": "#f9a8d4",
   "Invisibility": "#94a3b8", "Revive": "#fda4af",
   "Yeti": "#78716c", "P.E.K.K.A": "#334155", "Totem": "#b45309",
+  "Balloon Squad": "#7c3aed", "Minion Squad": "#0369a1", "Ice Hound": "#0ea5e9", "Inferno Dragon": "#b91c1c",
   "Siege Barracks": "#64748b", "Troop Launcher": "#64748b", "Battle Blimp": "#64748b"
 };
 // Ikon asli CoC per nama tile -> file di assets/troops/ (PNG render resmi).
@@ -135,6 +147,7 @@ const TILE_ICONS = {
   "E-Drag": "electro-dragon", "Electro Dragon": "electro-dragon", "Yeti": "yeti",
   "Dragon Rider": "dragon-rider", "Electro Titan": "electro-titan", "Root Rider": "root-rider",
   "Thrower": "thrower", "Meteor Golem": "meteor-golem",
+  "Balloon Squad": "balloon-squad", "Minion Squad": "minion-squad",
   // Pasukan Dark Elixir
   "Minion": "minion", "Hog": "hog-rider", "Hog Rider": "hog-rider", "Valkyrie": "valkyrie",
   "Golem": "golem", "Witch": "witch", "Lava": "lava-hound", "Lava Hound": "lava-hound",
