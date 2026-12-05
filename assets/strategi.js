@@ -99,6 +99,15 @@ const TILE_COLORS = {
   "Rage": "#e11d48", "Freeze": "#38bdf8", "Zap": "#facc15", "Heal": "#4ade80",
   "Poison": "#a3e635", "Haste": "#fb923c", "Recall": "#94a3b8", "Overgrowth": "#16a34a"
 };
+// Ikon asli CoC per nama tile -> file di assets/troops/ (PNG render resmi).
+// Kalau file ikon belum ada/gagal dimuat, tile otomatis balik ke kotak nama berwarna.
+const TILE_ICONS = {
+  "Naga": "dragon", "Balon": "balloon", "Mesin": "mesin", "Root Rider": "root-rider",
+  "Valkyrie": "valkyrie", "Penyihir": "wizard", "Healer": "healer", "Lava": "lava-hound",
+  "Minion": "minion", "E-Drag": "electro-dragon",
+  "Rage": "rage", "Freeze": "freeze", "Poison": "poison", "Heal": "heal",
+  "Recall": "recall", "Overgrowth": "overgrowth", "Haste": "haste", "Zap": "lightning"
+};
 const $ = id => document.getElementById(id);
 const esc = s => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 
@@ -121,9 +130,13 @@ function fallbackCopy(text, done) {
 }
 
 function tiles(list) {
-  return list.map(([n, c]) =>
-    `<div class="st-tile"><div class="st-tile-box" style="background:${TILE_COLORS[n] || "#475569"}">${esc(n)}</div><div class="st-tile-n">×${c}</div></div>`
-  ).join("");
+  return list.map(([n, c]) => {
+    const slug = TILE_ICONS[n];
+    const img = slug
+      ? `<img class="st-tile-img" src="assets/troops/${slug}.png" alt="${esc(n)}" loading="lazy" onload="this.classList.add('ok')" onerror="this.remove()">`
+      : "";
+    return `<div class="st-tile"><div class="st-tile-box" style="background:${TILE_COLORS[n] || "#475569"}">${img}<span class="st-tile-fb">${esc(n)}</span></div><div class="st-tile-name">${esc(n)}</div><div class="st-tile-n">×${c}</div></div>`;
+  }).join("");
 }
 
 function renderBases() {
