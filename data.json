@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T13:53:33.893174+00:00",
+ "generated": "2026-12-05T14:43:59.639361+00:00",
  "clans": {
   "#LJVCL2R2": {
    "tag": "#LJVCL2R2",
@@ -625,7 +625,7 @@
  "wars": {
   "#LJVCL2R2": {
    "state": "notInWar",
-   "fetched": "2026-12-05T13:53:33.893174+00:00",
+   "fetched": "2026-12-05T14:43:59.639361+00:00",
    "size": null,
    "perMember": null,
    "prepStart": null,
@@ -713,6 +713,13 @@
      "looted": 10087
     },
     {
+     "tag": "#8PUP0Q0JU",
+     "name": "Mrc",
+     "attacks": 0,
+     "limit": 5,
+     "looted": 0
+    },
+    {
      "tag": "#9UCPCYGR2",
      "name": "DamSatoru",
      "attacks": 6,
@@ -797,7 +804,7 @@
    "wars": {
     "#8J9LRRP90": {
      "state": "warEnded",
-     "fetched": "2026-12-05T13:53:33.893174+00:00",
+     "fetched": "2026-12-05T14:43:59.639361+00:00",
      "size": 30,
      "perMember": null,
      "prepStart": "20261201T094405.000Z",
@@ -1656,7 +1663,7 @@
     },
     "#8J9G29JCG": {
      "state": "warEnded",
-     "fetched": "2026-12-05T13:53:33.893174+00:00",
+     "fetched": "2026-12-05T14:43:59.639361+00:00",
      "size": 30,
      "perMember": null,
      "prepStart": "20261202T094411.000Z",
@@ -2401,7 +2408,7 @@
     },
     "#8J9J8QRV0": {
      "state": "warEnded",
-     "fetched": "2026-12-05T13:53:33.893174+00:00",
+     "fetched": "2026-12-05T14:43:59.639361+00:00",
      "size": 30,
      "perMember": null,
      "prepStart": "20261203T094515.000Z",
@@ -3200,7 +3207,7 @@
     },
     "#8J9UQGUCG": {
      "state": "inWar",
-     "fetched": "2026-12-05T13:53:33.893174+00:00",
+     "fetched": "2026-12-05T14:43:59.639361+00:00",
      "size": 30,
      "perMember": null,
      "prepStart": "20261204T094548.000Z",
@@ -3210,9 +3217,9 @@
       "tag": "#LJVCL2R2",
       "name": "BIG COMBAT",
       "level": 18,
-      "stars": 63,
-      "pct": 70.0,
-      "attacks": 21,
+      "stars": 66,
+      "pct": 73.33333333333333,
+      "attacks": 22,
       "badge": "https://api-assets.clashofclans.com/badges/200/CPOBwdCpXBgjvYC5Q315l4LRCIuW-qBjSIFHrLPIikQ.png",
       "members": [
        {
@@ -3221,7 +3228,13 @@
         "th": 19,
         "pos": 1,
         "defended": 0,
-        "attacks": []
+        "attacks": [
+         {
+          "stars": 3,
+          "pct": 100,
+          "order": 34
+         }
+        ]
        },
        {
         "tag": "#9UCPCYGR2",
@@ -3242,7 +3255,7 @@
         "name": "Sudi Yampit 劉家揚",
         "th": 19,
         "pos": 3,
-        "defended": 0,
+        "defended": 1,
         "attacks": [
          {
           "stars": 3,
@@ -3306,7 +3319,7 @@
         "name": "Shogun125",
         "th": 16,
         "pos": 10,
-        "defended": 0,
+        "defended": 1,
         "attacks": []
        },
        {
@@ -3430,7 +3443,7 @@
         "name": "Andy Af",
         "th": 14,
         "pos": 24,
-        "defended": 0,
+        "defended": 1,
         "attacks": [
          {
           "stars": 3,
@@ -3587,9 +3600,9 @@
       "tag": "#2JVV0PL9L",
       "name": "지유월드",
       "level": 4,
-      "stars": 20,
-      "pct": 26.966666666666665,
-      "attacks": 11,
+      "stars": 26,
+      "pct": 33.53333333333333,
+      "attacks": 14,
       "badge": "https://api-assets.clashofclans.com/badges/200/ZR2qF-OuWEVK5HsVAo8cl9ZUfjB6ePlt8oPypWrWrRw.png",
       "members": [
        {
@@ -3597,7 +3610,7 @@
         "name": "뭉기",
         "th": 19,
         "pos": 1,
-        "defended": 0,
+        "defended": 1,
         "attacks": []
        },
        {
@@ -3614,7 +3627,13 @@
         "th": 17,
         "pos": 3,
         "defended": 1,
-        "attacks": []
+        "attacks": [
+         {
+          "stars": 2,
+          "pct": 60,
+          "order": 36
+         }
+        ]
        },
        {
         "tag": "#GVRLR9G9R",
@@ -3660,7 +3679,13 @@
         "th": 14,
         "pos": 8,
         "defended": 0,
-        "attacks": []
+        "attacks": [
+         {
+          "stars": 2,
+          "pct": 66,
+          "order": 33
+         }
+        ]
        },
        {
         "tag": "#YGPRYRJVL",
@@ -3772,7 +3797,13 @@
         "th": 13,
         "pos": 22,
         "defended": 1,
-        "attacks": []
+        "attacks": [
+         {
+          "stars": 2,
+          "pct": 71,
+          "order": 35
+         }
+        ]
        },
        {
         "tag": "#R2YGRRVL9",
@@ -3903,7 +3934,7 @@
     },
     "#8JP0RRG2U": {
      "state": "preparation",
-     "fetched": "2026-12-05T13:53:33.893174+00:00",
+     "fetched": "2026-12-05T14:43:59.639361+00:00",
      "size": 30,
      "perMember": null,
      "prepStart": "20261205T094555.000Z",
@@ -4415,7 +4446,7 @@
    },
    "season": "2026-12-01",
    "state": "inWar",
-   "fetched": "2026-12-05T13:53:33.893174+00:00",
+   "fetched": "2026-12-05T14:43:59.639361+00:00",
    "clans": [
     {
      "tag": "#2U22UJ29J",
@@ -6278,6 +6309,13 @@
       "attacks": 6,
       "limit": 6,
       "looted": 10087
+     },
+     {
+      "tag": "#8PUP0Q0JU",
+      "name": "Mrc",
+      "attacks": 0,
+      "limit": 5,
+      "looted": 0
      },
      {
       "tag": "#9UCPCYGR2",
