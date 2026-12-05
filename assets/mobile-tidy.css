@@ -28,13 +28,13 @@
   .grid{gap:8px}
   .fold>summary{padding:13px 14px;font-size:.95rem}
 
-  /* 3. Bilah bawah: 5 tombol, ikon + label jelas, lencana di pojok ikon */
+  /* 3. Bilah bawah: 6 tombol (termasuk Strategi), ikon + label jelas, lencana di pojok ikon */
   .nav{padding:4px 6px calc(4px + var(--sab))}
   .nav a,.nav .nav-more{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:6px 0;font-size:.72rem;font-weight:600;color:var(--mut);background:none;border:0;border-radius:12px;min-height:50px;position:relative}
   .nav a svg,.nav .nav-more svg{width:22px;height:22px}
   .nav a.nav-hide{display:none}
   /* Sebelum mobile-tidy.js jalan (saat muat ulang), sembunyikan tombol non-utama agar bilah bawah tidak berubah bentuk. */
-  .nav>a:not([data-view=overview]):not([data-view=war]):not([data-view=members]):not([data-view=alat]){display:none}
+  .nav>a:not([data-view=overview]):not([data-view=war]):not([data-view=members]):not([data-view=alat]):not([href$="strategi.html"]){display:none}
   .nav a[aria-current=page],.nav .nav-more[aria-current=page]{color:var(--text)}
   .nav a[aria-current=page]::after,.nav .nav-more[aria-current=page]::after{content:"";position:absolute;top:0;left:30%;right:30%;height:3px;border-radius:0 0 3px 3px;background:var(--accent)}
   .nav a .nbadge{position:absolute;top:2px;left:calc(50% + 6px);min-width:16px;height:16px;font-size:.62rem;line-height:16px;padding:0 4px}
