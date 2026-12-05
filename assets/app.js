@@ -178,7 +178,8 @@ function setView(v, keepScroll) {
 }
 document.addEventListener('click', e => {
   const a = e.target.closest('.nav a, [data-go]'); if (!a) return;
-  e.preventDefault(); setView(a.dataset.view || a.dataset.go);
+  const v = a.dataset.view || a.dataset.go; if (!v) return;
+  e.preventDefault(); setView(v);
 });
 
 // Persentase dibulatkan 1 desimal: 3.2666667 -> 3.3, 100 -> 100
