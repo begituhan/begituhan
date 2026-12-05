@@ -17,6 +17,14 @@
 //   link: "https://link.clashofclans.com/…"  // link base dari dalam game
 // },
 const BASES = [
+  {
+    name: "Base War TH19 #1",
+    th: 19,
+    tags: ["War", "CWL"],
+    note: "Base war TH19 dari link layout resmi.",
+    img: "",
+    link: "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAAPgAAAAJlheVuHj-gNRIHn2kHm2Cp"
+  }
 ];
 
 // Format entri COMBOS:
