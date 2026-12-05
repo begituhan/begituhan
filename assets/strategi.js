@@ -22,6 +22,8 @@ const BASES = [
     th: 19,
     tags: ["War", "CWL"],
     note: "Base war TH19 dari link layout resmi.",
+    isiCC: "2 Ice Golem + 5 Headhunter",
+    isiCCTroops: [["Ice Golem", 2], ["Headhunter", 5]],
     img: "",
     link: "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAAPgAAAAJlheVuHj-gNRIHn2kHm2Cp"
   }
