@@ -23,6 +23,12 @@
     links.forEach(function (a) {
       if (PRIMARY.indexOf(a.dataset.view) < 0) { a.classList.add('nav-hide'); hidden.push(a); }
     });
+
+    /* Strategi (tautan halaman, tanpa data-view): jadikan tombol bilah bawah, tepat sebelum Alat.
+       Urutan bilah: Ringkasan, War, Anggota, Strategi, Alat, Lainnya. */
+    var strat = nav.querySelector('a[href$="strategi.html"]');
+    var alat = nav.querySelector('a[data-view="alat"]');
+    if (strat && alat) alat.parentNode.insertBefore(strat, alat);
     if (!hidden.length) return;
 
     var more = document.createElement('button');
