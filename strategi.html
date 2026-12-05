@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Strategi — BIG COMBAT</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/style.css?v=1c6f6899" />
+<script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<style>
+  .st-wrap{max-width:860px;margin:0 auto;padding:18px 16px 48px}
+  .st-head{background:linear-gradient(135deg,#0d1426,#16264d);border:1px solid var(--line);border-radius:var(--r-lg);padding:18px;color:#eef2ff}
+  .st-head h1{font-family:var(--f-display);font-size:1.45rem;margin:0 0 4px}
+  .st-head p{margin:0;font-size:.85rem;opacity:.78}
+  .st-back{display:inline-block;margin-bottom:12px;color:var(--mut);text-decoration:none;font-weight:600;font-size:.85rem}
+  .st-back:hover{color:var(--text)}
+  .st-tabs{display:flex;gap:8px;margin:16px 0 6px}
+  .st-tab{flex:1;cursor:pointer;border:1px solid var(--line);background:var(--surface);color:var(--mut);font:600 .95rem var(--f-body);border-radius:12px;padding:11px 8px}
+  .st-tab[aria-selected="true"]{background:#f2b93b;border-color:#f2b93b;color:#131a2e;font-weight:700}
+  .st-chips{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0 4px}
+  .st-chip{cursor:pointer;border-radius:999px;padding:5px 13px;font:600 .8rem var(--f-body);border:1px solid var(--line);background:transparent;color:var(--mut)}
+  .st-chip[aria-pressed="true"]{background:#f2b93b;border-color:#f2b93b;color:#131a2e;font-weight:700}
+  .st-list{display:flex;flex-direction:column;gap:12px;margin-top:12px}
+  .st-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-md);padding:14px 16px}
+  .st-card-top{display:flex;justify-content:space-between;align-items:center;gap:8px}
+  .st-name{font-weight:700;font-size:1rem}
+  .st-badges{display:flex;gap:5px;align-items:center;flex:none}
+  .st-th{background:#f2b93b;color:#131a2e;font-weight:800;font-size:.7rem;border-radius:6px;padding:2px 7px}
+  .st-diff{font-size:.72rem;border:1px solid var(--line);border-radius:999px;padding:2px 8px;color:var(--mut)}
+  .st-tags{display:flex;gap:5px;margin-top:7px;flex-wrap:wrap}
+  .st-tag{font-size:.72rem;border:1px solid var(--line);border-radius:999px;padding:2px 8px;color:var(--mut)}
+  .st-img{width:100%;border-radius:12px;border:1px solid var(--line);margin-bottom:12px;display:block}
+  .st-tiles{display:flex;gap:6px;margin-top:11px;flex-wrap:wrap}
+  .st-tile{width:52px;text-align:center}
+  .st-tile-box{width:44px;height:44px;margin:0 auto;border-radius:10px;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:800;font-size:.58rem;line-height:1.15;padding:2px;text-align:center}
+  .st-tile-n{font-size:.72rem;font-weight:700;margin-top:2px}
+  .st-sec{font-size:.7rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--mut);margin-top:12px}
+  .st-cc{display:inline-block;margin-top:10px;background:rgba(242,185,59,.14);border:1px solid rgba(242,185,59,.45);color:var(--text);font-weight:700;font-size:.8rem;border-radius:8px;padding:5px 10px}
+  .st-cc b{color:#f2b93b}
+  .st-note{font-size:.85rem;color:var(--mut);margin-top:8px}
+  .st-tut-src{font-size:.75rem;color:var(--mut);margin-top:6px}
+  .st-actions{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}
+  .st-btn{flex:1;min-width:130px;cursor:pointer;text-align:center;text-decoration:none;font:700 .85rem var(--f-body);border-radius:9px;padding:10px 8px;border:1px solid var(--line);background:transparent;color:var(--text)}
+  .st-btn.gold{background:#f2b93b;border-color:#f2b93b;color:#131a2e}
+  .st-btn.red{background:#dc2626;border-color:#dc2626;color:#fff}
+  .st-soon{margin-top:12px;font-size:.8rem;color:var(--mut);border:1px dashed var(--line);border-radius:9px;padding:9px 12px;text-align:center}
+  .st-empty{border:1px dashed var(--line);border-radius:var(--r-md);padding:28px 20px;text-align:center;color:var(--mut);margin-top:12px;font-size:.92rem}
+  .st-empty .big{font-size:1.6rem;display:block;margin-bottom:8px}
+  .st-foot{margin-top:22px;text-align:center;font-size:.75rem;color:var(--mut)}
+  #stToast{position:fixed;left:50%;bottom:26px;transform:translateX(-50%) translateY(20px);background:#f2b93b;color:#131a2e;font-weight:700;font-size:.85rem;border-radius:999px;padding:9px 18px;opacity:0;pointer-events:none;transition:.25s;z-index:50}
+  #stToast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+</style>
+</head>
+<body>
+<div class="st-wrap">
+  <a class="st-back" href="index.html">← Kembali ke Dashboard</a>
+  <div class="st-head">
+    <h1>⚔️ Strategi</h1>
+    <p>BIG COMBAT #LJVCL2R2 · Base war &amp; kombo serangan andalan clan — lihat, contek, gas serang.</p>
+  </div>
+
+  <div class="st-tabs" role="tablist">
+    <button type="button" class="st-tab" id="tabBtnBase" role="tab" aria-selected="true">🛡️ Base War</button>
+    <button type="button" class="st-tab" id="tabBtnKombo" role="tab" aria-selected="false">⚔️ Kombo Serangan</button>
+  </div>
+
+  <section id="panelBase" role="tabpanel">
+    <div class="st-list" id="baseList"></div>
+    <div class="st-empty" id="baseEmpty" hidden>
+      <span class="big">🛡️</span>
+      Belum ada base dipajang — kirim screenshot + link base ke leader buat ditambahin di sini.
+    </div>
+  </section>
+
+  <section id="panelKombo" role="tabpanel" hidden>
+    <div class="st-chips" id="thChips"></div>
+    <div class="st-list" id="comboList"></div>
+  </section>
+
+  <div class="st-foot">Link base &amp; link kombo ditambah leader dari kiriman anggota. Tutorial dari kreator CoC di YouTube.</div>
+</div>
+<div id="stToast">Link tersalin ✅</div>
+<script src="assets/strategi.js?v=1"></script>
+</body>
+</html>
