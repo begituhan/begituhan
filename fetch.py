@@ -245,7 +245,7 @@ def main():
 
     # CWL (awal bulan): grup liga + war tiap ronde
     cwl = {}
-    lg = api(f"/clans/{enc(TAG)}/leaguegroup")
+    lg = api(f"/clans/{enc(TAG)}/currentwar/leaguegroup")
     if lg:
         rounds = []
         for r in lg.get("rounds", []):
