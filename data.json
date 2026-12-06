@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T13:44:43.723810+00:00",
+ "generated": "2026-12-06T14:32:26.399331+00:00",
  "clans": {
   "#LJVCL2R2": {
    "tag": "#LJVCL2R2",
@@ -26,7 +26,7 @@
      "name": "Mr. Shadow",
      "role": "admin",
      "th": 19,
-     "trophies": 510,
+     "trophies": 536,
      "donations": 1020,
      "received": 911,
      "rank": 1,
@@ -612,7 +612,7 @@
  "wars": {
   "#LJVCL2R2": {
    "state": "notInWar",
-   "fetched": "2026-12-06T13:44:43.723810+00:00",
+   "fetched": "2026-12-06T14:32:26.399331+00:00",
    "size": null,
    "perMember": null,
    "prepStart": null,
@@ -819,7 +819,7 @@
    "wars": {
     "#8J9LRRP90": {
      "state": "warEnded",
-     "fetched": "2026-12-06T13:44:43.723810+00:00",
+     "fetched": "2026-12-06T14:32:26.399331+00:00",
      "size": 30,
      "perMember": null,
      "prepStart": "20261201T094405.000Z",
@@ -1678,7 +1678,7 @@
     },
     "#8J9G29JCG": {
      "state": "warEnded",
-     "fetched": "2026-12-06T13:44:43.723810+00:00",
+     "fetched": "2026-12-06T14:32:26.399331+00:00",
      "size": 30,
      "perMember": null,
      "prepStart": "20261202T094411.000Z",
@@ -2423,7 +2423,7 @@
     },
     "#8J9J8QRV0": {
      "state": "warEnded",
-     "fetched": "2026-12-06T13:44:43.723810+00:00",
+     "fetched": "2026-12-06T14:32:26.399331+00:00",
      "size": 30,
      "perMember": null,
      "prepStart": "20261203T094515.000Z",
@@ -3222,7 +3222,7 @@
     },
     "#8J9UQGUCG": {
      "state": "warEnded",
-     "fetched": "2026-12-06T13:44:43.723810+00:00",
+     "fetched": "2026-12-06T14:32:26.399331+00:00",
      "size": 30,
      "perMember": null,
      "prepStart": "20261204T094548.000Z",
@@ -4051,7 +4051,7 @@
     },
     "#8JP0RRG2U": {
      "state": "inWar",
-     "fetched": "2026-12-06T13:44:43.723810+00:00",
+     "fetched": "2026-12-06T14:32:26.399331+00:00",
      "size": 30,
      "perMember": null,
      "prepStart": "20261205T094555.000Z",
@@ -4221,7 +4221,7 @@
         "name": "Feit4N-QC",
         "th": 15,
         "pos": 19,
-        "defended": 0,
+        "defended": 1,
         "attacks": [
          {
           "stars": 3,
@@ -4371,7 +4371,7 @@
         "name": "Dandi DND",
         "th": 12,
         "pos": 40,
-        "defended": 0,
+        "defended": 1,
         "attacks": []
        },
        {
@@ -4402,9 +4402,9 @@
       "tag": "#2U22UJ29J",
       "name": "36 Xứ Thanh Hoa",
       "level": 8,
-      "stars": 34,
-      "pct": 44.266666666666666,
-      "attacks": 16,
+      "stars": 38,
+      "pct": 49.63333333333333,
+      "attacks": 18,
       "badge": "https://api-assets.clashofclans.com/badges/200/-mz69f_i3pJODu32HOvMOpuoWJZmAKpY6qOVtr_DgI0.png",
       "members": [
        {
@@ -4545,7 +4545,13 @@
         "th": 16,
         "pos": 13,
         "defended": 1,
-        "attacks": []
+        "attacks": [
+         {
+          "stars": 2,
+          "pct": 85,
+          "order": 33
+         }
+        ]
        },
        {
         "tag": "#GCYY0Y0RR",
@@ -4719,7 +4725,13 @@
         "th": 11,
         "pos": 45,
         "defended": 0,
-        "attacks": []
+        "attacks": [
+         {
+          "stars": 2,
+          "pct": 76,
+          "order": 32
+         }
+        ]
        },
        {
         "tag": "#R2R8Y0JJR",
@@ -4748,7 +4760,7 @@
     },
     "#8JP8VJUYU": {
      "state": "preparation",
-     "fetched": "2026-12-06T13:44:43.723810+00:00",
+     "fetched": "2026-12-06T14:32:26.399331+00:00",
      "size": 30,
      "perMember": null,
      "prepStart": "20261206T094808.000Z",
@@ -5260,7 +5272,7 @@
    },
    "season": "2026-12-01",
    "state": "inWar",
-   "fetched": "2026-12-06T13:44:43.723810+00:00",
+   "fetched": "2026-12-06T14:32:26.399331+00:00",
    "clans": [
     {
      "tag": "#2U22UJ29J",
