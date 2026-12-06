@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T19:52:55.949739+00:00",
+ "generated": "2026-12-06T20:41:20.780559+00:00",
  "clans": {
   "#LJVCL2R2": {
    "tag": "#LJVCL2R2",
@@ -40,7 +40,7 @@
      "role": "leader",
      "th": 19,
      "trophies": 803,
-     "donations": 1706,
+     "donations": 1951,
      "received": 1070,
      "rank": 2,
      "capitalContributions": 0,
@@ -132,7 +132,7 @@
      "th": 17,
      "trophies": 413,
      "donations": 113,
-     "received": 585,
+     "received": 670,
      "rank": 9,
      "capitalContributions": 0,
      "league": "Unranked",
@@ -234,9 +234,9 @@
      "name": "M R A",
      "role": "admin",
      "th": 15,
-     "trophies": 320,
+     "trophies": 383,
      "donations": 284,
-     "received": 249,
+     "received": 332,
      "rank": 17,
      "capitalContributions": 0,
      "league": "Unranked",
@@ -390,9 +390,9 @@
      "name": "Setya",
      "role": "admin",
      "th": 13,
-     "trophies": 346,
+     "trophies": 376,
      "donations": 235,
-     "received": 715,
+     "received": 792,
      "rank": 29,
      "capitalContributions": 0,
      "league": "Unranked",
@@ -612,7 +612,7 @@
  "wars": {
   "#LJVCL2R2": {
    "state": "notInWar",
-   "fetched": "2026-12-06T19:52:55.949739+00:00",
+   "fetched": "2026-12-06T20:41:20.780559+00:00",
    "size": null,
    "perMember": null,
    "prepStart": null,
@@ -840,7 +840,7 @@
    "wars": {
     "#8J9LRRP90": {
      "state": "warEnded",
-     "fetched": "2026-12-06T19:52:55.949739+00:00",
+     "fetched": "2026-12-06T20:41:20.780559+00:00",
      "size": 30,
      "perMember": null,
      "prepStart": "20261201T094405.000Z",
@@ -1699,7 +1699,7 @@
     },
     "#8J9G29JCG": {
      "state": "warEnded",
-     "fetched": "2026-12-06T19:52:55.949739+00:00",
+     "fetched": "2026-12-06T20:41:20.780559+00:00",
      "size": 30,
      "perMember": null,
      "prepStart": "20261202T094411.000Z",
@@ -2444,7 +2444,7 @@
     },
     "#8J9J8QRV0": {
      "state": "warEnded",
-     "fetched": "2026-12-06T19:52:55.949739+00:00",
+     "fetched": "2026-12-06T20:41:20.780559+00:00",
      "size": 30,
      "perMember": null,
      "prepStart": "20261203T094515.000Z",
@@ -3243,7 +3243,7 @@
     },
     "#8J9UQGUCG": {
      "state": "warEnded",
-     "fetched": "2026-12-06T19:52:55.949739+00:00",
+     "fetched": "2026-12-06T20:41:20.780559+00:00",
      "size": 30,
      "perMember": null,
      "prepStart": "20261204T094548.000Z",
@@ -4072,7 +4072,7 @@
     },
     "#8JP0RRG2U": {
      "state": "inWar",
-     "fetched": "2026-12-06T19:52:55.949739+00:00",
+     "fetched": "2026-12-06T20:41:20.780559+00:00",
      "size": 30,
      "perMember": null,
      "prepStart": "20261205T094555.000Z",
@@ -4082,9 +4082,9 @@
       "tag": "#LJVCL2R2",
       "name": "BIG COMBAT",
       "level": 18,
-      "stars": 65,
-      "pct": 72.7,
-      "attacks": 23,
+      "stars": 68,
+      "pct": 76.03333333333333,
+      "attacks": 24,
       "badge": "https://api-assets.clashofclans.com/badges/200/CPOBwdCpXBgjvYC5Q315l4LRCIuW-qBjSIFHrLPIikQ.png",
       "members": [
        {
@@ -4391,7 +4391,13 @@
         "th": 13,
         "pos": 36,
         "defended": 1,
-        "attacks": []
+        "attacks": [
+         {
+          "stars": 3,
+          "pct": 100,
+          "order": 46
+         }
+        ]
        },
        {
         "tag": "#Y9GGYJ8U9",
@@ -4761,7 +4767,7 @@
         "name": "Đức Thịnh",
         "th": 12,
         "pos": 36,
-        "defended": 0,
+        "defended": 1,
         "attacks": []
        },
        {
@@ -4853,7 +4859,7 @@
     },
     "#8JP8VJUYU": {
      "state": "preparation",
-     "fetched": "2026-12-06T19:52:55.949739+00:00",
+     "fetched": "2026-12-06T20:41:20.780559+00:00",
      "size": 30,
      "perMember": null,
      "prepStart": "20261206T094808.000Z",
@@ -5365,7 +5371,7 @@
    },
    "season": "2026-12-01",
    "state": "inWar",
-   "fetched": "2026-12-06T19:52:55.949739+00:00",
+   "fetched": "2026-12-06T20:41:20.780559+00:00",
    "clans": [
     {
      "tag": "#2U22UJ29J",
@@ -7373,7 +7379,7 @@
    "weekly_top": [
     [
      "M R A",
-     1706
+     1951
     ],
     [
      "Sudi Yampit 劉家揚",
@@ -7413,10 +7419,6 @@
     ]
    ],
    "changes": [
-    {
-     "ts": "2026-11-29T02:38:24.396417+00:00",
-     "text": "DON: miquella 2209 -> 2247 (+38)"
-    },
     {
      "ts": "2026-11-29T05:43:48.419794+00:00",
      "text": "DON: M R A 15233 -> 15361 (+128)"
@@ -8612,6 +8614,10 @@
     {
      "ts": "2026-12-06T19:52:55.949739+00:00",
      "text": "DON: R-1Az 757 -> 832 (+75)"
+    },
+    {
+     "ts": "2026-12-06T20:41:20.780559+00:00",
+     "text": "DON: M R A 1706 -> 1951 (+245)"
     }
    ],
    "warlogTried": true
