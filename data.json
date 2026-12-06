@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T18:03:17.399970+00:00",
+ "generated": "2026-12-06T18:56:08.910859+00:00",
  "clans": {
   "#LJVCL2R2": {
    "tag": "#LJVCL2R2",
@@ -118,7 +118,7 @@
      "role": "admin",
      "th": 17,
      "trophies": 648,
-     "donations": 677,
+     "donations": 754,
      "received": 130,
      "rank": 8,
      "capitalContributions": 0,
@@ -390,8 +390,8 @@
      "name": "Setya",
      "role": "admin",
      "th": 13,
-     "trophies": 322,
-     "donations": 226,
+     "trophies": 346,
+     "donations": 235,
      "received": 638,
      "rank": 29,
      "capitalContributions": 0,
@@ -416,9 +416,9 @@
      "name": "kepin",
      "role": "admin",
      "th": 13,
-     "trophies": 178,
+     "trophies": 236,
      "donations": 60,
-     "received": 618,
+     "received": 704,
      "rank": 31,
      "capitalContributions": 0,
      "league": "Unranked",
@@ -429,7 +429,7 @@
      "name": "R-2Az",
      "role": "member",
      "th": 13,
-     "trophies": 452,
+     "trophies": 463,
      "donations": 0,
      "received": 227,
      "rank": 32,
@@ -612,7 +612,7 @@
  "wars": {
   "#LJVCL2R2": {
    "state": "notInWar",
-   "fetched": "2026-12-06T18:03:17.399970+00:00",
+   "fetched": "2026-12-06T18:56:08.910859+00:00",
    "size": null,
    "perMember": null,
    "prepStart": null,
@@ -840,7 +840,7 @@
    "wars": {
     "#8J9LRRP90": {
      "state": "warEnded",
-     "fetched": "2026-12-06T18:03:17.399970+00:00",
+     "fetched": "2026-12-06T18:56:08.910859+00:00",
      "size": 30,
      "perMember": null,
      "prepStart": "20261201T094405.000Z",
@@ -1699,7 +1699,7 @@
     },
     "#8J9G29JCG": {
      "state": "warEnded",
-     "fetched": "2026-12-06T18:03:17.399970+00:00",
+     "fetched": "2026-12-06T18:56:08.910859+00:00",
      "size": 30,
      "perMember": null,
      "prepStart": "20261202T094411.000Z",
@@ -2444,7 +2444,7 @@
     },
     "#8J9J8QRV0": {
      "state": "warEnded",
-     "fetched": "2026-12-06T18:03:17.399970+00:00",
+     "fetched": "2026-12-06T18:56:08.910859+00:00",
      "size": 30,
      "perMember": null,
      "prepStart": "20261203T094515.000Z",
@@ -3243,7 +3243,7 @@
     },
     "#8J9UQGUCG": {
      "state": "warEnded",
-     "fetched": "2026-12-06T18:03:17.399970+00:00",
+     "fetched": "2026-12-06T18:56:08.910859+00:00",
      "size": 30,
      "perMember": null,
      "prepStart": "20261204T094548.000Z",
@@ -4072,7 +4072,7 @@
     },
     "#8JP0RRG2U": {
      "state": "inWar",
-     "fetched": "2026-12-06T18:03:17.399970+00:00",
+     "fetched": "2026-12-06T18:56:08.910859+00:00",
      "size": 30,
      "perMember": null,
      "prepStart": "20261205T094555.000Z",
@@ -4847,7 +4847,7 @@
     },
     "#8JP8VJUYU": {
      "state": "preparation",
-     "fetched": "2026-12-06T18:03:17.399970+00:00",
+     "fetched": "2026-12-06T18:56:08.910859+00:00",
      "size": 30,
      "perMember": null,
      "prepStart": "20261206T094808.000Z",
@@ -5359,7 +5359,7 @@
    },
    "season": "2026-12-01",
    "state": "inWar",
-   "fetched": "2026-12-06T18:03:17.399970+00:00",
+   "fetched": "2026-12-06T18:56:08.910859+00:00",
    "clans": [
     {
      "tag": "#2U22UJ29J",
@@ -7391,7 +7391,7 @@
     ],
     [
      "iDraxo",
-     677
+     754
     ],
     [
      "DamSatoru",
@@ -7407,14 +7407,6 @@
     ]
    ],
    "changes": [
-    {
-     "ts": "2026-11-28T23:24:44.287480+00:00",
-     "text": "DON: Rizkal 43 69 -> 129 (+60)"
-    },
-    {
-     "ts": "2026-11-29T01:38:59.808636+00:00",
-     "text": "DON: Lemon 6925 -> 6969 (+44)"
-    },
     {
      "ts": "2026-11-29T02:38:24.396417+00:00",
      "text": "DON: Mr. Shadow 648 -> 724 (+76)"
@@ -8606,6 +8598,14 @@
     {
      "ts": "2026-12-06T18:03:17.399970+00:00",
      "text": "DON: R-1Az 702 -> 757 (+55)"
+    },
+    {
+     "ts": "2026-12-06T18:56:08.910859+00:00",
+     "text": "DON: iDraxo 677 -> 754 (+77)"
+    },
+    {
+     "ts": "2026-12-06T18:56:08.910859+00:00",
+     "text": "DON: Setya 226 -> 235 (+9)"
     }
    ],
    "warlogTried": true
