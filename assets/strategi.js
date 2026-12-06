@@ -46,6 +46,16 @@ const BASES = [
     isiCCTroops: [["Ice Golem", 2], ["Witch", 2]],
     img: "",
     link: "https://link.clashofclans.com/en/?action=OpenLayout&id=TH18%3AHV%3AAAAAPAAAAAJo_Ccq4K5L2TnjpxU4fSZP"
+  },
+  {
+    name: "Base War TH19 #3",
+    th: 19,
+    tags: ["War", "CWL"],
+    note: "Base war TH19 dari link layout resmi.",
+    isiCC: "1 Witch + 5 Headhunter + 1 Furnace",
+    isiCCTroops: [["Witch", 1], ["Headhunter", 5], ["Furnace", 1]],
+    img: "",
+    link: "https://link.clashofclans.com/en/?action=OpenLayout&id=TH19%3AWB%3AAAAAUQAAAAIJtw0PKdTa9JyDh1YRX5y0"
   }
 ];
 
@@ -159,7 +169,7 @@ const TILE_COLORS = {
   "Minion": "#0369a1", "Mesin": "#64748b",
   "Rage": "#e11d48", "Freeze": "#38bdf8", "Zap": "#facc15", "Heal": "#4ade80",
   "Poison": "#a3e635", "Haste": "#fb923c", "Recall": "#94a3b8", "Overgrowth": "#16a34a",
-  "Ice Golem": "#7dd3fc", "Apprentice Warden": "#a78bfa", "Headhunter": "#f472b6",
+  "Ice Golem": "#7dd3fc", "Apprentice Warden": "#a78bfa", "Headhunter": "#f472b6", "Furnace": "#ea580c",
   "Rocket Balloon": "#c084fc", "Super Barbarian": "#f87171", "Archer": "#f9a8d4",
   "Invisibility": "#94a3b8", "Revive": "#fda4af",
   "Yeti": "#78716c", "P.E.K.K.A": "#334155", "Totem": "#b45309",
