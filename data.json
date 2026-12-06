@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T16:19:10.042155+00:00",
+ "generated": "2026-12-06T17:14:02.680640+00:00",
  "clans": {
   "#LJVCL2R2": {
    "tag": "#LJVCL2R2",
@@ -40,7 +40,7 @@
      "role": "leader",
      "th": 19,
      "trophies": 803,
-     "donations": 1472,
+     "donations": 1561,
      "received": 1070,
      "rank": 2,
      "capitalContributions": 0,
@@ -130,9 +130,9 @@
      "name": "M R A",
      "role": "member",
      "th": 17,
-     "trophies": 373,
+     "trophies": 413,
      "donations": 113,
-     "received": 498,
+     "received": 585,
      "rank": 9,
      "capitalContributions": 0,
      "league": "Unranked",
@@ -170,7 +170,7 @@
      "role": "member",
      "th": 15,
      "trophies": 495,
-     "donations": 652,
+     "donations": 702,
      "received": 247,
      "rank": 12,
      "capitalContributions": 0,
@@ -236,7 +236,7 @@
      "th": 15,
      "trophies": 320,
      "donations": 284,
-     "received": 166,
+     "received": 216,
      "rank": 17,
      "capitalContributions": 0,
      "league": "Unranked",
@@ -300,7 +300,7 @@
      "role": "member",
      "th": 13,
      "trophies": 289,
-     "donations": 0,
+     "donations": 72,
      "received": 81,
      "rank": 22,
      "capitalContributions": 0,
@@ -390,9 +390,9 @@
      "name": "Setya",
      "role": "admin",
      "th": 13,
-     "trophies": 282,
+     "trophies": 322,
      "donations": 226,
-     "received": 554,
+     "received": 561,
      "rank": 29,
      "capitalContributions": 0,
      "league": "Unranked",
@@ -457,7 +457,7 @@
      "th": 13,
      "trophies": 243,
      "donations": 6,
-     "received": 549,
+     "received": 626,
      "rank": 34,
      "capitalContributions": 0,
      "league": "Unranked",
@@ -534,7 +534,7 @@
      "role": "admin",
      "th": 12,
      "trophies": 0,
-     "donations": 72,
+     "donations": 82,
      "received": 347,
      "rank": 40,
      "capitalContributions": 0,
@@ -612,7 +612,7 @@
  "wars": {
   "#LJVCL2R2": {
    "state": "notInWar",
-   "fetched": "2026-12-06T16:19:10.042155+00:00",
+   "fetched": "2026-12-06T17:14:02.680640+00:00",
    "size": null,
    "perMember": null,
    "prepStart": null,
@@ -647,8 +647,8 @@
    "end": "20261207T070000.000Z",
    "totalLoot": null,
    "raidsCompleted": 8,
-   "totalAttacks": 132,
-   "districtsDestroyed": 44,
+   "totalAttacks": 144,
+   "districtsDestroyed": 47,
    "members": [
     {
      "tag": "#GRJ2R2CQJ",
@@ -777,11 +777,25 @@
      "looted": 13080
     },
     {
+     "tag": "#9YY2GCU28",
+     "name": "M R A",
+     "attacks": 6,
+     "limit": 6,
+     "looted": 14356
+    },
+    {
      "tag": "#GQLYQ90L0",
      "name": "iya",
      "attacks": 6,
      "limit": 6,
      "looted": 12449
+    },
+    {
+     "tag": "#92VCR9LU0",
+     "name": "M R A",
+     "attacks": 6,
+     "limit": 6,
+     "looted": 12815
     },
     {
      "tag": "#LYP2VCU28",
@@ -819,7 +833,7 @@
    "wars": {
     "#8J9LRRP90": {
      "state": "warEnded",
-     "fetched": "2026-12-06T16:19:10.042155+00:00",
+     "fetched": "2026-12-06T17:14:02.680640+00:00",
      "size": 30,
      "perMember": null,
      "prepStart": "20261201T094405.000Z",
@@ -1678,7 +1692,7 @@
     },
     "#8J9G29JCG": {
      "state": "warEnded",
-     "fetched": "2026-12-06T16:19:10.042155+00:00",
+     "fetched": "2026-12-06T17:14:02.680640+00:00",
      "size": 30,
      "perMember": null,
      "prepStart": "20261202T094411.000Z",
@@ -2423,7 +2437,7 @@
     },
     "#8J9J8QRV0": {
      "state": "warEnded",
-     "fetched": "2026-12-06T16:19:10.042155+00:00",
+     "fetched": "2026-12-06T17:14:02.680640+00:00",
      "size": 30,
      "perMember": null,
      "prepStart": "20261203T094515.000Z",
@@ -3222,7 +3236,7 @@
     },
     "#8J9UQGUCG": {
      "state": "warEnded",
-     "fetched": "2026-12-06T16:19:10.042155+00:00",
+     "fetched": "2026-12-06T17:14:02.680640+00:00",
      "size": 30,
      "perMember": null,
      "prepStart": "20261204T094548.000Z",
@@ -4051,7 +4065,7 @@
     },
     "#8JP0RRG2U": {
      "state": "inWar",
-     "fetched": "2026-12-06T16:19:10.042155+00:00",
+     "fetched": "2026-12-06T17:14:02.680640+00:00",
      "size": 30,
      "perMember": null,
      "prepStart": "20261205T094555.000Z",
@@ -4061,9 +4075,9 @@
       "tag": "#LJVCL2R2",
       "name": "BIG COMBAT",
       "level": 18,
-      "stars": 50,
-      "pct": 56.03333333333333,
-      "attacks": 18,
+      "stars": 59,
+      "pct": 66.03333333333333,
+      "attacks": 21,
       "badge": "https://api-assets.clashofclans.com/badges/200/CPOBwdCpXBgjvYC5Q315l4LRCIuW-qBjSIFHrLPIikQ.png",
       "members": [
        {
@@ -4178,7 +4192,13 @@
         "th": 17,
         "pos": 14,
         "defended": 0,
-        "attacks": []
+        "attacks": [
+         {
+          "stars": 3,
+          "pct": 100,
+          "order": 41
+         }
+        ]
        },
        {
         "tag": "#8GQRCY0G0",
@@ -4236,7 +4256,13 @@
         "th": 15,
         "pos": 22,
         "defended": 1,
-        "attacks": []
+        "attacks": [
+         {
+          "stars": 3,
+          "pct": 100,
+          "order": 42
+         }
+        ]
        },
        {
         "tag": "#Y22RVPUC8",
@@ -4310,7 +4336,13 @@
         "th": 13,
         "pos": 31,
         "defended": 0,
-        "attacks": []
+        "attacks": [
+         {
+          "stars": 3,
+          "pct": 100,
+          "order": 40
+         }
+        ]
        },
        {
         "tag": "#GCPUPGP8G",
@@ -4518,7 +4550,7 @@
         "name": "Phú",
         "th": 16,
         "pos": 9,
-        "defended": 0,
+        "defended": 1,
         "attacks": [
          {
           "stars": 3,
@@ -4582,7 +4614,7 @@
         "name": "gaixinhcackhung",
         "th": 14,
         "pos": 14,
-        "defended": 0,
+        "defended": 1,
         "attacks": [
          {
           "stars": 3,
@@ -4674,7 +4706,7 @@
         "name": "zin",
         "th": 13,
         "pos": 29,
-        "defended": 0,
+        "defended": 1,
         "attacks": []
        },
        {
@@ -4796,7 +4828,7 @@
     },
     "#8JP8VJUYU": {
      "state": "preparation",
-     "fetched": "2026-12-06T16:19:10.042155+00:00",
+     "fetched": "2026-12-06T17:14:02.680640+00:00",
      "size": 30,
      "perMember": null,
      "prepStart": "20261206T094808.000Z",
@@ -5308,7 +5340,7 @@
    },
    "season": "2026-12-01",
    "state": "inWar",
-   "fetched": "2026-12-06T16:19:10.042155+00:00",
+   "fetched": "2026-12-06T17:14:02.680640+00:00",
    "clans": [
     {
      "tag": "#2U22UJ29J",
@@ -7250,11 +7282,25 @@
       "looted": 13080
      },
      {
+      "tag": "#9YY2GCU28",
+      "name": "M R A",
+      "attacks": 6,
+      "limit": 6,
+      "looted": 14356
+     },
+     {
       "tag": "#GQLYQ90L0",
       "name": "iya",
       "attacks": 6,
       "limit": 6,
       "looted": 12449
+     },
+     {
+      "tag": "#92VCR9LU0",
+      "name": "M R A",
+      "attacks": 6,
+      "limit": 6,
+      "looted": 12815
      },
      {
       "tag": "#LYP2VCU28",
@@ -7295,7 +7341,7 @@
    "weekly_top": [
     [
      "M R A",
-     1472
+     1561
     ],
     [
      "Sudi Yampit 劉家揚",
@@ -7314,16 +7360,16 @@
      929
     ],
     [
+     "R-1Az",
+     702
+    ],
+    [
      "iDraxo",
      677
     ],
     [
      "DamSatoru",
      655
-    ],
-    [
-     "R-1Az",
-     652
     ],
     [
      "iya",
@@ -7335,22 +7381,6 @@
     ]
    ],
    "changes": [
-    {
-     "ts": "2026-11-28T21:54:53.737291+00:00",
-     "text": "DON: APIN 0 -> 66 (+66)"
-    },
-    {
-     "ts": "2026-11-28T21:54:53.737291+00:00",
-     "text": "DON: Lemon 6868 -> 6925 (+57)"
-    },
-    {
-     "ts": "2026-11-28T21:54:53.737291+00:00",
-     "text": "DON: IZAMLORD 1173 -> 1230 (+57)"
-    },
-    {
-     "ts": "2026-11-28T22:39:42.303839+00:00",
-     "text": "DON: M R A 510 -> 555 (+45)"
-    },
     {
      "ts": "2026-11-28T22:39:42.303839+00:00",
      "text": "DON: IZAMLORD 1230 -> 1280 (+50)"
@@ -8534,6 +8564,22 @@
     {
      "ts": "2026-12-06T16:19:10.042155+00:00",
      "text": "DON: R-1Az 575 -> 652 (+77)"
+    },
+    {
+     "ts": "2026-12-06T17:14:02.680640+00:00",
+     "text": "DON: M R A 1472 -> 1561 (+89)"
+    },
+    {
+     "ts": "2026-12-06T17:14:02.680640+00:00",
+     "text": "DON: R-1Az 652 -> 702 (+50)"
+    },
+    {
+     "ts": "2026-12-06T17:14:02.680640+00:00",
+     "text": "DON: Mrc 0 -> 72 (+72)"
+    },
+    {
+     "ts": "2026-12-06T17:14:02.680640+00:00",
+     "text": "DON: IZAMLORD.ID 72 -> 82 (+10)"
     }
    ],
    "warlogTried": true
