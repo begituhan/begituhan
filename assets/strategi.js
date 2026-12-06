@@ -36,6 +36,16 @@ const BASES = [
     isiCCTroops: [["Ice Golem", 4]],
     img: "",
     link: "https://link.clashofclans.com/en/?action=OpenLayout&id=TH19%3AWB%3AAAAAMQAAAAKaTqi66Qcjx9__XCxO5Vzv"
+  },
+  {
+    name: "Base TH18 #1",
+    th: 18,
+    tags: ["War", "CWL"],
+    note: "Layout Home Village TH18 dari link resmi — bisa disalin ke slot base war di editor layout.",
+    isiCC: "2 Ice Golem + 2 Witch",
+    isiCCTroops: [["Ice Golem", 2], ["Witch", 2]],
+    img: "",
+    link: "https://link.clashofclans.com/en/?action=OpenLayout&id=TH18%3AHV%3AAAAAPAAAAAJo_Ccq4K5L2TnjpxU4fSZP"
   }
 ];
 
