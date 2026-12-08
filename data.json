@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T20:07:05.429121+00:00",
+ "generated": "2026-12-08T21:01:17.768417+00:00",
  "clans": {
   "#LJVCL2R2": {
    "tag": "#LJVCL2R2",
@@ -286,7 +286,7 @@
      "name": "Feit4N-QC",
      "role": "admin",
      "th": 15,
-     "trophies": 286,
+     "trophies": 392,
      "donations": 389,
      "received": 590,
      "rank": 21,
@@ -651,7 +651,7 @@
  "wars": {
   "#LJVCL2R2": {
    "state": "notInWar",
-   "fetched": "2026-12-08T20:07:05.429121+00:00",
+   "fetched": "2026-12-08T21:01:17.768417+00:00",
    "size": null,
    "perMember": null,
    "prepStart": null,
@@ -893,7 +893,7 @@
    "wars": {
     "#8J9LRRP90": {
      "state": "warEnded",
-     "fetched": "2026-12-08T20:07:05.429121+00:00",
+     "fetched": "2026-12-08T21:01:17.768417+00:00",
      "size": 30,
      "perMember": null,
      "prepStart": "20261201T094405.000Z",
@@ -1752,7 +1752,7 @@
     },
     "#8J9G29JCG": {
      "state": "warEnded",
-     "fetched": "2026-12-08T20:07:05.429121+00:00",
+     "fetched": "2026-12-08T21:01:17.768417+00:00",
      "size": 30,
      "perMember": null,
      "prepStart": "20261202T094411.000Z",
@@ -2497,7 +2497,7 @@
     },
     "#8J9J8QRV0": {
      "state": "warEnded",
-     "fetched": "2026-12-08T20:07:05.429121+00:00",
+     "fetched": "2026-12-08T21:01:17.768417+00:00",
      "size": 30,
      "perMember": null,
      "prepStart": "20261203T094515.000Z",
@@ -3296,7 +3296,7 @@
     },
     "#8J9UQGUCG": {
      "state": "warEnded",
-     "fetched": "2026-12-08T20:07:05.429121+00:00",
+     "fetched": "2026-12-08T21:01:17.768417+00:00",
      "size": 30,
      "perMember": null,
      "prepStart": "20261204T094548.000Z",
@@ -4125,7 +4125,7 @@
     },
     "#8JP0RRG2U": {
      "state": "warEnded",
-     "fetched": "2026-12-08T20:07:05.429121+00:00",
+     "fetched": "2026-12-08T21:01:17.768417+00:00",
      "size": 30,
      "perMember": null,
      "prepStart": "20261205T094555.000Z",
@@ -4984,7 +4984,7 @@
     },
     "#8JP8VJUYU": {
      "state": "warEnded",
-     "fetched": "2026-12-08T20:07:05.429121+00:00",
+     "fetched": "2026-12-08T21:01:17.768417+00:00",
      "size": 30,
      "perMember": null,
      "prepStart": "20261206T094808.000Z",
@@ -5783,7 +5783,7 @@
     },
     "#8JPY9Q9LJ": {
      "state": "inWar",
-     "fetched": "2026-12-08T20:07:05.429121+00:00",
+     "fetched": "2026-12-08T21:01:17.768417+00:00",
      "size": 30,
      "perMember": null,
      "prepStart": "20261207T102717.000Z",
@@ -5875,7 +5875,7 @@
         "name": "Bayanganmu",
         "th": 17,
         "pos": 8,
-        "defended": 0,
+        "defended": 1,
         "attacks": [
          {
           "stars": 3,
@@ -6152,9 +6152,9 @@
       "tag": "#2C22PJLRC",
       "name": "Myanmar",
       "level": 12,
-      "stars": 9,
-      "pct": 12.6,
-      "attacks": 5,
+      "stars": 10,
+      "pct": 15.466666666666667,
+      "attacks": 6,
       "badge": "https://api-assets.clashofclans.com/badges/200/xJgzlmJc1DocvqPRWOpnx-8MFryvBJD8GmoGe2V9-j8.png",
       "members": [
        {
@@ -6223,7 +6223,13 @@
         "th": 16,
         "pos": 7,
         "defended": 1,
-        "attacks": []
+        "attacks": [
+         {
+          "stars": 1,
+          "pct": 86,
+          "order": 24
+         }
+        ]
        },
        {
         "tag": "#LV9RYL0PG",
@@ -6433,7 +6439,7 @@
    },
    "season": "2026-12-01",
    "state": "inWar",
-   "fetched": "2026-12-08T20:07:05.429121+00:00",
+   "fetched": "2026-12-08T21:01:17.768417+00:00",
    "clans": [
     {
      "tag": "#2U22UJ29J",
