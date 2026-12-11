@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T06:00:17.787576+00:00",
+ "generated": "2026-12-11T07:51:20.401706+00:00",
  "players": {
   "#LYP2VCU28": {
    "tag": "#LYP2VCU28",
@@ -1108,14 +1108,14 @@
    "th": 19,
    "thWeapon": null,
    "xp": 226,
-   "trophies": 711,
+   "trophies": 731,
    "best": 5334,
    "warStars": 1807,
    "atkWins": 0,
    "defWins": 0,
    "role": "leader",
    "warPref": "in",
-   "donations": 4688,
+   "donations": 4824,
    "received": 2584,
    "capital": 1575656,
    "league": "Unranked",
@@ -1857,10 +1857,10 @@
     {
      "name": "Friend in Need",
      "stars": 3,
-     "value": 156549,
+     "value": 156620,
      "target": 25000,
      "info": "Donate 25000 capacity worth of reinforcements to Clanmates",
-     "completionInfo": "Total capacity donated: 156549",
+     "completionInfo": "Total capacity donated: 156620",
      "village": "home"
     },
     {
@@ -1938,10 +1938,10 @@
     {
      "name": "Sharing is caring",
      "stars": 2,
-     "value": 4446,
+     "value": 4451,
      "target": 10000,
      "info": "Donate 10000 Spell storage capacity worth of Spells",
-     "completionInfo": "Total Spell capacity donated: 4446",
+     "completionInfo": "Total Spell capacity donated: 4451",
      "village": "home"
     },
     {
@@ -2091,10 +2091,10 @@
     {
      "name": "Siege Sharer",
      "stars": 1,
-     "value": 965,
+     "value": 967,
      "target": 1000,
      "info": "Donate 1000 Siege Machines",
-     "completionInfo": "Total Siege Machines donated: 965",
+     "completionInfo": "Total Siege Machines donated: 967",
      "village": "home"
     },
     {
@@ -6697,16 +6697,16 @@
    "th": 17,
    "thWeapon": 1,
    "xp": 201,
-   "trophies": 724,
+   "trophies": 734,
    "best": 4458,
    "warStars": 1283,
    "atkWins": 0,
    "defWins": 0,
    "role": "admin",
    "warPref": "in",
-   "donations": 128,
+   "donations": 130,
    "received": 321,
-   "capital": 1937380,
+   "capital": 1952154,
    "league": "Unranked",
    "leagueIcon": "",
    "clan": {
@@ -7525,10 +7525,10 @@
     {
      "name": "Sharing is caring",
      "stars": 1,
-     "value": 1086,
+     "value": 1088,
      "target": 2000,
      "info": "Donate 2000 Spell storage capacity worth of Spells",
-     "completionInfo": "Total Spell capacity donated: 1086",
+     "completionInfo": "Total Spell capacity donated: 1088",
      "village": "home"
     },
     {
@@ -7696,10 +7696,10 @@
     {
      "name": "Most Valuable Clanmate",
      "stars": 2,
-     "value": 1937380,
+     "value": 1952154,
      "target": 2000000,
      "info": "Contribute 2000000 Capital Gold to upgrades in the Clan Capital",
-     "completionInfo": "Total Capital Gold contributed: 1937380",
+     "completionInfo": "Total Capital Gold contributed: 1952154",
      "village": "clanCapital"
     },
     {
@@ -10021,7 +10021,7 @@
    "role": "member",
    "warPref": "in",
    "donations": 554,
-   "received": 1357,
+   "received": 1445,
    "capital": 801350,
    "league": "Unranked",
    "leagueIcon": "",
@@ -10596,7 +10596,9 @@
    ],
    "siege": [],
    "pets": [],
-   "super": [],
+   "super": [
+    "Super Wall Breaker"
+   ],
    "ach": {},
    "eqAll": [],
    "achAll": [
@@ -10648,19 +10650,19 @@
     {
      "name": "Gold Grab",
      "stars": 3,
-     "value": 1527586373,
+     "value": 1527773373,
      "target": 100000000,
      "info": "Steal 100000000 Gold",
-     "completionInfo": "Total Gold looted: 1527586373",
+     "completionInfo": "Total Gold looted: 1527773373",
      "village": "home"
     },
     {
      "name": "Elixir Escapade",
      "stars": 3,
-     "value": 1642632895,
+     "value": 1642819895,
      "target": 100000000,
      "info": "Steal 100000000 elixir",
-     "completionInfo": "Total Elixir looted: 1642632895",
+     "completionInfo": "Total Elixir looted: 1642819895",
      "village": "home"
     },
     {
@@ -10747,10 +10749,10 @@
     {
      "name": "Heroic Heist",
      "stars": 3,
-     "value": 12819999,
+     "value": 12821249,
      "target": 1000000,
      "info": "Steal 1000000 Dark Elixir",
-     "completionInfo": "Total Dark Elixir looted: 12819999",
+     "completionInfo": "Total Dark Elixir looted: 12821249",
      "village": "home"
     },
     {
@@ -10918,10 +10920,10 @@
     {
      "name": "Well Seasoned",
      "stars": 3,
-     "value": 85100,
+     "value": 85130,
      "target": 50000,
      "info": "Earn 50000 points in Season Challenges",
-     "completionInfo": "Total Season Challenges points: 85100",
+     "completionInfo": "Total Season Challenges points: 85130",
      "village": "home"
     },
     {
@@ -10954,10 +10956,10 @@
     {
      "name": "Superb Work",
      "stars": 1,
-     "value": 48,
+     "value": 49,
      "target": 100,
      "info": "Boost a Super Troop 100 times",
-     "completionInfo": "Total times Super Troops boosted: 48",
+     "completionInfo": "Total times Super Troops boosted: 49",
      "village": "home"
     },
     {
@@ -19307,10 +19309,10 @@
     {
      "name": "Unbreakable",
      "stars": 1,
-     "value": 191,
+     "value": 192,
      "target": 250,
      "info": "Successfully defend against 250 attacks",
-     "completionInfo": "Total defenses won: 191",
+     "completionInfo": "Total defenses won: 192",
      "village": "home"
     },
     {
@@ -23302,7 +23304,7 @@
     },
     {
      "n": "Diggy",
-     "l": 2,
+     "l": 3,
      "m": 15
     },
     {
@@ -23386,6 +23388,11 @@
      "n": "Ice Block Spell",
      "l": 3,
      "m": 6
+    },
+    {
+     "n": "Angry Spell",
+     "l": 1,
+     "m": 4
     }
    ],
    "siege": [],
@@ -23901,7 +23908,7 @@
    "defWins": 0,
    "role": "member",
    "warPref": "in",
-   "donations": 0,
+   "donations": 21,
    "received": 642,
    "capital": 343705,
    "league": "Unranked",
@@ -24469,19 +24476,19 @@
     {
      "name": "Gold Grab",
      "stars": 3,
-     "value": 496330260,
+     "value": 496379139,
      "target": 100000000,
      "info": "Steal 100000000 Gold",
-     "completionInfo": "Total Gold looted: 496330260",
+     "completionInfo": "Total Gold looted: 496379139",
      "village": "home"
     },
     {
      "name": "Elixir Escapade",
      "stars": 3,
-     "value": 524047650,
+     "value": 524155649,
      "target": 100000000,
      "info": "Steal 100000000 elixir",
-     "completionInfo": "Total Elixir looted: 524047650",
+     "completionInfo": "Total Elixir looted: 524155649",
      "village": "home"
     },
     {
@@ -24550,10 +24557,10 @@
     {
      "name": "Friend in Need",
      "stars": 2,
-     "value": 17959,
+     "value": 17978,
      "target": 25000,
      "info": "Donate 25000 capacity worth of reinforcements to Clanmates",
-     "completionInfo": "Total capacity donated: 17959",
+     "completionInfo": "Total capacity donated: 17978",
      "village": "home"
     },
     {
@@ -24568,10 +24575,10 @@
     {
      "name": "Heroic Heist",
      "stars": 3,
-     "value": 3842197,
+     "value": 3842796,
      "target": 1000000,
      "info": "Steal 1000000 Dark Elixir",
-     "completionInfo": "Total Dark Elixir looted: 3842197",
+     "completionInfo": "Total Dark Elixir looted: 3842796",
      "village": "home"
     },
     {
@@ -24631,10 +24638,10 @@
     {
      "name": "Sharing is caring",
      "stars": 1,
-     "value": 130,
+     "value": 132,
      "target": 2000,
      "info": "Donate 2000 Spell storage capacity worth of Spells",
-     "completionInfo": "Total Spell capacity donated: 130",
+     "completionInfo": "Total Spell capacity donated: 132",
      "village": "home"
     },
     {
@@ -24739,10 +24746,10 @@
     {
      "name": "Well Seasoned",
      "stars": 2,
-     "value": 46940,
+     "value": 47040,
      "target": 50000,
      "info": "Earn 50000 points in Season Challenges",
-     "completionInfo": "Total Season Challenges points: 46940",
+     "completionInfo": "Total Season Challenges points: 47040",
      "village": "home"
     },
     {
@@ -26832,8 +26839,8 @@
    "defWins": 0,
    "role": "admin",
    "warPref": "in",
-   "donations": 2408,
-   "received": 710,
+   "donations": 2542,
+   "received": 787,
    "capital": 933577,
    "league": "Unranked",
    "leagueIcon": "",
@@ -27458,10 +27465,10 @@
     {
      "name": "Friend in Need",
      "stars": 3,
-     "value": 25586,
+     "value": 25660,
      "target": 25000,
      "info": "Donate 25000 capacity worth of reinforcements to Clanmates",
-     "completionInfo": "Total capacity donated: 25586",
+     "completionInfo": "Total capacity donated: 25660",
      "village": "home"
     },
     {
@@ -27692,10 +27699,10 @@
     {
      "name": "Siege Sharer",
      "stars": 1,
-     "value": 321,
+     "value": 323,
      "target": 1000,
      "info": "Donate 1000 Siege Machines",
-     "completionInfo": "Total Siege Machines donated: 321",
+     "completionInfo": "Total Siege Machines donated: 323",
      "village": "home"
     },
     {
@@ -27831,13 +27838,13 @@
    "xp": 182,
    "trophies": 396,
    "best": 4046,
-   "warStars": 884,
+   "warStars": 887,
    "atkWins": 0,
    "defWins": 0,
    "role": "admin",
    "warPref": "in",
    "donations": 913,
-   "received": 1194,
+   "received": 1243,
    "capital": 696381,
    "league": "Unranked",
    "leagueIcon": "",
@@ -27857,7 +27864,7 @@
      "eq": [
       [
        "Giant Gauntlet",
-       17,
+       20,
        27
       ],
       [
@@ -27873,13 +27880,13 @@
      "m": 115,
      "eq": [
       [
-       "Healer Puppet",
-       18,
-       18
-      ],
-      [
        "Action Figure",
        21,
+       27
+      ],
+      [
+       "Magic Mirror",
+       14,
        27
       ]
      ]
@@ -28480,10 +28487,10 @@
     {
      "name": "Heroic Heist",
      "stars": 3,
-     "value": 25964656,
+     "value": 25965456,
      "target": 1000000,
      "info": "Steal 1000000 Dark Elixir",
-     "completionInfo": "Total Dark Elixir looted: 25964656",
+     "completionInfo": "Total Dark Elixir looted: 25965456",
      "village": "home"
     },
     {
@@ -28516,10 +28523,10 @@
     {
      "name": "War Hero",
      "stars": 2,
-     "value": 884,
+     "value": 887,
      "target": 1000,
      "info": "Score 1000 Stars for your clan in Clan War battles",
-     "completionInfo": "Total Stars scored for clan in Clan War battles: 884",
+     "completionInfo": "Total Stars scored for clan in Clan War battles: 887",
      "village": "home"
     },
     {
@@ -31798,13 +31805,13 @@
    "xp": 121,
    "trophies": 0,
    "best": 466,
-   "warStars": 339,
+   "warStars": 342,
    "atkWins": 0,
    "defWins": 0,
    "role": "admin",
    "warPref": "in",
-   "donations": 311,
-   "received": 1068,
+   "donations": 376,
+   "received": 1145,
    "capital": 626096,
    "league": "Unranked",
    "leagueIcon": "",
@@ -32268,19 +32275,19 @@
     {
      "name": "Gold Grab",
      "stars": 3,
-     "value": 945489536,
+     "value": 945616536,
      "target": 100000000,
      "info": "Steal 100000000 Gold",
-     "completionInfo": "Total Gold looted: 945489536",
+     "completionInfo": "Total Gold looted: 945616536",
      "village": "home"
     },
     {
      "name": "Elixir Escapade",
      "stars": 3,
-     "value": 961127421,
+     "value": 961254421,
      "target": 100000000,
      "info": "Steal 100000000 elixir",
-     "completionInfo": "Total Elixir looted: 961127421",
+     "completionInfo": "Total Elixir looted: 961254421",
      "village": "home"
     },
     {
@@ -32349,10 +32356,10 @@
     {
      "name": "Friend in Need",
      "stars": 2,
-     "value": 6430,
+     "value": 6465,
      "target": 25000,
      "info": "Donate 25000 capacity worth of reinforcements to Clanmates",
-     "completionInfo": "Total capacity donated: 6430",
+     "completionInfo": "Total capacity donated: 6465",
      "village": "home"
     },
     {
@@ -32367,10 +32374,10 @@
     {
      "name": "Heroic Heist",
      "stars": 3,
-     "value": 8578099,
+     "value": 8578779,
      "target": 1000000,
      "info": "Steal 1000000 Dark Elixir",
-     "completionInfo": "Total Dark Elixir looted: 8578099",
+     "completionInfo": "Total Dark Elixir looted: 8578779",
      "village": "home"
     },
     {
@@ -32403,10 +32410,10 @@
     {
      "name": "War Hero",
      "stars": 2,
-     "value": 339,
+     "value": 342,
      "target": 1000,
      "info": "Score 1000 Stars for your clan in Clan War battles",
-     "completionInfo": "Total Stars scored for clan in Clan War battles: 339",
+     "completionInfo": "Total Stars scored for clan in Clan War battles: 342",
      "village": "home"
     },
     {
@@ -32538,10 +32545,10 @@
     {
      "name": "Well Seasoned",
      "stars": 3,
-     "value": 58815,
+     "value": 58895,
      "target": 50000,
      "info": "Earn 50000 points in Season Challenges",
-     "completionInfo": "Total Season Challenges points: 58815",
+     "completionInfo": "Total Season Challenges points: 58895",
      "village": "home"
     },
     {
@@ -32583,10 +32590,10 @@
     {
      "name": "Siege Sharer",
      "stars": 0,
-     "value": 28,
+     "value": 29,
      "target": 50,
      "info": "Donate 50 Siege Machines",
-     "completionInfo": "Total Siege Machines donated: 28",
+     "completionInfo": "Total Siege Machines donated: 29",
      "village": "home"
     },
     {
@@ -35135,10 +35142,10 @@
     {
      "name": "Nice and Tidy",
      "stars": 3,
-     "value": 8536,
+     "value": 8539,
      "target": 500,
      "info": "Remove 500 obstacles (trees, rocks, bushes)",
-     "completionInfo": "Total obstacles removed: 8536",
+     "completionInfo": "Total obstacles removed: 8539",
      "village": "home"
     },
     {
@@ -37493,7 +37500,7 @@
    "role": "coLeader",
    "warPref": "in",
    "donations": 201,
-   "received": 1177,
+   "received": 1244,
    "capital": 211584,
    "league": "Unranked",
    "leagueIcon": "",
@@ -38864,10 +38871,10 @@
     {
      "name": "Nice and Tidy",
      "stars": 3,
-     "value": 1264,
+     "value": 1265,
      "target": 500,
      "info": "Remove 500 obstacles (trees, rocks, bushes)",
-     "completionInfo": "Total obstacles removed: 1264",
+     "completionInfo": "Total obstacles removed: 1265",
      "village": "home"
     },
     {
@@ -45583,7 +45590,7 @@
     "level": 18
    },
    "bbHall": 4,
-   "bbTrophies": 507,
+   "bbTrophies": 509,
    "bbBest": 530,
    "heroes": [
     {
@@ -45913,10 +45920,10 @@
     {
      "name": "Nice and Tidy",
      "stars": 2,
-     "value": 399,
+     "value": 401,
      "target": 500,
      "info": "Remove 500 obstacles (trees, rocks, bushes)",
-     "completionInfo": "Total obstacles removed: 399",
+     "completionInfo": "Total obstacles removed: 401",
      "village": "home"
     },
     {
@@ -46012,10 +46019,10 @@
     {
      "name": "Friend in Need",
      "stars": 1,
-     "value": 166,
+     "value": 176,
      "target": 5000,
      "info": "Donate 5000 capacity worth of reinforcements to Clanmates",
-     "completionInfo": "Total capacity donated: 166",
+     "completionInfo": "Total capacity donated: 176",
      "village": "home"
     },
     {
