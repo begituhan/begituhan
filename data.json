@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T14:08:23.256669+00:00",
+ "generated": "2026-12-12T15:17:31.346526+00:00",
  "clans": {
   "#LJVCL2R2": {
    "tag": "#LJVCL2R2",
@@ -28,7 +28,7 @@
      "th": 19,
      "trophies": 519,
      "donations": 1620,
-     "received": 1494,
+     "received": 1552,
      "rank": 1,
      "capitalContributions": 0,
      "league": "Unranked",
@@ -40,7 +40,7 @@
      "role": "leader",
      "th": 19,
      "trophies": 939,
-     "donations": 6728,
+     "donations": 6737,
      "received": 3240,
      "rank": 2,
      "capitalContributions": 0,
@@ -66,8 +66,8 @@
      "role": "admin",
      "th": 19,
      "trophies": 670,
-     "donations": 2834,
-     "received": 1428,
+     "donations": 2892,
+     "received": 1522,
      "rank": 4,
      "capitalContributions": 0,
      "league": "Titan League I",
@@ -79,8 +79,8 @@
      "role": "member",
      "th": 19,
      "trophies": 608,
-     "donations": 159,
-     "received": 374,
+     "donations": 245,
+     "received": 562,
      "rank": 5,
      "capitalContributions": 0,
      "league": "Titan League I",
@@ -209,7 +209,7 @@
      "role": "member",
      "th": 15,
      "trophies": 526,
-     "donations": 683,
+     "donations": 713,
      "received": 0,
      "rank": 15,
      "capitalContributions": 0,
@@ -261,8 +261,8 @@
      "role": "member",
      "th": 17,
      "trophies": 0,
-     "donations": 320,
-     "received": 0,
+     "donations": 446,
+     "received": 88,
      "rank": 19,
      "capitalContributions": 0,
      "league": "Titan League I",
@@ -299,7 +299,7 @@
      "name": "Feit4N-QC",
      "role": "admin",
      "th": 15,
-     "trophies": 460,
+     "trophies": 476,
      "donations": 425,
      "received": 657,
      "rank": 22,
@@ -365,7 +365,7 @@
      "role": "admin",
      "th": 14,
      "trophies": 496,
-     "donations": 2838,
+     "donations": 2957,
      "received": 961,
      "rank": 27,
      "capitalContributions": 0,
@@ -533,7 +533,7 @@
      "name": "AZKA BM",
      "role": "member",
      "th": 12,
-     "trophies": 240,
+     "trophies": 280,
      "donations": 62,
      "received": 0,
      "rank": 40,
@@ -610,7 +610,7 @@
      "tag": "#GRJ2R2CQJ",
      "name": "-iCangzz",
      "role": "admin",
-     "th": 9,
+     "th": 10,
      "trophies": 162,
      "donations": 0,
      "received": 0,
@@ -625,7 +625,7 @@
  "wars": {
   "#LJVCL2R2": {
    "state": "inWar",
-   "fetched": "2026-12-12T14:08:23.256669+00:00",
+   "fetched": "2026-12-12T15:17:31.346526+00:00",
    "size": 45,
    "perMember": 2,
    "prepStart": "20261211T122729.000Z",
@@ -635,9 +635,9 @@
     "tag": "#LJVCL2R2",
     "name": "BIG COMBAT",
     "level": 18,
-    "stars": 64,
-    "pct": 48.177776,
-    "attacks": 25,
+    "stars": 75,
+    "pct": 57.488888,
+    "attacks": 30,
     "badge": "https://api-assets.clashofclans.com/badges/200/CPOBwdCpXBgjvYC5Q315l4LRCIuW-qBjSIFHrLPIikQ.png",
     "members": [
      {
@@ -646,7 +646,13 @@
       "th": 19,
       "pos": 1,
       "defended": 1,
-      "attacks": []
+      "attacks": [
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 46
+       }
+      ]
      },
      {
       "tag": "#G9U8GCGYG",
@@ -654,7 +660,13 @@
       "th": 19,
       "pos": 2,
       "defended": 2,
-      "attacks": []
+      "attacks": [
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 51
+       }
+      ]
      },
      {
       "tag": "#L0PYL0VCL",
@@ -705,14 +717,20 @@
       "th": 19,
       "pos": 7,
       "defended": 1,
-      "attacks": []
+      "attacks": [
+       {
+        "stars": 1,
+        "pct": 99,
+        "order": 48
+       }
+      ]
      },
      {
       "tag": "#99VR88UU2",
       "name": "M R A",
       "th": 19,
       "pos": 8,
-      "defended": 0,
+      "defended": 1,
       "attacks": []
      },
      {
@@ -728,7 +746,7 @@
       "name": "seint sizuqa",
       "th": 18,
       "pos": 10,
-      "defended": 0,
+      "defended": 1,
       "attacks": [
        {
         "stars": 3,
@@ -762,7 +780,13 @@
       "th": 17,
       "pos": 12,
       "defended": 0,
-      "attacks": []
+      "attacks": [
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 49
+       }
+      ]
      },
      {
       "tag": "#GQGY8RUC8",
@@ -1046,7 +1070,7 @@
       "name": "IZAMLORD",
       "th": 13,
       "pos": 37,
-      "defended": 0,
+      "defended": 1,
       "attacks": []
      },
      {
@@ -1054,7 +1078,7 @@
       "name": "miquella",
       "th": 13,
       "pos": 38,
-      "defended": 0,
+      "defended": 1,
       "attacks": []
      },
      {
@@ -1141,7 +1165,13 @@
       "th": 9,
       "pos": 45,
       "defended": 1,
-      "attacks": []
+      "attacks": [
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 44
+       }
+      ]
      }
     ]
    },
@@ -1149,9 +1179,9 @@
     "tag": "#GGR9QQV9",
     "name": "Persian Golf",
     "level": 22,
-    "stars": 50,
-    "pct": 37.711113,
-    "attacks": 18,
+    "stars": 61,
+    "pct": 46.08889,
+    "attacks": 22,
     "badge": "https://api-assets.clashofclans.com/badges/200/JNzTOde-vHM1gaitlaZU35gXSYK7T1Hhk6FDYG9teDQ.png",
     "members": [
      {
@@ -1159,7 +1189,7 @@
       "name": "OMID",
       "th": 19,
       "pos": 1,
-      "defended": 1,
+      "defended": 2,
       "attacks": []
      },
      {
@@ -1167,7 +1197,7 @@
       "name": "RENJER",
       "th": 19,
       "pos": 2,
-      "defended": 0,
+      "defended": 1,
       "attacks": []
      },
      {
@@ -1229,7 +1259,7 @@
       "name": "˜”*°Denethor™",
       "th": 19,
       "pos": 7,
-      "defended": 0,
+      "defended": 1,
       "attacks": [
        {
         "stars": 3,
@@ -1257,7 +1287,18 @@
       "th": 18,
       "pos": 9,
       "defended": 1,
-      "attacks": []
+      "attacks": [
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 45
+       },
+       {
+        "stars": 2,
+        "pct": 77,
+        "order": 47
+       }
+      ]
      },
      {
       "tag": "#QG82RGL9",
@@ -1291,7 +1332,7 @@
       "name": "David",
       "th": 18,
       "pos": 12,
-      "defended": 0,
+      "defended": 1,
       "attacks": []
      },
      {
@@ -1517,7 +1558,18 @@
       "th": 13,
       "pos": 36,
       "defended": 0,
-      "attacks": []
+      "attacks": [
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 50
+       },
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 52
+       }
+      ]
      },
      {
       "tag": "#LVYUGQYC9",
@@ -1610,7 +1662,7 @@
       "name": "Shayan",
       "th": 8,
       "pos": 45,
-      "defended": 0,
+      "defended": 1,
       "attacks": []
      }
     ]
@@ -3662,15 +3714,15 @@
    "weekly_top": [
     [
      "M R A",
-     6728
+     6737
     ],
     [
      "Lemon",
-     2838
+     2957
     ],
     [
      "Sudi Yampit 劉家揚",
-     2834
+     2892
     ],
     [
      "iDraxo",
@@ -3702,30 +3754,6 @@
     ]
    ],
    "changes": [
-    {
-     "ts": "2026-12-07T01:19:58.846092+00:00",
-     "text": "DON: iya 415 -> 473 (+58)"
-    },
-    {
-     "ts": "2026-12-07T01:19:58.846092+00:00",
-     "text": "DON: R-1Az 832 -> 116 (+-716)"
-    },
-    {
-     "ts": "2026-12-07T02:33:30.906416+00:00",
-     "text": "DON: 天堂YMIR 1268 -> 1269 (+1)"
-    },
-    {
-     "ts": "2026-12-07T02:33:30.906416+00:00",
-     "text": "DON: Andy Af 361 -> 419 (+58)"
-    },
-    {
-     "ts": "2026-12-07T04:55:41.068205+00:00",
-     "text": "DON: M R A 1951 -> 1979 (+28)"
-    },
-    {
-     "ts": "2026-12-07T04:55:41.068205+00:00",
-     "text": "DON: Noob Baru 145 -> 198 (+53)"
-    },
     {
      "ts": "2026-12-07T04:55:41.068205+00:00",
      "text": "DON: WhyNot#07 179 -> 228 (+49)"
@@ -4901,549 +4929,36 @@
     {
      "ts": "2026-12-12T14:08:23.256669+00:00",
      "text": "LEFT: ★Warrior Empire (PQQLRPVY8)"
+    },
+    {
+     "ts": "2026-12-12T15:17:31.346526+00:00",
+     "text": "DON: M R A 6728 -> 6737 (+9)"
+    },
+    {
+     "ts": "2026-12-12T15:17:31.346526+00:00",
+     "text": "DON: Sudi Yampit 劉家揚 2834 -> 2892 (+58)"
+    },
+    {
+     "ts": "2026-12-12T15:17:31.346526+00:00",
+     "text": "DON: Crownoside 159 -> 245 (+86)"
+    },
+    {
+     "ts": "2026-12-12T15:17:31.346526+00:00",
+     "text": "DON: R-1Az 683 -> 713 (+30)"
+    },
+    {
+     "ts": "2026-12-12T15:17:31.346526+00:00",
+     "text": "DON: CrownDisini 320 -> 446 (+126)"
+    },
+    {
+     "ts": "2026-12-12T15:17:31.346526+00:00",
+     "text": "DON: Lemon 2838 -> 2957 (+119)"
     }
    ],
    "warlogTried": true
   }
  },
  "history": [
-  {
-   "ts": "2026-11-30T06:21:25.400707+00:00",
-   "clanTag": "#LJVCL2R2",
-   "clanName": "BIG COMBAT",
-   "memberCount": 48,
-   "points": 81750,
-   "members_snapshot": [
-    {
-     "tag": "#LYP2VCU28",
-     "name": "Mr. Shadow",
-     "role": "admin",
-     "th": 19,
-     "trophies": 0,
-     "donations": 107,
-     "received": 0,
-     "rank": 1,
-     "capitalContributions": 0
-    },
-    {
-     "tag": "#99VR88UU2",
-     "name": "M R A",
-     "role": "leader",
-     "th": 19,
-     "trophies": 0,
-     "donations": 0,
-     "received": 0,
-     "rank": 2,
-     "capitalContributions": 0
-    },
-    {
-     "tag": "#LPQV2UJ",
-     "name": "Sudi Yampit 劉家揚",
-     "role": "admin",
-     "th": 19,
-     "trophies": 0,
-     "donations": 0,
-     "received": 0,
-     "rank": 3,
-     "capitalContributions": 0
-    },
-    {
-     "tag": "#9UCPCYGR2",
-     "name": "DamSatoru",
-     "role": "admin",
-     "th": 19,
-     "trophies": 0,
-     "donations": 0,
-     "received": 0,
-     "rank": 4,
-     "capitalContributions": 0
-    },
-    {
-     "tag": "#RUYQ0PUR",
-     "name": "bilion man 19",
-     "role": "member",
-     "th": 19,
-     "trophies": 0,
-     "donations": 0,
-     "received": 0,
-     "rank": 5,
-     "capitalContributions": 0
-    },
-    {
-     "tag": "#8L8U0RVU2",
-     "name": "天堂YMIR",
-     "role": "admin",
-     "th": 18,
-     "trophies": 0,
-     "donations": 0,
-     "received": 0,
-     "rank": 6,
-     "capitalContributions": 0
-    },
-    {
-     "tag": "#QPUGLU8GU",
-     "name": "san21",
-     "role": "member",
-     "th": 17,
-     "trophies": 0,
-     "donations": 0,
-     "received": 0,
-     "rank": 7,
-     "capitalContributions": 0
-    },
-    {
-     "tag": "#GQGY8RUC8",
-     "name": "iDraxo",
-     "role": "member",
-     "th": 17,
-     "trophies": 0,
-     "donations": 0,
-     "received": 0,
-     "rank": 8,
-     "capitalContributions": 0
-    },
-    {
-     "tag": "#92VCR9LU0",
-     "name": "M R A",
-     "role": "member",
-     "th": 17,
-     "trophies": 0,
-     "donations": 0,
-     "received": 0,
-     "rank": 9,
-     "capitalContributions": 0
-    },
-    {
-     "tag": "#P20YU2PCL",
-     "name": "Shogun125",
-     "role": "admin",
-     "th": 16,
-     "trophies": 0,
-     "donations": 0,
-     "received": 0,
-     "rank": 10,
-     "capitalContributions": 0
-    },
-    {
-     "tag": "#LU9YU29PG",
-     "name": "NABHAN04",
-     "role": "admin",
-     "th": 17,
-     "trophies": 0,
-     "donations": 0,
-     "received": 0,
-     "rank": 11,
-     "capitalContributions": 0
-    },
-    {
-     "tag": "#L0V9QVRR0",
-     "name": "Do'a Ibu",
-     "role": "admin",
-     "th": 16,
-     "trophies": 0,
-     "donations": 0,
-     "received": 0,
-     "rank": 12,
-     "capitalContributions": 0
-    },
-    {
-     "tag": "#8GQRCY0G0",
-     "name": "R-1Az",
-     "role": "admin",
-     "th": 15,
-     "trophies": 0,
-     "donations": 0,
-     "received": 0,
-     "rank": 13,
-     "capitalContributions": 0
-    },
-    {
-     "tag": "#2JC8LL2YG",
-     "name": "Noob Baru",
-     "role": "member",
-     "th": 16,
-     "trophies": 0,
-     "donations": 0,
-     "received": 0,
-     "rank": 14,
-     "capitalContributions": 0
-    },
-    {
-     "tag": "#9YY2GCU28",
-     "name": "M R A",
-     "role": "admin",
-     "th": 15,
-     "trophies": 0,
-     "donations": 0,
-     "received": 0,
-     "rank": 15,
-     "capitalContributions": 0
-    },
-    {
-     "tag": "#QQPGPL02P",
-     "name": "Feit4N-QC",
-     "role": "member",
-     "th": 15,
-     "trophies": 0,
-     "donations": 0,
-     "received": 0,
-     "rank": 16,
-     "capitalContributions": 0
-    },
-    {
-     "tag": "#GG0P929GL",
-     "name": "Bayanganmu",
-     "role": "admin",
-     "th": 17,
-     "trophies": 0,
-     "donations": 0,
-     "received": 0,
-     "rank": 17,
-     "capitalContributions": 0
-    },
-    {
-     "tag": "#82R2229RU",
-     "name": "WhyNot#07",
-     "role": "member",
-     "th": 15,
-     "trophies": 0,
-     "donations": 0,
-     "received": 0,
-     "rank": 18,
-     "capitalContributions": 0
-    },
-    {
-     "tag": "#PGGUUULU2",
-     "name": "M R A",
-     "role": "member",
-     "th": 16,
-     "trophies": 0,
-     "donations": 0,
-     "received": 0,
-     "rank": 19,
-     "capitalContributions": 0
-    },
-    {
-     "tag": "#LR9QJPGP9",
-     "name": "Casaaboy.",
-     "role": "member",
-     "th": 15,
-     "trophies": 0,
-     "donations": 0,
-     "received": 0,
-     "rank": 20,
-     "capitalContributions": 0
-    },
-    {
-     "tag": "#8PUP0Q0JU",
-     "name": "Mrc",
-     "role": "member",
-     "th": 13,
-     "trophies": 0,
-     "donations": 0,
-     "received": 0,
-     "rank": 21,
-     "capitalContributions": 0
-    },
-    {
-     "tag": "#QV8LV2YRQ",
-     "name": "ti_totog",
-     "role": "member",
-     "th": 15,
-     "trophies": 0,
-     "donations": 0,
-     "received": 0,
-     "rank": 22,
-     "capitalContributions": 0
-    },
-    {
-     "tag": "#8JC0808UQ",
-     "name": "balon",
-     "role": "member",
-     "th": 15,
-     "trophies": 0,
-     "donations": 0,
-     "received": 0,
-     "rank": 23,
-     "capitalContributions": 0
-    },
-    {
-     "tag": "#GG0GQV8VG",
-     "name": "Bull forger 303",
-     "role": "admin",
-     "th": 15,
-     "trophies": 0,
-     "donations": 0,
-     "received": 0,
-     "rank": 24,
-     "capitalContributions": 0
-    },
-    {
-     "tag": "#Y22RVPUC8",
-     "name": "Lemon",
-     "role": "admin",
-     "th": 14,
-     "trophies": 0,
-     "donations": 0,
-     "received": 0,
-     "rank": 25,
-     "capitalContributions": 0
-    },
-    {
-     "tag": "#GCPUPGP8G",
-     "name": "Sudi Yampit 第二",
-     "role": "member",
-     "th": 15,
-     "trophies": 0,
-     "donations": 0,
-     "received": 0,
-     "rank": 26,
-     "capitalContributions": 0
-    },
-    {
-     "tag": "#QR9VQ0P88",
-     "name": "L O T U S",
-     "role": "member",
-     "th": 15,
-     "trophies": 0,
-     "donations": 0,
-     "received": 0,
-     "rank": 27,
-     "capitalContributions": 0
-    },
-    {
-     "tag": "#2RJ98J2QP",
-     "name": "Andy Af",
-     "role": "admin",
-     "th": 14,
-     "trophies": 0,
-     "donations": 0,
-     "received": 0,
-     "rank": 28,
-     "capitalContributions": 0
-    },
-    {
-     "tag": "#2G9Q88CY0",
-     "name": "Dirfa Herrera",
-     "role": "admin",
-     "th": 14,
-     "trophies": 0,
-     "donations": 0,
-     "received": 0,
-     "rank": 29,
-     "capitalContributions": 0
-    },
-    {
-     "tag": "#GUPV8JJ02",
-     "name": "Setya",
-     "role": "admin",
-     "th": 13,
-     "trophies": 0,
-     "donations": 0,
-     "received": 0,
-     "rank": 30,
-     "capitalContributions": 0
-    },
-    {
-     "tag": "#QPVQR2JVP",
-     "name": "kepin",
-     "role": "admin",
-     "th": 13,
-     "trophies": 0,
-     "donations": 0,
-     "received": 0,
-     "rank": 31,
-     "capitalContributions": 0
-    },
-    {
-     "tag": "#Y9GGYJ8U9",
-     "name": "R-2Az",
-     "role": "member",
-     "th": 13,
-     "trophies": 0,
-     "donations": 0,
-     "received": 0,
-     "rank": 32,
-     "capitalContributions": 0
-    },
-    {
-     "tag": "#R2C9CQ2V0",
-     "name": "miquella",
-     "role": "coLeader",
-     "th": 13,
-     "trophies": 0,
-     "donations": 0,
-     "received": 0,
-     "rank": 33,
-     "capitalContributions": 0
-    },
-    {
-     "tag": "#R8RGYVYG9",
-     "name": "IZAMLORD",
-     "role": "coLeader",
-     "th": 13,
-     "trophies": 0,
-     "donations": 0,
-     "received": 0,
-     "rank": 34,
-     "capitalContributions": 0
-    },
-    {
-     "tag": "#PUV8GLYC0",
-     "name": "ᴘɪᴛᴇʀ",
-     "role": "admin",
-     "th": 13,
-     "trophies": 0,
-     "donations": 0,
-     "received": 0,
-     "rank": 35,
-     "capitalContributions": 0
-    },
-    {
-     "tag": "#92Q0RJ0PC",
-     "name": "Guitar man Amir",
-     "role": "admin",
-     "th": 13,
-     "trophies": 0,
-     "donations": 0,
-     "received": 0,
-     "rank": 36,
-     "capitalContributions": 0
-    },
-    {
-     "tag": "#V9U29VQR",
-     "name": "AZKA BM",
-     "role": "member",
-     "th": 12,
-     "trophies": 0,
-     "donations": 0,
-     "received": 0,
-     "rank": 37,
-     "capitalContributions": 0
-    },
-    {
-     "tag": "#Q8QGYCQUR",
-     "name": "S∆PUTR∆",
-     "role": "member",
-     "th": 13,
-     "trophies": 0,
-     "donations": 0,
-     "received": 0,
-     "rank": 38,
-     "capitalContributions": 0
-    },
-    {
-     "tag": "#QVUL2GJ0J",
-     "name": "Slytherin02",
-     "role": "admin",
-     "th": 12,
-     "trophies": 0,
-     "donations": 0,
-     "received": 0,
-     "rank": 39,
-     "capitalContributions": 0
-    },
-    {
-     "tag": "#99L829P0V",
-     "name": "Dandi DND",
-     "role": "member",
-     "th": 12,
-     "trophies": 0,
-     "donations": 0,
-     "received": 0,
-     "rank": 40,
-     "capitalContributions": 0
-    },
-    {
-     "tag": "#R2QRY2UVR",
-     "name": "IZAMLORD.ID",
-     "role": "admin",
-     "th": 12,
-     "trophies": 0,
-     "donations": 0,
-     "received": 40,
-     "rank": 41,
-     "capitalContributions": 0
-    },
-    {
-     "tag": "#G8LU9UGQG",
-     "name": "Yandex",
-     "role": "member",
-     "th": 12,
-     "trophies": 0,
-     "donations": 0,
-     "received": 0,
-     "rank": 42,
-     "capitalContributions": 0
-    },
-    {
-     "tag": "#R2G89P8PY",
-     "name": "Z E R O",
-     "role": "admin",
-     "th": 11,
-     "trophies": 0,
-     "donations": 0,
-     "received": 0,
-     "rank": 43,
-     "capitalContributions": 0
-    },
-    {
-     "tag": "#QCYUP0Y0R",
-     "name": "NO PERMATUR COK",
-     "role": "member",
-     "th": 11,
-     "trophies": 109,
-     "donations": 0,
-     "received": 0,
-     "rank": 44,
-     "capitalContributions": 0
-    },
-    {
-     "tag": "#GRJ2R2CQJ",
-     "name": "-iCangzz",
-     "role": "admin",
-     "th": 9,
-     "trophies": 0,
-     "donations": 0,
-     "received": 0,
-     "rank": 45,
-     "capitalContributions": 0
-    },
-    {
-     "tag": "#RY20UPUUL",
-     "name": "IZAMLORD354",
-     "role": "member",
-     "th": 11,
-     "trophies": 0,
-     "donations": 0,
-     "received": 67,
-     "rank": 46,
-     "capitalContributions": 0
-    },
-    {
-     "tag": "#2GYYQJ28C",
-     "name": "Tama DC",
-     "role": "member",
-     "th": 15,
-     "trophies": 0,
-     "donations": 0,
-     "received": 0,
-     "rank": 47,
-     "capitalContributions": 0
-    },
-    {
-     "tag": "#GRLLYR0YG",
-     "name": "rayana",
-     "role": "member",
-     "th": 15,
-     "trophies": 0,
-     "donations": 0,
-     "received": 0,
-     "rank": 48,
-     "capitalContributions": 0
-    }
-   ]
-  },
   {
    "ts": "2026-11-30T08:10:58.159065+00:00",
    "clanTag": "#LJVCL2R2",
@@ -109846,6 +109361,521 @@
      "name": "-iCangzz",
      "role": "admin",
      "th": 9,
+     "trophies": 162,
+     "donations": 0,
+     "received": 0,
+     "rank": 46,
+     "capitalContributions": 0
+    }
+   ]
+  },
+  {
+   "ts": "2026-12-12T15:17:31.346526+00:00",
+   "clanTag": "#LJVCL2R2",
+   "clanName": "BIG COMBAT",
+   "memberCount": 46,
+   "points": 94300,
+   "members_snapshot": [
+    {
+     "tag": "#LYP2VCU28",
+     "name": "Mr. Shadow",
+     "role": "admin",
+     "th": 19,
+     "trophies": 519,
+     "donations": 1620,
+     "received": 1552,
+     "rank": 1,
+     "capitalContributions": 0
+    },
+    {
+     "tag": "#99VR88UU2",
+     "name": "M R A",
+     "role": "leader",
+     "th": 19,
+     "trophies": 939,
+     "donations": 6737,
+     "received": 3240,
+     "rank": 2,
+     "capitalContributions": 0
+    },
+    {
+     "tag": "#9UCPCYGR2",
+     "name": "DamSatoru",
+     "role": "admin",
+     "th": 19,
+     "trophies": 786,
+     "donations": 1088,
+     "received": 2293,
+     "rank": 3,
+     "capitalContributions": 0
+    },
+    {
+     "tag": "#LPQV2UJ",
+     "name": "Sudi Yampit 劉家揚",
+     "role": "admin",
+     "th": 19,
+     "trophies": 670,
+     "donations": 2892,
+     "received": 1522,
+     "rank": 4,
+     "capitalContributions": 0
+    },
+    {
+     "tag": "#G9U8GCGYG",
+     "name": "Crownoside",
+     "role": "member",
+     "th": 19,
+     "trophies": 608,
+     "donations": 245,
+     "received": 562,
+     "rank": 5,
+     "capitalContributions": 0
+    },
+    {
+     "tag": "#L0PYL0VCL",
+     "name": "Wan.",
+     "role": "admin",
+     "th": 19,
+     "trophies": 185,
+     "donations": 251,
+     "received": 986,
+     "rank": 6,
+     "capitalContributions": 0
+    },
+    {
+     "tag": "#8L8U0RVU2",
+     "name": "天堂YMIR",
+     "role": "admin",
+     "th": 18,
+     "trophies": 886,
+     "donations": 1440,
+     "received": 1600,
+     "rank": 7,
+     "capitalContributions": 0
+    },
+    {
+     "tag": "#YLUVJP2QC",
+     "name": "DIREKTUR UTAMA",
+     "role": "member",
+     "th": 19,
+     "trophies": 683,
+     "donations": 1,
+     "received": 0,
+     "rank": 8,
+     "capitalContributions": 0
+    },
+    {
+     "tag": "#L8UJC808U",
+     "name": "LYRAAA",
+     "role": "member",
+     "th": 17,
+     "trophies": 734,
+     "donations": 411,
+     "received": 0,
+     "rank": 9,
+     "capitalContributions": 0
+    },
+    {
+     "tag": "#GQGY8RUC8",
+     "name": "iDraxo",
+     "role": "admin",
+     "th": 17,
+     "trophies": 569,
+     "donations": 1628,
+     "received": 363,
+     "rank": 10,
+     "capitalContributions": 0
+    },
+    {
+     "tag": "#92VCR9LU0",
+     "name": "M R A",
+     "role": "member",
+     "th": 17,
+     "trophies": 509,
+     "donations": 637,
+     "received": 2059,
+     "rank": 11,
+     "capitalContributions": 0
+    },
+    {
+     "tag": "#Q90RPUQV9",
+     "name": "seint sizuqa",
+     "role": "member",
+     "th": 18,
+     "trophies": 213,
+     "donations": 0,
+     "received": 237,
+     "rank": 12,
+     "capitalContributions": 0
+    },
+    {
+     "tag": "#LJLPV89UJ",
+     "name": "GRIM REAPER--",
+     "role": "member",
+     "th": 16,
+     "trophies": 471,
+     "donations": 174,
+     "received": 571,
+     "rank": 13,
+     "capitalContributions": 0
+    },
+    {
+     "tag": "#GQLYQ90L0",
+     "name": "iya",
+     "role": "admin",
+     "th": 15,
+     "trophies": 28,
+     "donations": 847,
+     "received": 0,
+     "rank": 14,
+     "capitalContributions": 0
+    },
+    {
+     "tag": "#8GQRCY0G0",
+     "name": "R-1Az",
+     "role": "member",
+     "th": 15,
+     "trophies": 526,
+     "donations": 713,
+     "received": 0,
+     "rank": 15,
+     "capitalContributions": 0
+    },
+    {
+     "tag": "#P20YU2PCL",
+     "name": "Shogun125",
+     "role": "member",
+     "th": 16,
+     "trophies": 499,
+     "donations": 105,
+     "received": 51,
+     "rank": 16,
+     "capitalContributions": 0
+    },
+    {
+     "tag": "#2JC8LL2YG",
+     "name": "Noob Baru",
+     "role": "member",
+     "th": 16,
+     "trophies": 254,
+     "donations": 775,
+     "received": 433,
+     "rank": 17,
+     "capitalContributions": 0
+    },
+    {
+     "tag": "#L0V9QVRR0",
+     "name": "Do'a Ibu",
+     "role": "admin",
+     "th": 16,
+     "trophies": 0,
+     "donations": 0,
+     "received": 0,
+     "rank": 18,
+     "capitalContributions": 0
+    },
+    {
+     "tag": "#GLGG8YJVV",
+     "name": "CrownDisini",
+     "role": "member",
+     "th": 17,
+     "trophies": 0,
+     "donations": 446,
+     "received": 88,
+     "rank": 19,
+     "capitalContributions": 0
+    },
+    {
+     "tag": "#9YY2GCU28",
+     "name": "M R A",
+     "role": "admin",
+     "th": 15,
+     "trophies": 186,
+     "donations": 286,
+     "received": 990,
+     "rank": 20,
+     "capitalContributions": 0
+    },
+    {
+     "tag": "#GG0P929GL",
+     "name": "Bayanganmu",
+     "role": "admin",
+     "th": 17,
+     "trophies": 584,
+     "donations": 531,
+     "received": 256,
+     "rank": 21,
+     "capitalContributions": 0
+    },
+    {
+     "tag": "#QQPGPL02P",
+     "name": "Feit4N-QC",
+     "role": "admin",
+     "th": 15,
+     "trophies": 476,
+     "donations": 425,
+     "received": 657,
+     "rank": 22,
+     "capitalContributions": 0
+    },
+    {
+     "tag": "#82R2229RU",
+     "name": "WhyNot#07",
+     "role": "member",
+     "th": 15,
+     "trophies": 292,
+     "donations": 611,
+     "received": 213,
+     "rank": 23,
+     "capitalContributions": 0
+    },
+    {
+     "tag": "#PGGUUULU2",
+     "name": "M R A",
+     "role": "member",
+     "th": 16,
+     "trophies": 289,
+     "donations": 21,
+     "received": 974,
+     "rank": 24,
+     "capitalContributions": 0
+    },
+    {
+     "tag": "#8PUP0Q0JU",
+     "name": "Mrc",
+     "role": "member",
+     "th": 13,
+     "trophies": 125,
+     "donations": 157,
+     "received": 81,
+     "rank": 25,
+     "capitalContributions": 0
+    },
+    {
+     "tag": "#8JC0808UQ",
+     "name": "balon",
+     "role": "member",
+     "th": 15,
+     "trophies": 8,
+     "donations": 0,
+     "received": 0,
+     "rank": 26,
+     "capitalContributions": 0
+    },
+    {
+     "tag": "#Y22RVPUC8",
+     "name": "Lemon",
+     "role": "admin",
+     "th": 14,
+     "trophies": 496,
+     "donations": 2957,
+     "received": 961,
+     "rank": 27,
+     "capitalContributions": 0
+    },
+    {
+     "tag": "#2RJ98J2QP",
+     "name": "Andy Af",
+     "role": "admin",
+     "th": 14,
+     "trophies": 453,
+     "donations": 913,
+     "received": 1477,
+     "rank": 28,
+     "capitalContributions": 0
+    },
+    {
+     "tag": "#QR9VQ0P88",
+     "name": "L O T U S",
+     "role": "member",
+     "th": 15,
+     "trophies": 48,
+     "donations": 0,
+     "received": 164,
+     "rank": 29,
+     "capitalContributions": 0
+    },
+    {
+     "tag": "#GCPUPGP8G",
+     "name": "Sudi Yampit 第二",
+     "role": "member",
+     "th": 15,
+     "trophies": 10,
+     "donations": 97,
+     "received": 162,
+     "rank": 30,
+     "capitalContributions": 0
+    },
+    {
+     "tag": "#GG0GQV8VG",
+     "name": "Bull forger 303",
+     "role": "admin",
+     "th": 15,
+     "trophies": 0,
+     "donations": 0,
+     "received": 0,
+     "rank": 31,
+     "capitalContributions": 0
+    },
+    {
+     "tag": "#GUPV8JJ02",
+     "name": "Setya",
+     "role": "admin",
+     "th": 13,
+     "trophies": 0,
+     "donations": 390,
+     "received": 1145,
+     "rank": 32,
+     "capitalContributions": 0
+    },
+    {
+     "tag": "#QPVQR2JVP",
+     "name": "kepin",
+     "role": "admin",
+     "th": 13,
+     "trophies": 345,
+     "donations": 120,
+     "received": 1617,
+     "rank": 33,
+     "capitalContributions": 0
+    },
+    {
+     "tag": "#2G9Q88CY0",
+     "name": "Dirfa Herrera",
+     "role": "admin",
+     "th": 14,
+     "trophies": 0,
+     "donations": 49,
+     "received": 682,
+     "rank": 34,
+     "capitalContributions": 0
+    },
+    {
+     "tag": "#Y9GGYJ8U9",
+     "name": "R-2Az",
+     "role": "admin",
+     "th": 13,
+     "trophies": 394,
+     "donations": 176,
+     "received": 580,
+     "rank": 35,
+     "capitalContributions": 0
+    },
+    {
+     "tag": "#R2C9CQ2V0",
+     "name": "miquella",
+     "role": "coLeader",
+     "th": 13,
+     "trophies": 385,
+     "donations": 495,
+     "received": 1614,
+     "rank": 36,
+     "capitalContributions": 0
+    },
+    {
+     "tag": "#92Q0RJ0PC",
+     "name": "Guitar man Amir",
+     "role": "admin",
+     "th": 13,
+     "trophies": 442,
+     "donations": 37,
+     "received": 92,
+     "rank": 37,
+     "capitalContributions": 0
+    },
+    {
+     "tag": "#R8RGYVYG9",
+     "name": "IZAMLORD",
+     "role": "coLeader",
+     "th": 13,
+     "trophies": 417,
+     "donations": 201,
+     "received": 1398,
+     "rank": 38,
+     "capitalContributions": 0
+    },
+    {
+     "tag": "#99L829P0V",
+     "name": "Dandi DND",
+     "role": "member",
+     "th": 12,
+     "trophies": 328,
+     "donations": 127,
+     "received": 406,
+     "rank": 39,
+     "capitalContributions": 0
+    },
+    {
+     "tag": "#V9U29VQR",
+     "name": "AZKA BM",
+     "role": "member",
+     "th": 12,
+     "trophies": 280,
+     "donations": 62,
+     "received": 0,
+     "rank": 40,
+     "capitalContributions": 0
+    },
+    {
+     "tag": "#G8LU9UGQG",
+     "name": "Yandex",
+     "role": "member",
+     "th": 12,
+     "trophies": 94,
+     "donations": 18,
+     "received": 70,
+     "rank": 41,
+     "capitalContributions": 0
+    },
+    {
+     "tag": "#R2QRY2UVR",
+     "name": "IZAMLORD.354",
+     "role": "admin",
+     "th": 12,
+     "trophies": 68,
+     "donations": 107,
+     "received": 539,
+     "rank": 42,
+     "capitalContributions": 0
+    },
+    {
+     "tag": "#R2G89P8PY",
+     "name": "Z E R O",
+     "role": "admin",
+     "th": 11,
+     "trophies": 384,
+     "donations": 58,
+     "received": 538,
+     "rank": 43,
+     "capitalContributions": 0
+    },
+    {
+     "tag": "#QCYUP0Y0R",
+     "name": "NO PERMATUR COK",
+     "role": "member",
+     "th": 12,
+     "trophies": 187,
+     "donations": 79,
+     "received": 599,
+     "rank": 44,
+     "capitalContributions": 0
+    },
+    {
+     "tag": "#RY20UPUUL",
+     "name": "IZAMLORD.23",
+     "role": "member",
+     "th": 11,
+     "trophies": 358,
+     "donations": 31,
+     "received": 471,
+     "rank": 45,
+     "capitalContributions": 0
+    },
+    {
+     "tag": "#GRJ2R2CQJ",
+     "name": "-iCangzz",
+     "role": "admin",
+     "th": 10,
      "trophies": 162,
      "donations": 0,
      "received": 0,
