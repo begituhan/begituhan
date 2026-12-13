@@ -22,8 +22,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet" />
   <script>if(window.AndroidBridge||/[?&]app=1/.test(location.search))document.documentElement.classList.add('app-mode')</script>
-  <link rel="stylesheet" href="assets/style.css?v=20261213r2" />
-  <link rel="stylesheet" href="assets/mobile-tidy.css?v=20261213r2" media="(max-width:859px)" />
+  <link rel="stylesheet" href="assets/style.css?v=20261213r3" />
+  <link rel="stylesheet" href="assets/mobile-tidy.css?v=20261213r3" media="(max-width:859px)" />
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js" defer></script>
 </head>
 <body>
@@ -40,7 +40,7 @@
         <a href="#members" data-view="members"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M16 5.2a3 3 0 010 5.6M18 14.3c1.7.8 3 2.6 3 5.7"/></svg>Anggota</a>
         <a href="#capital" data-view="capital"><svg viewBox="0 0 24 24"><path d="M4 20V9l4 2V6l4 2 4-2v5l4-2v11zM10 20v-4h4v4"/></svg>Capital</a>
         <a href="#stats" data-view="stats"><svg viewBox="0 0 24 24"><path d="M4 20V11M10 20V4M16 20v-7M2 20h20"/></svg>Analisis</a>
-        <a href="#alat" data-view="alat"><svg viewBox="0 0 24 24"><path d="M14.5 6.5a4 4 0 00-5 5L4 17l3 3 5.5-5.5a4 4 0 005-5L15 12l-3-3z"/></svg>Alat</a>
+        <a href="#alat" data-view="alat"><svg viewBox="0 0 24 24"><path d="M14.5 6.5a4 4 0 00-5 5L4 17l3 3 5.5-5.5a4 4 0 005-5L15 12l-3-3z"/></svg>Spin</a>
         <a href="strategi.html"><svg viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 2a10 10 0 100 20 10 10 0 000-20zm0 3.5a6.5 6.5 0 110 13 6.5 6.5 0 010-13zm0 3.7a2.8 2.8 0 100 5.6 2.8 2.8 0 000-5.6z"/></svg>Strategi</a>
       </nav>
       <div class="side-bottom">
@@ -54,6 +54,10 @@
     <main class="main">
       <section class="pane" data-pane="overview" aria-label="Ringkasan">
         <div class="hero" id="heroWar"></div>
+        <details class="card fold" id="hofCard" open><summary>Hall of Fame</summary><div class="fold-body">
+          <div id="hofBox"></div>
+          <p class="small" style="margin:10px 0 0">Season berjalan masih sementara; season selesai terkunci permanen dan bisa dipilih di atas. Download Kartu membuat gambar PNG pemenang untuk dibagikan.</p>
+        </div></details>
         <div class="card"><h2 class="label">Perlu perhatian <span id="attnCount" class="nbadge" hidden></span></h2><div id="attnBox"></div></div>
         <div class="grid" id="overviewGrid"></div>
         <details class="card fold"><summary>Detail klan</summary><div class="fold-body">
@@ -99,7 +103,6 @@
           <select id="sortSel" aria-label="Urutkan anggota">
             <option value="donations">Donasi</option><option value="received">Terima</option><option value="trophies">Trofi</option><option value="th">Town Hall</option><option value="capitalContributions">Capital</option><option value="role">Role</option><option value="name">Nama</option><option value="rank">Peringkat</option>
           </select>
-          <button id="exportCsv" type="button">Ekspor CSV</button>
         </div>
         <div class="card tbl">
           <div class="table-wrap">
@@ -110,6 +113,7 @@
           </div>
         </div>
         <button id="memMore" type="button" hidden></button>
+        <button id="exportCsv" type="button">Ekspor CSV</button>
         <details class="card fold" id="memberLogCard"><summary>Log Member (keluar-masuk)</summary><div class="fold-body">
           <div id="memberLogBox"></div>
           <button id="memberLogMore" type="button" hidden></button>
@@ -124,16 +128,7 @@
           <div id="seasonBox"></div>
           <p class="small" style="margin:10px 0 0">Bintang war dicatat sejak 13 Des 2026 (war reguler + CWL); donasi penuh sejak awal season. Ketuk nama untuk membuka profil player, ketuk judul kolom untuk mengurutkan.</p>
         </div></details>
-        <details class="card fold" id="hofCard"><summary>Hall of Fame</summary><div class="fold-body">
-          <div id="hofBox"></div>
-          <p class="small" style="margin:10px 0 0">Season berjalan masih sementara; season selesai terkunci permanen dan bisa dipilih di atas. Download Kartu membuat gambar PNG pemenang untuk dibagikan.</p>
-        </div></details>
         <details class="card fold" id="statCard"><summary>Statistik anggota</summary><div class="fold-body"><p class="small" style="margin:0 0 12px">Dihitung dari riwayat war. Saran bersifat otomatis.</p><div class="table-wrap" id="statBox"></div></div></details>
-        <details class="card fold" id="ligaCard"><summary>Proyeksi Liga Member</summary><div class="fold-body">
-          <div id="ligaBox"></div>
-          <button id="ligaMore" type="button" hidden></button>
-          <p class="small" style="margin:10px 0 0">Perkiraan sederhana dari tren trophy 7 hari terakhir di data clan kita (naik ≥ +50, turun ≤ −50, selain itu stabil) — bukan simulasi grup ranked, karena kita tidak punya data grup 100 orangnya. Ketuk baris untuk membuka profil player di game.</p>
-        </div></details>
       </section>
 
       <section class="pane" data-pane="capital" aria-label="Capital" hidden>
@@ -145,10 +140,15 @@
         <details class="card fold" id="strikeCard"><summary>Peringatan serangan</summary><div class="fold-body"><div id="strikeBox"></div></div></details>
         <details class="card fold" id="gamesCard"><summary>Clan Games</summary><div class="fold-body"><div id="gamesBox"></div></div></details>
         <details class="card fold" id="actCard"><summary>Jam aktif klan (WIB)</summary><div class="fold-body"><div id="actBox"></div></div></details>
+        <details class="card fold" id="ligaCard"><summary>Proyeksi Liga Member</summary><div class="fold-body">
+          <div id="ligaBox"></div>
+          <button id="ligaMore" type="button" hidden></button>
+          <p class="small" style="margin:10px 0 0">Perkiraan sederhana dari tren trophy 7 hari terakhir di data clan kita (naik ≥ +50, turun ≤ −50, selain itu stabil) — bukan simulasi grup ranked, karena kita tidak punya data grup 100 orangnya. Ketuk baris untuk membuka profil player di game.</p>
+        </div></details>
       </section>
 
-      <section class="pane" data-pane="alat" aria-label="Alat" hidden>
-        <div class="card" id="alatCard" style="display:none"><h2 class="label">Alat</h2>
+      <section class="pane" data-pane="alat" aria-label="Spin" hidden>
+        <div class="card" id="alatCard" style="display:none"><h2 class="label">Spin</h2>
           <div class="small alat-sub" id="alatSub"></div>
           <div class="atabs" id="alatTabs" role="group" aria-label="Pilih alat"></div>
           <div id="alatBody"></div>
@@ -193,16 +193,16 @@
   <dialog id="playerDlg" aria-label="Profil pemain"><div id="playerBody"></div><form method="dialog" class="dlg-foot"><button class="btn-primary">Tutup</button></form></dialog>
   <noscript><p style="padding:24px">Dashboard membutuhkan JavaScript.</p></noscript>
   <script>window.DASH = {};</script>
-  <script>try{var _p=localStorage.getItem("cow_lang"),_l=String((navigator.languages&&navigator.languages[0])||navigator.language||"id").toLowerCase();if(_p==="en"||((_p!=="id")&&!/^(id|in)(-|_|$)/.test(_l)))document.write('<script src="assets/i18n-en.js?v=20261213r2"><\/script>');}catch(e){}</script>
-  <script src="assets/i18n.js?v=20261213r2" defer></script>
-  <script src="assets/app.js?v=20261213r2" defer></script>
-  <script src="assets/progress.js?v=20261213r2" defer></script>
-  <script src="assets/mobile-tidy.js?v=20261213r2" defer></script>
-  <script src="assets/music.js?v=20261213r2" defer></script>
-  <script src="assets/bagikan.js?v=20261213r2" defer></script>
-  <script src="assets/roda.js?v=20261213r2" defer></script>
-  <script src="assets/season.js?v=20261213r2" defer></script>
-  <script src="assets/pengumuman.js?v=20261213r2" defer></script>
+  <script>try{var _p=localStorage.getItem("cow_lang"),_l=String((navigator.languages&&navigator.languages[0])||navigator.language||"id").toLowerCase();if(_p==="en"||((_p!=="id")&&!/^(id|in)(-|_|$)/.test(_l)))document.write('<script src="assets/i18n-en.js?v=20261213r3"><\/script>');}catch(e){}</script>
+  <script src="assets/i18n.js?v=20261213r3" defer></script>
+  <script src="assets/app.js?v=20261213r3" defer></script>
+  <script src="assets/progress.js?v=20261213r3" defer></script>
+  <script src="assets/mobile-tidy.js?v=20261213r3" defer></script>
+  <script src="assets/music.js?v=20261213r3" defer></script>
+  <script src="assets/bagikan.js?v=20261213r3" defer></script>
+  <script src="assets/roda.js?v=20261213r3" defer></script>
+  <script src="assets/season.js?v=20261213r3" defer></script>
+  <script src="assets/pengumuman.js?v=20261213r3" defer></script>
   <script>
   // Menu Alat hanya menampilkan Roda Undian (permintaan Raikhan 13 Des 2026).
   // Kartu alat lain (tools.js) disembunyikan, kecuali saat Pengaturan dibuka dari ikon gear

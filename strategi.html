@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="assets/style.css?v=20261213r2" />
+<link rel="stylesheet" href="assets/style.css?v=20261213r3" />
 <script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
 <style>
   .st-wrap{max-width:860px;margin:0 auto;padding:18px 16px calc(104px + env(safe-area-inset-bottom,0px))}
@@ -94,12 +94,12 @@
   </div>
 
   <div class="st-tabs" role="tablist">
-    <button type="button" class="st-tab" id="tabBtnBase" role="tab" aria-selected="true">🛡️ Base War</button>
+    <button type="button" class="st-tab" id="tabBtnMeta" role="tab" aria-selected="true">🔥 Meta Ranked</button>
     <button type="button" class="st-tab" id="tabBtnKombo" role="tab" aria-selected="false">⚔️ Kombo Serangan</button>
-    <button type="button" class="st-tab" id="tabBtnMeta" role="tab" aria-selected="false">🔥 Meta Ranked</button>
+    <button type="button" class="st-tab" id="tabBtnBase" role="tab" aria-selected="false">🛡️ Base War</button>
   </div>
 
-  <section id="panelBase" role="tabpanel">
+  <section id="panelBase" role="tabpanel" hidden>
     <div class="st-list" id="baseList"></div>
     <div class="st-empty" id="baseEmpty" hidden>
       <span class="big">🛡️</span>
@@ -112,7 +112,7 @@
     <div class="st-list" id="comboList"></div>
   </section>
 
-  <section id="panelMeta" role="tabpanel" hidden>
+  <section id="panelMeta" role="tabpanel">
     <div class="st-chips" id="metaChips"></div>
     <div class="st-list" id="metaList"></div>
   </section>
@@ -126,7 +126,7 @@
   <a href="index.html#war"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.2 8-8 9-4.8-1-8-4.5-8-9V6z"/></svg>War</a>
   <a href="index.html#members"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M16 5.2a3 3 0 010 5.6M18 14.3c1.7.8 3 2.6 3 5.7"/></svg>Anggota</a>
   <a href="strategi.html" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M12 2a10 10 0 100 20 10 10 0 000-20zm0 3.5a6.5 6.5 0 110 13 6.5 6.5 0 010-13zm0 3.7a2.8 2.8 0 100 5.6 2.8 2.8 0 000-5.6z"/></svg>Strategi</a>
-  <a href="index.html#alat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 6.5a4 4 0 00-5 5L4 17l3 3 5.5-5.5a4 4 0 005-5L15 12l-3-3z"/></svg>Alat</a>
+  <a href="index.html#alat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 6.5a4 4 0 00-5 5L4 17l3 3 5.5-5.5a4 4 0 005-5L15 12l-3-3z"/></svg>Spin</a>
   <button type="button" id="stMoreBtn" aria-haspopup="true" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.8" fill="currentColor" stroke="none"/><circle cx="12" cy="12" r="1.8" fill="currentColor" stroke="none"/><circle cx="19" cy="12" r="1.8" fill="currentColor" stroke="none"/></svg>Lainnya</button>
 </nav>
 <div class="st-more" id="stMore" hidden>
@@ -140,6 +140,6 @@
   document.addEventListener('click',function(e){if(!m.hidden&&!m.contains(e.target)){m.hidden=true;b.setAttribute('aria-expanded','false');}});
 })();
 </script>
-<script src="assets/strategi.js?v=20261213r2"></script>
+<script src="assets/strategi.js?v=20261213r3"></script>
 </body>
 </html>
