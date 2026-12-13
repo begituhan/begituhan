@@ -570,6 +570,53 @@ function renderDonasiMingguan(clanTag) {
   }
 }
 
+let LIGA_ALL = false;
+function renderProyeksiLiga(clanTag) {
+  const box = $('ligaBox'); if (!box) return;
+  const more = $('ligaMore');
+  const nk = normTagKey(clanTag);
+  const clan = (DATA.clans || {})[clanTag] || Object.values(DATA.clans || {}).find(c => normTagKey(c.tag) === nk) || {};
+  const members = clan.memberList || [];
+  const H = (DATA.history || []).filter(e => normTagKey(e.clanTag) === nk && Array.isArray(e.members_snapshot) && parseT(e.ts))
+    .slice().sort((a, b) => parseT(a.ts) - parseT(b.ts));
+  if (!members.length || H.length < 2) {
+    box.innerHTML = '<div class="small">Data belum cukup untuk proyeksi liga.</div>';
+    if (more) more.hidden = true;
+    return;
+  }
+  const latest = H[H.length - 1], target = parseT(latest.ts) - 7 * 864e5;
+  let base = H[0];
+  H.slice(0, -1).forEach(e => { if (Math.abs(parseT(e.ts) - target) < Math.abs(parseT(base.ts) - target)) base = e; });
+  const baseMap = new Map(base.members_snapshot.map(m => [normTagKey(m.tag), m]));
+  const rows = members.map(m => {
+    const tag = normTagKey(m.tag);
+    const b = baseMap.get(tag);
+    const delta = b ? (m.trophies || 0) - (b.trophies || 0) : null;
+    const liga = m.leagueTier || m.league || 'Unranked';
+    const tren = delta === null ? 'baru' : delta >= 50 ? 'naik' : delta <= -50 ? 'turun' : 'stabil';
+    return { m, tag, delta, liga, tren };
+  }).sort((a, b) => (b.delta == null ? -1e9 : b.delta) - (a.delta == null ? -1e9 : a.delta));
+  const shown = LIGA_ALL ? rows : rows.slice(0, 15);
+  const ikon = { naik: '📈 Naik', turun: '📉 Turun', stabil: '➡️ Stabil', baru: '🆕 Baru' };
+  let html = '<div class="don-head"><span class="don-name">Member</span><span class="liga-name">Liga</span><span class="don-num">Trophy</span><span class="don-num">7 hari</span><span class="liga-tren">Perkiraan</span><span class="log-chev" aria-hidden="true"></span></div>';
+  shown.forEach(r => {
+    const dTxt = r.delta === null ? '—' : (r.delta > 0 ? '+' : '') + fmt(r.delta);
+    html += `<a class="don-row" href="https://link.clashofclans.com/id?action=OpenPlayerProfile&tag=%23${esc(r.tag)}" target="_blank" rel="noopener" title="Buka profil ${esc(r.m.name || '')} di game">
+      <span class="don-name">${esc(r.m.name || '-')}${r.m.th ? ` <span class="log-meta">TH${esc(r.m.th)}</span>` : ''}</span>
+      <span class="liga-name">${esc(r.liga)}</span>
+      <span class="don-num">${fmt(r.m.trophies || 0)}</span>
+      <span class="don-num" style="color:${r.delta > 0 ? 'var(--green)' : r.delta < 0 ? 'var(--red)' : 'inherit'}">${dTxt}</span>
+      <span class="liga-tren">${ikon[r.tren]}</span>
+      <span class="log-chev" aria-hidden="true">›</span>
+    </a>`;
+  });
+  box.innerHTML = html;
+  if (more) {
+    more.hidden = rows.length <= 15;
+    more.textContent = LIGA_ALL ? 'Tampilkan 15 teratas saja' : `Lihat semua ${rows.length} member`;
+  }
+}
+
 function renderHistory(clanTag) {
   const hb = $('historyBox');
   const all = DATA.history || [];
@@ -1313,6 +1360,7 @@ function initUI() {
       () => renderDiffs(clanKey),
       () => renderMembers(clanKey, $('memberSearch').value),
       () => renderDonasiMingguan(clanKey),
+      () => renderProyeksiLiga(clanKey),
       () => renderMemberLog(clanKey),
       () => renderHistory(clanKey),
       () => renderPlayers(clanKey),
@@ -1344,6 +1392,7 @@ function initUI() {
   $('memMore').addEventListener('click', () => { MEM_ALL = !MEM_ALL; renderMembers(select.value, $('memberSearch').value); });
   const logMoreBtn = $('memberLogMore'); if (logMoreBtn) logMoreBtn.addEventListener('click', () => { LOG_ALL = !LOG_ALL; renderMemberLog(select.value); });
   const donMoreBtn = $('donasiMore'); if (donMoreBtn) donMoreBtn.addEventListener('click', () => { DON_ALL = !DON_ALL; renderDonasiMingguan(select.value); });
+  const ligaMoreBtn = $('ligaMore'); if (ligaMoreBtn) ligaMoreBtn.addEventListener('click', () => { LIGA_ALL = !LIGA_ALL; renderProyeksiLiga(select.value); });
     document.querySelectorAll('details.fold').forEach(d => d.addEventListener('toggle', () => window.dispatchEvent(new Event('resize'))));
     $('sortSel').addEventListener('change', e => { const k = e.target.value; MS = { k, d: !['rank', 'name'].includes(k) }; markSort(); renderMembers(select.value, $('memberSearch').value); });
   initTheme();

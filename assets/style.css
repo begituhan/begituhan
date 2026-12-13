@@ -982,3 +982,6 @@ html{-webkit-tap-highlight-color:transparent}
 .hof-modal-hint{color:#f3f0fa;margin:12px 0 4px;font-weight:600}
 .hof-modal-actions{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:10px}
 body.hof-modal-open{overflow:hidden}
+
+.liga-name{flex:1.2;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--mut);font-size:.85rem}
+.liga-tren{flex:none;font-size:.85rem;font-weight:600;min-width:74px;text-align:right}

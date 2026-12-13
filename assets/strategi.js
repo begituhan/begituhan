@@ -328,15 +328,94 @@ function renderCombos() {
     </article>`).join("");
 }
 
+
+// ---------------- Meta Ranked Desember 2026 ----------------
+// Daftar army populer per TH dari ranking kreator (CorruptYT Nov 2026,
+// iTzu untuk TH19 22 Nov 2026), dirangkum playtested.guide, dicek 8 Des 2026.
+// BUKAN statistik win-rate. core = pasukan inti dari nama army-nya saja;
+// komposisi lengkap + link pakai ada di tab Kombo Serangan untuk yang tersedia.
+const META_UPDATED = "13 Desember 2026";
+const META_SOURCE = "Ranking kreator CorruptYT (Nov 2026) & iTzu (TH19, 22 Nov 2026), dirangkum playtested.guide (dicek 8 Des 2026)";
+const META = {
+  19: [
+    { name: "Mass Loons", core: ["Balon"], note: "Pilihan awal iTzu di TH19 — army balon massal, tanpa Squad." },
+    { name: "QC Sb", core: ["Super Bowler"], note: "Queen Charge + Super Bowler, masuk 3 besar awal TH19 versi iTzu." },
+    { name: "DragLaLo", core: ["Naga", "Lava", "Balon"], note: "Naga + LavaLoon, opsi udara TH19 versi iTzu. Di clan kita ada DragLoon Spam + Balloon Squad TH19 di tab Kombo." }
+  ],
+  18: [
+    { name: "Dragon Riders", core: ["Dragon Rider", "Naga"], note: "#1 TH18 versi CorruptYT (4 Nov 2026). Army udara Dragon Duke juga army war terpopuler di data resmi Supercell." },
+    { name: "Super Yeti Spam", core: ["Super Yeti"], note: "#2 TH18 versi CorruptYT." },
+    { name: "Super Bowler Torch", core: ["Super Bowler"], note: "#3 TH18 versi CorruptYT — varian Fireball/Torch." },
+    { name: "Hydra Spam", core: [], note: "#4 TH18 versi CorruptYT, army udara Hydra." },
+    { name: "Thrower Smash", core: ["Thrower", "Healer"], note: "#5 TH18 versi CorruptYT; Thrower smash juga army terpopuler ke-2 di data war resmi Supercell dan tidak kena nerf Oktober 2026." }
+  ],
+  17: [
+    { name: "Root Rider Smash", core: ["Root Rider", "Healer"], note: "#1 TH17 versi CorruptYT (28 Okt 2026). Versi clan: Root Rider Valkyrie TH17 di tab Kombo." },
+    { name: "Icy Super Minions", core: ["Super Minion", "Freeze"], note: "#2 TH17 versi CorruptYT." },
+    { name: "Mass Ruin Witch", core: ["Ruin Witch"], note: "#3 TH17 versi CorruptYT. Ruin Witch = troop 3-bintang tertinggi di data war resmi Supercell (Okt 2026), walau Ruin Knight-nya di-nerf." },
+    { name: "Hydra Spam", core: [], note: "#4 TH17 versi CorruptYT." },
+    { name: "Thrower Smash", core: ["Thrower", "Healer"], note: "#5 TH17 versi CorruptYT." }
+  ],
+  16: [
+    { name: "Fireball Barch", core: ["Barbarian", "Archer"], note: "#1 TH16 versi CorruptYT (18 Nov 2026) — Fireball Warden + Barbarian/Archer." },
+    { name: "QC Hybrid", core: ["Hog Rider", "Miner", "Healer"], note: "#2 TH16 versi CorruptYT — Queen Charge + Hog/Miner." },
+    { name: "Mass Ruin Witch", core: ["Ruin Witch"], note: "#3 TH16 versi CorruptYT." },
+    { name: "Super Bowler Smash", core: ["Super Bowler", "Healer"], note: "#4 TH16 versi CorruptYT." },
+    { name: "Hydra Spam", core: [], note: "#5 TH16 versi CorruptYT." }
+  ],
+  15: [
+    { name: "Super Yeti Spam", core: ["Super Yeti"], note: "#1 TH15 versi CorruptYT (23 Nov 2026)." },
+    { name: "QC Hybrid", core: ["Hog Rider", "Miner", "Healer"], note: "#2 TH15 versi CorruptYT." },
+    { name: "Root Riders", core: ["Root Rider", "Healer"], note: "#3 TH15 versi CorruptYT. Versi clan: Rank Naga TH15 di tab Kombo." },
+    { name: "Hydra Spam", core: [], note: "#4 TH15 versi CorruptYT." },
+    { name: "Mass Balloon LaLo", core: ["Lava", "Balon"], note: "#5 TH15 versi CorruptYT." }
+  ]
+};
+
+let metaTH = 19;
+function renderMetaChips() {
+  $("metaChips").innerHTML = [19, 18, 17, 16, 15].map(th =>
+    `<button type="button" class="st-chip" data-th="${th}" aria-pressed="${metaTH === th}">TH${th}</button>`).join("");
+  document.querySelectorAll("#metaChips .st-chip").forEach(ch => ch.addEventListener("click", () => {
+    metaTH = +ch.dataset.th; renderMetaChips(); renderMeta();
+  }));
+}
+function coreTiles(core) {
+  if (!core || !core.length) return "";
+  return `<div class="st-meta-core">${core.map(n => {
+    const slug = TILE_ICONS[n];
+    const img = slug ? `<img class="st-tile-img" src="assets/troops/${slug}.png" alt="${esc(n)}" onload="this.classList.add('ok')" onerror="this.remove()">` : "";
+    return `<div class="st-tile mini"><div class="st-tile-box" style="background:${TILE_COLORS[n] || "#475569"}">${img}<span class="st-tile-fb">${esc(n)}</span></div><div class="st-tile-name">${esc(n)}</div></div>`;
+  }).join("")}</div>`;
+}
+function renderMeta() {
+  const items = META[metaTH] || [];
+  $("metaList").innerHTML =
+    `<div class="st-meta-head"><b>🔥 Meta Desember 2026</b> · diperbarui ${META_UPDATED}<br>
+     Army populer ranked/war TH${metaTH} menurut ranking kreator — bukan statistik win-rate.
+     Sumber: ${META_SOURCE}. Komposisi lengkap + tombol Pakai Kombo ada di tab Kombo Serangan untuk army yang sudah disiapkan clan.</div>`
+    + items.map((m, i) => `
+    <article class="st-card">
+      <div class="st-card-top">
+        <span style="display:flex;align-items:center;gap:10px"><span class="st-meta-rank">${i + 1}</span><span class="st-name">${esc(m.name)}</span></span>
+        <span class="st-badges"><span class="st-th">TH${metaTH}</span></span>
+      </div>
+      ${coreTiles(m.core)}
+      ${m.note ? `<div class="st-note">${esc(m.note)}</div>` : ""}
+    </article>`).join("");
+}
+
 function setTab(which) {
-  const base = which === "base";
-  $("tabBtnBase").setAttribute("aria-selected", base);
-  $("tabBtnKombo").setAttribute("aria-selected", !base);
-  $("panelBase").hidden = !base;
-  $("panelKombo").hidden = base;
+  $("tabBtnBase").setAttribute("aria-selected", which === "base");
+  $("tabBtnKombo").setAttribute("aria-selected", which === "kombo");
+  $("tabBtnMeta").setAttribute("aria-selected", which === "meta");
+  $("panelBase").hidden = which !== "base";
+  $("panelKombo").hidden = which !== "kombo";
+  $("panelMeta").hidden = which !== "meta";
 }
 $("tabBtnBase").addEventListener("click", () => setTab("base"));
 $("tabBtnKombo").addEventListener("click", () => setTab("kombo"));
+$("tabBtnMeta").addEventListener("click", () => setTab("meta"));
 document.addEventListener("click", e => {
   const b = e.target.closest("[data-copy]");
   if (b) copyLink(b.dataset.copy);
@@ -345,3 +424,5 @@ document.addEventListener("click", e => {
 renderBases();
 renderChips();
 renderCombos();
+renderMetaChips();
+renderMeta();
