@@ -110,6 +110,10 @@ th.on{color:var(--text)}
 th.on::after{content:" \25B2"} th.on.desc::after{content:" \25BC"}
 #memberTable th:nth-child(n+4),#memberTable td:nth-child(n+4){text-align:right}
 img.lg{width:20px;height:20px;vertical-align:middle;margin-right:6px}
+.rank-badge{display:inline-flex;align-items:center;justify-content:center;min-width:34px;padding:2px 8px;border-radius:999px;border:1px solid var(--line);background:var(--raised);font-weight:700;font-size:.82rem;white-space:nowrap}
+.rank-badge.rank-top{color:var(--yellow);border-color:color-mix(in srgb,var(--yellow) 55%,transparent)}
+.league-chip{display:inline-flex;align-items:center;gap:2px;margin-left:8px;padding:2px 10px 2px 6px;border-radius:999px;border:1px solid var(--line);background:var(--raised);font-size:.76rem;font-weight:600;vertical-align:middle;white-space:nowrap}
+.league-chip img.lg{width:18px;height:18px;margin-right:2px}
 .toolbar{position:sticky;top:0;z-index:5;display:flex;gap:8px;flex-wrap:wrap;padding:10px 0;background:var(--bg)}
 .toolbar input{flex:1 1 220px}
 
@@ -178,11 +182,11 @@ img.lg{width:20px;height:20px;vertical-align:middle;margin-right:6px}
   .card.tbl{background:none;border:0;padding:0}
   #memberTable,#memberTable tbody{display:block}
   #memberTable thead{display:none}
-  #memberTable tr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px 8px;margin-bottom:10px;padding:14px;border-radius:var(--r-md);background:var(--surface);border:1px solid var(--line)}
+  #memberTable tr{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px 8px;margin-bottom:10px;padding:14px;border-radius:var(--r-md);background:var(--surface);border:1px solid var(--line)}
   #memberTable td{padding:0;border:0;text-align:left!important}
   #memberTable td[data-label]::before{content:attr(data-label);display:block;font-size:.7rem;color:var(--mut)}
-  #memberTable .c-name{grid-column:1/-1;font-weight:600;font-size:1rem}
-  #memberTable .c-rank{display:none}
+  #memberTable .c-name{grid-column:1/-1;font-weight:600;font-size:1rem;padding-left:48px}
+  #memberTable .c-rank{position:absolute;top:14px;left:14px}
   th,td{padding:9px 6px}
 }
 @media (prefers-reduced-motion:reduce){ *{animation:none!important;transition:none!important;scroll-behavior:auto!important} }

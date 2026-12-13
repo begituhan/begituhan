@@ -36,13 +36,16 @@ def badge200(clan):
 
 def conv_member(m, rank):
     league = m.get("league") or {}
+    tier = m.get("leagueTier") or {}
     return {
         "tag": m.get("tag"), "name": m.get("name"), "role": m.get("role"),
         "th": m.get("townHallLevel"), "trophies": m.get("trophies", 0),
         "donations": m.get("donations", 0), "received": m.get("donationsReceived", 0),
         "rank": rank, "capitalContributions": m.get("clanCapitalContributions", 0),
         "league": league.get("name", "Unranked"),
-        "leagueIcon": (league.get("iconUrls") or {}).get("small", "")}
+        "leagueIcon": (league.get("iconUrls") or {}).get("small", ""),
+        "leagueTier": tier.get("name", ""),
+        "leagueTierIcon": (tier.get("iconUrls") or {}).get("small", "")}
 
 def conv_clan(c):
     cap = c.get("clanCapital") or {}
@@ -359,6 +362,7 @@ def conv_player(p):
         return [{"n": t.get("name"), "l": t.get("level"), "m": t.get("maxLevel")}
                 for t in p.get(key, []) if t.get("village") == "home"]
     league = p.get("league") or {}
+    tier = p.get("leagueTier") or {}
     ls = p.get("legendStatistics") or {}
     return {"tag": p.get("tag"), "name": p.get("name"), "th": p.get("townHallLevel"),
             "thWeapon": p.get("townHallWeaponLevel"), "xp": p.get("expLevel"),
@@ -369,6 +373,8 @@ def conv_player(p):
             "received": p.get("donationsReceived"), "capital": p.get("clanCapitalContributions"),
             "league": league.get("name", "Unranked"),
             "leagueIcon": (league.get("iconUrls") or {}).get("small", ""),
+            "leagueTier": tier.get("name", ""),
+            "leagueTierIcon": (tier.get("iconUrls") or {}).get("small", ""),
             "clan": {"tag": (p.get("clan") or {}).get("tag"), "name": (p.get("clan") or {}).get("name"),
                      "level": (p.get("clan") or {}).get("clanLevel")},
             "bbHall": p.get("builderHallLevel"), "bbTrophies": p.get("builderBaseTrophies"),

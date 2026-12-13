@@ -422,7 +422,8 @@ function renderMembers(clanTag, filterText) {
   const ft = (filterText||'').toLowerCase().trim();
   const joined = joinedSet(clanTag);
 
-  members.forEach((m, idx) => {
+  let shown = 0;
+  members.forEach((m) => {
     const name = m.name || '';
     const role = m.role || '';
     const th = m.th || m.townHallLevel || '';
@@ -431,12 +432,15 @@ function renderMembers(clanTag, filterText) {
     const received = m.received || 0;
     const capital = m.capitalContributions || 0;
 
-    const rowText = `${name} ${role} ${th}`.toLowerCase();
+    const leagueName = m.leagueTier || m.league || '';
+    const leagueIcon = m.leagueTierIcon || m.leagueIcon || '';
+    const rowText = `${name} ${role} ${th} ${leagueName}`.toLowerCase();
     if (ft && !rowText.includes(ft)) return;
 
+    shown += 1;
     const tr = document.createElement('tr');
-    tr.innerHTML = `<td class="c-rank">${esc(m.rank || idx + 1)}</td>
-      <td class="c-name">${m.leagueIcon ? `<img class="lg" loading="lazy" alt="" src="${esc(m.leagueIcon)}">` : ''}<a class="plink" href="#" data-player="${esc(m.tag)}">${esc(name)}</a>${badgeOf(m)}${isInactive(m, joined) ? ' <span class="tag-warn" title="Donasi dan terima 0 musim ini">tidak aktif?</span>' : ''}</td>
+    tr.innerHTML = `<td class="c-rank"><span class="rank-badge${shown <= 3 ? ' rank-top' : ''}">#${shown}</span></td>
+      <td class="c-name"><a class="plink" href="#" data-player="${esc(m.tag)}">${esc(name)}</a>${badgeOf(m)}${isInactive(m, joined) ? ' <span class="tag-warn" title="Donasi dan terima 0 musim ini">tidak aktif?</span>' : ''}${leagueName ? `<span class="league-chip" title="Liga ranked">${leagueIcon ? `<img class="lg" loading="lazy" alt="" src="${esc(leagueIcon)}">` : ''}${esc(leagueName)}</span>` : ''}</td>
       <td data-label="Role">${esc(ROLE[role] || role)}</td>
       <td data-label="TH">TH${esc(th)}</td>
       <td data-label="Trofi">${fmt(trophies)}</td>
