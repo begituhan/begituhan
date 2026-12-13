@@ -109,7 +109,7 @@
     var body = list.map(function (r, i) {
       return '<tr class="season-row' + (r.inClan ? '' : ' season-left') + '">' +
         '<td>' + (i + 1) + '</td>' +
-        '<td><a href="' + profileUrl(r.tag) + '" target="_blank" rel="noopener">' +
+        '<td><a href="#" data-member="' + esc(r.tag) + '">' +
           esc(r.name) + '</a>' + (r.inClan ? '' : ' <span class="small">(keluar)</span>') + '</td>' +
         '<td>' + (r.th || '-') + '</td>' +
         '<td><b>' + fmt(r.warStars) + '</b></td>' +
@@ -157,7 +157,7 @@
       var medals = ['🥇', '🥈', '🥉'];
       var lines = top.map(function (r, i) {
         return '<div class="hof-line"><span>' + medals[i] + ' ' +
-          '<a href="' + profileUrl(r.tag) + '" target="_blank" rel="noopener">' +
+          '<a href="#" data-member="' + esc(r.tag) + '">' +
           esc(r.name) + '</a> <span class="small">TH' + (r.th || '-') +
           '</span></span><b>' + cat.val(r) + '</b></div>';
       }).join('');
@@ -185,7 +185,7 @@
     if (!imgPromise) {
       imgPromise = new Promise(function (resolve, reject) {
         var sc = document.createElement('script');
-        sc.src = 'assets/season-img.js?v=20261213r1';
+        sc.src = 'assets/season-img.js?v=20261213r2';
         sc.onload = function () { resolve(window.SEASON_IMG || {}); };
         sc.onerror = reject;
         document.head.appendChild(sc);

@@ -992,3 +992,18 @@ body.hof-modal-open{overflow:hidden}
 .roda-chips button{min-height:40px;padding:9px 14px}
 .small{font-size:max(.85rem,12px)}
 .see-all{display:inline-flex;align-items:center;min-height:40px;margin-top:10px;padding:8px 16px;border-radius:999px;border:1px solid var(--line);background:var(--raised);color:var(--text);font-weight:600;cursor:pointer}
+
+/* Halaman profil member */
+#memberDlg{border:1px solid var(--line);border-radius:18px;background:var(--surface);color:var(--text);max-width:min(440px,92vw);width:440px;padding:0}
+#memberDlg::backdrop{background:rgba(0,0,0,.55)}
+.mp{padding:20px;position:relative;max-height:86vh;overflow:auto}
+.mp-close{position:absolute;top:10px;right:10px;width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:var(--raised);color:var(--text);cursor:pointer}
+.mp-name{font-size:1.5rem;font-weight:800;padding-right:48px}
+.mp-liga{display:flex;align-items:center;gap:6px;margin:8px 0 14px;font-weight:600}
+.mp-liga img.lg{width:24px;height:24px}
+.mp-row{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-top:1px solid var(--line)}
+.mp-ev{padding:6px 0;font-weight:600}
+.mp-ev.in{color:var(--green,#4caf50)} .mp-ev.out{color:var(--red,#e53935)}
+.mp textarea{width:100%;box-sizing:border-box;border-radius:12px;padding:10px;font:inherit}
+.mp-act{display:flex;gap:10px;align-items:center;margin-top:12px;flex-wrap:wrap}
+.mp-act button{min-height:40px;padding:8px 16px;border-radius:999px;border:1px solid var(--line);background:var(--raised);color:var(--text);font-weight:700;cursor:pointer}

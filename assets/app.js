@@ -444,7 +444,7 @@ function renderMembers(clanTag, filterText) {
     shown += 1;
     const tr = document.createElement('tr');
     tr.innerHTML = `<td class="c-rank"><span class="rank-badge${shown <= 3 ? ' rank-top' : ''}">#${shown}</span></td>
-      <td class="c-name"><a class="plink" href="#" data-player="${esc(m.tag)}">${esc(name)}</a>${badgeOf(m)}${isInactive(m, joined) ? ' <span class="tag-warn" title="Donasi dan terima 0 musim ini">tidak aktif?</span>' : ''}${leagueName ? `<span class="league-chip" title="Liga ranked">${leagueIcon ? `<img class="lg" loading="lazy" alt="" src="${esc(leagueIcon)}">` : ''}${esc(leagueName)}</span>` : ''}</td>
+      <td class="c-name"><a class="plink" href="#" data-member="${esc(m.tag)}">${esc(name)}</a>${badgeOf(m)}${isInactive(m, joined) ? ' <span class="tag-warn" title="Donasi dan terima 0 musim ini">tidak aktif?</span>' : ''}${leagueName ? `<span class="league-chip" title="Liga ranked">${leagueIcon ? `<img class="lg" loading="lazy" alt="" src="${esc(leagueIcon)}">` : ''}${esc(leagueName)}</span>` : ''}</td>
       <td data-label="Role">${esc(ROLE[role] || role)}</td>
       <td data-label="TH">TH${esc(th)}</td>
       <td data-label="Trofi">${fmt(trophies)}</td>
@@ -503,7 +503,7 @@ function renderMemberLog(clanTag) {
     const tag = normTagKey(m.tag);
     const masuk = ev.type === 'MASUK';
     const when = isNaN(d) ? '' : tFmt.format(d).replace(':', '.') + ' WIB';
-    html += `<a class="log-row ${masuk ? 't-JOIN' : 't-LEFT'}" href="https://link.clashofclans.com/id?action=OpenPlayerProfile&tag=%23${esc(tag)}" target="_blank" rel="noopener" title="Buka profil ${esc(m.name || '')} di game">
+    html += `<a class="log-row ${masuk ? 't-JOIN' : 't-LEFT'}" href="#" data-member="#${esc(tag)}" title="Lihat profil ${esc(m.name || '')}">
       <span class="badge ${masuk ? 'in' : 'out'}">${ev.type}</span>
       <span class="log-name">${esc(m.name || '-')}</span>
       ${m.th ? `<span class="log-meta">TH${esc(m.th)}</span>` : ''}
@@ -563,7 +563,7 @@ function renderDonasiMingguan(clanTag) {
   let html = '<div class="don-head"><span class="don-rank">#</span><span class="don-name">Member</span><span class="don-num">Donasi</span><span class="don-num">Terima</span><span class="don-ratio">Rasio</span><span class="log-chev" aria-hidden="true"></span></div>';
   shown.forEach((r, i) => {
     const ratio = r.rec > 0 ? (r.don / r.rec).toFixed(1).replace('.', ',') : (r.don > 0 ? '∞' : '-');
-    html += `<a class="don-row${i < 3 && r.don > 0 ? ' top' : ''}${r.don === 0 ? ' zero' : ''}" href="https://link.clashofclans.com/id?action=OpenPlayerProfile&tag=%23${esc(r.tag)}" target="_blank" rel="noopener" title="Buka profil ${esc(r.m.name || '')} di game">
+    html += `<a class="don-row${i < 3 && r.don > 0 ? ' top' : ''}${r.don === 0 ? ' zero' : ''}" href="#" data-member="#${esc(r.tag)}" title="Lihat profil ${esc(r.m.name || '')}">
       <span class="don-rank">${i < 3 && r.don > 0 ? medals[i] : i + 1}</span>
       <span class="don-name">${esc(r.m.name || '-')}${r.m.th ? ` <span class="log-meta">TH${esc(r.m.th)}</span>` : ''}${r.isNew ? ' <span class="badge in">baru</span>' : ''}${r.don === 0 ? ' <span class="log-meta">belum donasi</span>' : ''}</span>
       <span class="don-num">${fmt(r.don)}</span>
@@ -610,7 +610,7 @@ function renderProyeksiLiga(clanTag) {
   let html = '<div class="don-head"><span class="don-name">Member</span><span class="liga-name">Liga</span><span class="don-num">Trophy</span><span class="don-num">7 hari</span><span class="liga-tren">Perkiraan</span><span class="log-chev" aria-hidden="true"></span></div>';
   shown.forEach(r => {
     const dTxt = r.delta === null ? '—' : (r.delta > 0 ? '+' : '') + fmt(r.delta);
-    html += `<a class="don-row" href="https://link.clashofclans.com/id?action=OpenPlayerProfile&tag=%23${esc(r.tag)}" target="_blank" rel="noopener" title="Buka profil ${esc(r.m.name || '')} di game">
+    html += `<a class="don-row" href="#" data-member="#${esc(r.tag)}" title="Lihat profil ${esc(r.m.name || '')}">
       <span class="don-name">${esc(r.m.name || '-')}${r.m.th ? ` <span class="log-meta">TH${esc(r.m.th)}</span>` : ''}</span>
       <span class="liga-name">${esc(r.liga)}</span>
       <span class="don-num">${fmt(r.m.trophies || 0)}</span>
@@ -1857,3 +1857,87 @@ if (window.AndroidBridge) {
     document.head.appendChild(sc);
   });
 }
+
+// ---------- Halaman profil member (ketuk nama di Anggota & kartu terkait) ----------
+function memberWeekly(tag) {
+  const key = resolveClanKey($('clanSelect').value);
+  const H = (DATA.history || []).filter(e => normTagKey(e.clanTag) === normTagKey(key) && Array.isArray(e.members_snapshot) && parseT(e.ts))
+    .sort((a, b) => parseT(a.ts) - parseT(b.ts));
+  if (!H.length) return {};
+  const latest = H[H.length - 1], target = parseT(latest.ts) - 7 * 864e5;
+  let base = H[0];
+  for (const e of H) { if (parseT(e.ts) <= target) base = e; }
+  const cur = snapMembers(latest).find(m => normTagKey(m.tag) === normTagKey(tag));
+  let b = snapMembers(base).find(m => normTagKey(m.tag) === normTagKey(tag));
+  if (!b) { for (const e of H) { b = snapMembers(e).find(m => normTagKey(m.tag) === normTagKey(tag)); if (b) break; } }
+  if (!cur || !b) return {};
+  const delta = (a, c) => (a - c >= 0 ? a - c : a);   // reset season: pakai nilai berjalan
+  return { don: delta(cur.donations || 0, b.donations || 0), rec: delta(cur.received || 0, b.received || 0),
+           troDelta: (cur.trophies || 0) - (b.trophies || 0) };
+}
+function memberLogEvents(tag) {
+  const key = resolveClanKey($('clanSelect').value);
+  const H = (DATA.history || []).filter(e => normTagKey(e.clanTag) === normTagKey(key) && Array.isArray(e.members_snapshot))
+    .sort((a, b) => parseT(a.ts) - parseT(b.ts));
+  const ev = [], k = normTagKey(tag);
+  for (let i = 1; i < H.length; i++) {
+    const was = snapMembers(H[i - 1]).some(m => normTagKey(m.tag) === k);
+    const is = snapMembers(H[i]).some(m => normTagKey(m.tag) === k);
+    if (is && !was) ev.push({ ts: H[i].ts, masuk: true });
+    if (!is && was) ev.push({ ts: H[i].ts, masuk: false });
+  }
+  return ev.reverse();
+}
+function openMemberProfile(tag) {
+  const key = resolveClanKey($('clanSelect').value);
+  const clan = getClanObj(key).clan || {};
+  const m = (clan.memberList || []).find(x => normTagKey(x.tag) === normTagKey(tag)) || {};
+  const season = ((DATA.season || {}).current || {});
+  const sp = (season.players || {})[Object.keys(season.players || {}).find(t => normTagKey(t) === normTagKey(tag))] || {};
+  const allSp = Object.values(season.players || {});
+  const maxWar = Math.max(0, ...allSp.map(x => (x.warStars || 0) + (x.cwlStars || 0)));
+  const maxDon = Math.max(0, ...allSp.map(x => x.donations || 0));
+  const warStars = (sp.warStars || 0) + (sp.cwlStars || 0);
+  const mvp = (maxWar ? 60 * warStars / maxWar : 0) + (maxDon ? 40 * (sp.donations || m.donations || 0) / maxDon : 0);
+  const wk = memberWeekly(tag), ev = memberLogEvents(tag);
+  const name = m.name || sp.name || tag, th = m.th || sp.th || '?';
+  const liga = m.leagueTier || m.league || '-', ligaIcon = m.leagueTierIcon || m.leagueIcon || '';
+  let notes = {}; try { notes = JSON.parse(localStorage.getItem('bc_leader_notes') || '{}'); } catch (e) {}
+  const row = (k, v) => `<div class="mp-row"><span>${k}</span><b>${v}</b></div>`;
+  let dlg = document.getElementById('memberDlg');
+  if (!dlg) { dlg = document.createElement('dialog'); dlg.id = 'memberDlg'; dlg.setAttribute('aria-label', 'Profil member'); document.body.appendChild(dlg); }
+  dlg.innerHTML = `<div class="mp">
+    <button type="button" class="mp-close" data-mp-close aria-label="Tutup">✕</button>
+    <div class="mp-head"><div class="mp-name">${esc(name)}</div>
+    <div class="small">${esc(tag)} · TH${esc(th)} · ${esc(ROLE[m.role] || m.role || '-')}</div>
+    <div class="mp-liga">${ligaIcon ? `<img class="lg" alt="" src="${esc(ligaIcon)}">` : ''}${esc(liga)} · ${fmt(m.trophies)} trofi</div></div>
+    ${row('Donasi season ini', fmt(sp.donations != null ? sp.donations : m.donations) + ' · terima ' + fmt(sp.received != null ? sp.received : m.received))}
+    ${row('Donasi 7 hari', wk.don != null ? fmt(wk.don) + ' · terima ' + fmt(wk.rec) : '-')}
+    ${row('Bintang war season ini', fmt(warStars) + ' ★ · ' + fmt(sp.warAttacks || 0) + ' serangan')}
+    ${row('Skor MVP', mvp.toFixed(1).replace('.', ','))}
+    ${row('Tren trofi 7 hari', wk.troDelta != null ? (wk.troDelta > 0 ? '+' : '') + fmt(wk.troDelta) : '-')}
+    <h3 class="sub-h">Riwayat masuk/keluar</h3>
+    ${ev.length ? ev.map(e => `<div class="mp-ev ${e.masuk ? 'in' : 'out'}">${e.masuk ? 'MASUK' : 'KELUAR'} · ${esc(fmtTime(e.ts))}</div>`).join('') : '<div class="small">Tidak ada keluar-masuk tercatat di riwayat yang tersedia.</div>'}
+    <h3 class="sub-h">Catatan leader</h3>
+    <textarea id="mpNote" rows="3" placeholder="Catatan pribadi tentang member ini (hanya tersimpan di HP ini)">${esc(notes[normTagKey(tag)] || '')}</textarea>
+    <div class="mp-act">
+      <button type="button" data-mp-save="${esc(tag)}">Simpan catatan</button>
+      <a class="plink" href="${esc(profileUrl(tag))}" target="_blank" rel="noopener">Buka profil di game</a>
+    </div>
+    <p class="small">Catatan hanya tersimpan di HP ini dan tidak tampil ke member lain.</p>
+  </div>`;
+  if (typeof dlg.showModal === 'function') { if (!dlg.open) dlg.showModal(); } else dlg.setAttribute('open', '');
+}
+document.addEventListener('click', e => {
+  const a = e.target.closest('[data-member]');
+  if (a) { e.preventDefault(); openMemberProfile(a.dataset.member); return; }
+  if (e.target.closest('[data-mp-close]')) { const d = document.getElementById('memberDlg'); if (d) d.close(); return; }
+  const sv = e.target.closest('[data-mp-save]');
+  if (sv) {
+    let notes = {}; try { notes = JSON.parse(localStorage.getItem('bc_leader_notes') || '{}'); } catch (x) {}
+    const v = (document.getElementById('mpNote') || {}).value || '';
+    if (v.trim()) notes[normTagKey(sv.dataset.mpSave)] = v.trim(); else delete notes[normTagKey(sv.dataset.mpSave)];
+    try { localStorage.setItem('bc_leader_notes', JSON.stringify(notes)); } catch (x) {}
+    sv.textContent = 'Tersimpan ✓';
+  }
+});
