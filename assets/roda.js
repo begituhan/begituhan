@@ -1,0 +1,223 @@
+/* roda.js - Roda Undian BIG COMBAT (tab Alat). Klik pilih peserta dari member clan
+ * dan/atau nama manual (komentar giveaway), putar roda, riwayat pemenang di localStorage.
+ * Murni frontend; data member dari data.json (cadangan: window.DASH). */
+(function () {
+  'use strict';
+  var BADGE = 'https://api-assets.clashofclans.com/badges/200/CPOBwdCpXBgjvYC5Q315l4LRCIuW-qBjSIFHrLPIikQ.png';
+  var COLORS = ['#e53935','#fb8c00','#fdd835','#43a047','#00acc1','#3949ab','#8e24aa','#d81b60','#00897b','#7cb342','#c0ca33','#5e35b1'];
+  var HKEY = 'bigcombat_roda_riwayat';
+  var members = [];            // {tag,name,th}
+  var selected = {};           // tag -> true
+  var manual = [];             // [nama]
+  var rot = 0, spinning = false, lastWinner = null;
+  var badgeImg = new Image(); badgeImg.crossOrigin = 'anonymous'; badgeImg.src = BADGE;
+  badgeImg.onload = function () { draw(); };
+
+  function $(id) { return document.getElementById(id); }
+  function esc(v) { return String(v == null ? '' : v).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+  function participants() {
+    var out = [];
+    members.forEach(function (m) { if (selected[m.tag]) out.push({ id: 'm:' + m.tag, name: m.name, kind: 'member' }); });
+    manual.forEach(function (n, i) { out.push({ id: 'x:' + i + ':' + n, name: n, kind: 'manual' }); });
+    return out;
+  }
+  function randInt(n) {
+    if (window.crypto && crypto.getRandomValues) {
+      var limit = Math.floor(4294967296 / n) * n, buf = new Uint32Array(1), v;
+      do { crypto.getRandomValues(buf); v = buf[0]; } while (v >= limit);
+      return v % n;
+    }
+    return Math.floor(Math.random() * n);
+  }
+  function history() { try { return JSON.parse(localStorage.getItem(HKEY) || '[]'); } catch (e) { return []; } }
+  function saveHistory(h) { try { localStorage.setItem(HKEY, JSON.stringify(h.slice(0, 100))); } catch (e) {} }
+
+  function draw() {
+    var cv = $('rodaCanvas'); if (!cv) return;
+    var ctx = cv.getContext('2d'), S = cv.width, C = S / 2, R = C - 8;
+    var ps = participants();
+    ctx.clearRect(0, 0, S, S);
+    if (!ps.length) {
+      ctx.beginPath(); ctx.arc(C, C, R, 0, 2 * Math.PI);
+      ctx.fillStyle = '#2a3442'; ctx.fill();
+      ctx.strokeStyle = 'rgba(255,255,255,.25)'; ctx.lineWidth = 3; ctx.stroke();
+      ctx.fillStyle = '#c9d4e3'; ctx.font = '600 ' + Math.round(S * 0.045) + 'px system-ui'; ctx.textAlign = 'center';
+      ctx.fillText('Pilih peserta dulu', C, C + R * 0.62);
+    } else {
+      var seg = 2 * Math.PI / ps.length;
+      ps.forEach(function (p, i) {
+        var a = rot + i * seg;
+        ctx.beginPath(); ctx.moveTo(C, C); ctx.arc(C, C, R, a, a + seg); ctx.closePath();
+        ctx.fillStyle = COLORS[i % COLORS.length]; ctx.fill();
+        ctx.strokeStyle = 'rgba(255,255,255,.85)'; ctx.lineWidth = 2; ctx.stroke();
+        if (ps.length <= 60) {
+          ctx.save(); ctx.translate(C, C); ctx.rotate(a + seg / 2);
+          var fs = Math.max(11, Math.min(30, Math.floor(900 / Math.max(ps.length, 8))));
+          ctx.font = 'bold ' + fs + 'px system-ui'; ctx.textAlign = 'right';
+          ctx.fillStyle = '#fff'; ctx.shadowColor = 'rgba(0,0,0,.55)'; ctx.shadowBlur = 4;
+          var label = p.name, maxW = R - S * 0.16;
+          while (label.length > 3 && ctx.measureText(label).width > maxW) label = label.slice(0, -1);
+          if (label !== p.name) label = label.slice(0, -1) + '…';
+          ctx.fillText(label, R - 12, fs * 0.35);
+          ctx.restore();
+        }
+      });
+    }
+    // Tengah: shield Lv18 di lingkaran gelap
+    var cr = S * 0.13;
+    ctx.beginPath(); ctx.arc(C, C, cr, 0, 2 * Math.PI);
+    ctx.fillStyle = '#1c2733'; ctx.fill();
+    ctx.strokeStyle = '#f5b301'; ctx.lineWidth = 5; ctx.stroke();
+    if (badgeImg.complete && badgeImg.naturalWidth) {
+      var bs = cr * 1.7;
+      ctx.drawImage(badgeImg, C - bs / 2, C - bs / 2, bs, bs);
+    } else {
+      ctx.fillStyle = '#f5b301'; ctx.font = '800 ' + Math.round(S * 0.04) + 'px system-ui'; ctx.textAlign = 'center';
+      ctx.fillText('BIG', C, C - 4); ctx.fillText('COMBAT', C, C + S * 0.045);
+    }
+  }
+
+  function renderChips() {
+    var box = $('rodaMembers'); if (!box) return;
+    box.innerHTML = members.map(function (m) {
+      var on = !!selected[m.tag];
+      return '<button type="button" class="roda-chip' + (on ? ' on' : '') + '" data-roda-tag="' + esc(m.tag) + '" aria-pressed="' + on + '">' +
+        (on ? '✓ ' : '') + esc(m.name) + ' <small>TH' + esc(m.th) + '</small></button>';
+    }).join('') || '<span class="small">Memuat member…</span>';
+    var mbox = $('rodaManual');
+    mbox.innerHTML = manual.map(function (n, i) {
+      return '<button type="button" class="roda-chip on manual" data-roda-manual="' + i + '" title="Ketuk untuk hapus">✓ ' + esc(n) + ' <small>✕</small></button>';
+    }).join('');
+    mbox.style.display = manual.length ? '' : 'none';
+    var n = participants().length;
+    $('rodaCount').textContent = n + ' peserta terpilih';
+    var btn = $('rodaSpin');
+    btn.disabled = spinning || n < 2;
+    $('rodaHint').textContent = n < 2 ? 'Pilih minimal 2 peserta untuk memutar.' : '';
+  }
+
+  function renderHistory() {
+    var h = history(), box = $('rodaHistory'); if (!box) return;
+    if (!h.length) { box.innerHTML = '<p class="small" style="margin:0">Belum ada pemenang. Riwayat tersimpan di HP ini.</p>'; return; }
+    box.innerHTML = h.map(function (w) {
+      var d = new Date(w.t);
+      var when = d.toLocaleDateString('id-ID', { day: 'numeric', month: 'short', year: 'numeric' }) + ' • ' +
+        d.toLocaleTimeString('id-ID', { hour: '2-digit', minute: '2-digit' }).replace(':', '.') + ' WIB';
+      return '<div class="roda-hist"><span>🏆 <b>' + esc(w.name) + '</b></span><small>' + esc(when) + '</small></div>';
+    }).join('');
+  }
+
+  function confetti() {
+    var cv = $('rodaConfetti'); if (!cv) return;
+    var wrap = cv.parentElement;
+    cv.width = wrap.clientWidth; cv.height = wrap.clientHeight;
+    var ctx = cv.getContext('2d'), pieces = [], i;
+    for (i = 0; i < 140; i++) pieces.push({
+      x: Math.random() * cv.width, y: -20 - Math.random() * cv.height * 0.5,
+      w: 6 + Math.random() * 7, h: 8 + Math.random() * 8,
+      vy: 2.2 + Math.random() * 3.2, vx: -1.4 + Math.random() * 2.8,
+      r: Math.random() * Math.PI, vr: -0.15 + Math.random() * 0.3,
+      c: COLORS[i % COLORS.length]
+    });
+    var t0 = performance.now();
+    (function frame(t) {
+      ctx.clearRect(0, 0, cv.width, cv.height);
+      pieces.forEach(function (p) {
+        p.x += p.vx; p.y += p.vy; p.r += p.vr;
+        ctx.save(); ctx.translate(p.x, p.y); ctx.rotate(p.r);
+        ctx.fillStyle = p.c; ctx.fillRect(-p.w / 2, -p.h / 2, p.w, p.h); ctx.restore();
+      });
+      if (t - t0 < 3400) requestAnimationFrame(frame);
+      else ctx.clearRect(0, 0, cv.width, cv.height);
+    })(t0);
+  }
+
+  function spin() {
+    var ps = participants();
+    if (spinning || ps.length < 2) return;
+    spinning = true; lastWinner = null;
+    $('rodaWinner').innerHTML = '<span class="small">Memutar…</span>';
+    $('rodaAfter').style.display = 'none';
+    renderChips();
+    var seg = 2 * Math.PI / ps.length;
+    var target = randInt(ps.length);
+    // Penunjuk di atas (-90°): putar sampai tengah irisan target berhenti di penunjuk.
+    var want = -Math.PI / 2 - (target * seg + seg / 2);
+    var delta = ((want - rot) % (2 * Math.PI) + 2 * Math.PI) % (2 * Math.PI);
+    var finalRot = rot + Math.PI * 10 + delta;
+    var start = rot, t0 = performance.now(), dur = 5200;
+    (function frame(t) {
+      var p = Math.min(1, (t - t0) / dur), ease = 1 - Math.pow(1 - p, 4);
+      rot = start + (finalRot - start) * ease;
+      draw();
+      if (p < 1) { requestAnimationFrame(frame); return; }
+      spinning = false;
+      lastWinner = ps[target];
+      $('rodaWinner').innerHTML = '🎉 Pemenang: <b class="roda-win-name">' + esc(lastWinner.name) + '</b>';
+      $('rodaAfter').style.display = '';
+      var h = history(); h.unshift({ name: lastWinner.name, t: Date.now() }); saveHistory(h);
+      renderHistory(); renderChips(); confetti();
+    })(t0);
+  }
+
+  function removeWinnerAndSpin() {
+    if (!lastWinner) return;
+    if (lastWinner.kind === 'member') delete selected[lastWinner.id.slice(2)];
+    else {
+      var idx = manual.indexOf(lastWinner.name);
+      if (idx >= 0) manual.splice(idx, 1);
+    }
+    lastWinner = null;
+    $('rodaWinner').innerHTML = ''; $('rodaAfter').style.display = 'none';
+    renderChips(); draw();
+    if (participants().length >= 2) spin();
+    else $('rodaHint').textContent = 'Peserta tersisa kurang dari 2.';
+  }
+
+  function init() {
+    if (!$('rodaCard')) return;
+    $('rodaMembers').addEventListener('click', function (e) {
+      var b = e.target.closest('[data-roda-tag]'); if (!b || spinning) return;
+      var tag = b.getAttribute('data-roda-tag');
+      if (selected[tag]) delete selected[tag]; else selected[tag] = true;
+      renderChips(); draw();
+    });
+    $('rodaManual').addEventListener('click', function (e) {
+      var b = e.target.closest('[data-roda-manual]'); if (!b || spinning) return;
+      manual.splice(Number(b.getAttribute('data-roda-manual')), 1);
+      renderChips(); draw();
+    });
+    $('rodaAll').addEventListener('click', function () {
+      members.forEach(function (m) { selected[m.tag] = true; }); renderChips(); draw();
+    });
+    $('rodaClear').addEventListener('click', function () {
+      selected = {}; manual = []; lastWinner = null;
+      $('rodaWinner').innerHTML = ''; $('rodaAfter').style.display = 'none';
+      renderChips(); draw();
+    });
+    $('rodaAdd').addEventListener('click', function () {
+      var ta = $('rodaNames');
+      var names = ta.value.split(/[\n,;]+/).map(function (s) { return s.trim(); }).filter(Boolean);
+      names.forEach(function (n) { if (manual.indexOf(n) < 0) manual.push(n.slice(0, 60)); });
+      ta.value = ''; renderChips(); draw();
+    });
+    $('rodaSpin').addEventListener('click', spin);
+    $('rodaAgain').addEventListener('click', spin);
+    $('rodaRemoveSpin').addEventListener('click', removeWinnerAndSpin);
+    $('rodaHistClear').addEventListener('click', function () { saveHistory([]); renderHistory(); });
+
+    function setMembers(list) {
+      members = (list || []).map(function (m) { return { tag: m.tag, name: m.name, th: m.th }; });
+      renderChips(); draw();
+    }
+    var dash = (window.DASH && window.DASH.clans && window.DASH.clans['#LJVCL2R2']) || null;
+    if (dash) setMembers(dash.memberList);
+    fetch('data.json', { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (d) {
+      var c = d && d.clans && d.clans['#LJVCL2R2'];
+      if (c && c.memberList && c.memberList.length) setMembers(c.memberList);
+    }).catch(function () { /* pakai cadangan DASH */ });
+    renderChips(); renderHistory(); draw();
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
+  else init();
+})();

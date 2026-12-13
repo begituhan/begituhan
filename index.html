@@ -22,7 +22,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet" />
   <script>if(window.AndroidBridge||/[?&]app=1/.test(location.search))document.documentElement.classList.add('app-mode')</script>
-  <link rel="stylesheet" href="assets/style.css?v=donasi1" />
+  <link rel="stylesheet" href="assets/style.css?v=roda1" />
   <link rel="stylesheet" href="assets/mobile-tidy.css?v=1c6f6899n" media="(max-width:859px)" />
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js" defer></script>
 </head>
@@ -146,6 +146,34 @@
           <div class="atabs" id="alatTabs" role="group" aria-label="Pilih alat"></div>
           <div id="alatBody"></div>
         </div>
+        <details class="card fold" id="rodaCard" open><summary>🎡 Roda Undian</summary><div class="fold-body">
+          <div class="roda-wrap">
+            <div class="roda-pointer"></div>
+            <canvas id="rodaCanvas" width="640" height="640"></canvas>
+            <canvas id="rodaConfetti"></canvas>
+          </div>
+          <div class="roda-winner" id="rodaWinner"></div>
+          <div class="roda-spinrow"><button id="rodaSpin" type="button" disabled>PUTAR!</button></div>
+          <p class="small" id="rodaHint" style="text-align:center;margin:4px 0 0"></p>
+          <div class="roda-after" id="rodaAfter" style="display:none">
+            <button id="rodaRemoveSpin" type="button">Hapus pemenang &amp; putar lagi</button>
+            <button id="rodaAgain" type="button">Putar lagi (peserta sama)</button>
+          </div>
+          <div class="roda-tools"><b id="rodaCount">0 peserta terpilih</b><span class="spacer"></span>
+            <button id="rodaAll" type="button">Pilih Semua</button>
+            <button id="rodaClear" type="button">Bersihkan</button>
+          </div>
+          <p class="small" style="margin:8px 0 0">Ketuk nama member untuk memilih/membatalkan peserta:</p>
+          <div class="roda-chips" id="rodaMembers"></div>
+          <div class="roda-chips" id="rodaManual" style="display:none"></div>
+          <label class="small" for="rodaNames">Tambah nama manual (peserta giveaway dari komentar; pisah baris atau koma):</label>
+          <textarea id="rodaNames" rows="3" placeholder="Nama peserta 1&#10;Nama peserta 2"></textarea>
+          <div class="roda-tools"><button id="rodaAdd" type="button">Tambah peserta</button></div>
+          <h3 class="sub-h">Riwayat pemenang</h3>
+          <div id="rodaHistory"></div>
+          <div class="roda-tools"><button id="rodaHistClear" type="button">Hapus riwayat</button></div>
+          <p class="small" style="margin:10px 0 0">Hasil putaran acak adil. Riwayat pemenang tersimpan di HP ini.</p>
+        </div></details>
       </section>
 
       <footer class="devfoot">
@@ -166,6 +194,7 @@
   <script src="assets/tools.js?v=1c6f6899" defer></script>
   <script src="assets/music.js?v=1c6f6899" defer></script>
   <script src="assets/bagikan.js?v=1c6f6899" defer></script>
+  <script src="assets/roda.js?v=roda1" defer></script>
   <script src="assets/pengumuman.js?v=1" defer></script>
 </body>
 </html>
