@@ -1955,3 +1955,43 @@ document.addEventListener('click', e => {
     sv.textContent = 'Tersimpan ✓';
   }
 });
+
+// ---------- Tombol Hapus Cache & Muat Ulang ----------
+// Membersihkan cache dari sisi web lalu memuat ulang aplikasi seperti restart.
+// Catatan leader dan riwayat Roda Undian TIDAK dihapus.
+(function () {
+  var SIMPAN = ['bc_leader_notes', 'bigcombat_roda_riwayat', 'clan', 'theme', 'view'];
+  async function hapusCacheMuatUlang() {
+    if (!confirm('Hapus cache aplikasi dan muat ulang?\n\nCatatan leader dan riwayat Roda Undian tetap aman.')) return;
+    try {
+      if (window.caches && caches.keys) {
+        var ks = await caches.keys();
+        await Promise.all(ks.map(function (k) { return caches.delete(k); }));
+      }
+    } catch (e) { /* abaikan */ }
+    try {
+      if ('serviceWorker' in navigator && navigator.serviceWorker.getRegistrations) {
+        var rs = await navigator.serviceWorker.getRegistrations();
+        await Promise.all(rs.map(function (r) { return r.unregister(); }));
+      }
+    } catch (e) { /* abaikan */ }
+    try {
+      var hapus = [];
+      for (var i = 0; i < localStorage.length; i++) {
+        var k = localStorage.key(i);
+        if (k && SIMPAN.indexOf(k) === -1) hapus.push(k);
+      }
+      hapus.forEach(function (k) { localStorage.removeItem(k); });
+    } catch (e) { /* abaikan */ }
+    try { sessionStorage.clear(); } catch (e) { /* abaikan */ }
+    var u = new URL(location.href);
+    u.searchParams.set('t', Date.now());
+    location.replace(u.toString());
+  }
+  function pasang() {
+    var b = document.getElementById('clearCacheBtn');
+    if (b && !b.dataset.terpasang) { b.dataset.terpasang = '1'; b.addEventListener('click', hapusCacheMuatUlang); }
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', pasang);
+  else pasang();
+})();
