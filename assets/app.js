@@ -506,6 +506,66 @@ function renderMemberLog(clanTag) {
   }
 }
 
+let DON_ALL = false;
+function renderDonasiMingguan(clanTag) {
+  const box = $('donasiBox'); if (!box) return;
+  const more = $('donasiMore');
+  const nk = normTagKey(clanTag);
+  const H = (DATA.history || []).filter(e => normTagKey(e.clanTag) === nk && Array.isArray(e.members_snapshot) && parseT(e.ts))
+    .slice().sort((a, b) => parseT(a.ts) - parseT(b.ts));
+  if (H.length < 2) {
+    box.innerHTML = '<div class="small">Data riwayat belum cukup untuk menghitung donasi mingguan.</div>';
+    if (more) more.hidden = true;
+    return;
+  }
+  const latest = H[H.length - 1], lt = parseT(latest.ts), target = lt - 7 * 864e5;
+  let base = H[0];
+  H.slice(0, -1).forEach(e => { if (Math.abs(parseT(e.ts) - target) < Math.abs(parseT(base.ts) - target)) base = e; });
+  const baseMap = new Map(base.members_snapshot.map(m => [normTagKey(m.tag), m]));
+  const rows = (latest.members_snapshot || []).map(m => {
+    const tag = normTagKey(m.tag);
+    let b = baseMap.get(tag), isNew = false;
+    if (!b) {
+      isNew = true;
+      for (const e of H) {
+        if (parseT(e.ts) < parseT(base.ts)) continue;
+        const f = e.members_snapshot.find(x => normTagKey(x.tag) === tag);
+        if (f) { b = f; break; }
+      }
+      if (!b) b = m;
+    }
+    let don = (m.donations || 0) - (b.donations || 0);
+    let rec = (m.received || 0) - (b.received || 0);
+    if (don < 0) don = m.donations || 0; // musim berganti di tengah jendela
+    if (rec < 0) rec = m.received || 0;
+    return { m, tag, don, rec, isNew };
+  }).sort((a, b) => b.don - a.don || b.rec - a.rec || String(a.m.name || '').localeCompare(String(b.m.name || '')));
+  if (!rows.length) {
+    box.innerHTML = '<div class="small">Belum ada data member.</div>';
+    if (more) more.hidden = true;
+    return;
+  }
+  const shown = DON_ALL ? rows : rows.slice(0, 15);
+  const medals = ['🥇', '🥈', '🥉'];
+  let html = '<div class="don-head"><span class="don-rank">#</span><span class="don-name">Member</span><span class="don-num">Donasi</span><span class="don-num">Terima</span><span class="don-ratio">Rasio</span><span class="log-chev" aria-hidden="true"></span></div>';
+  shown.forEach((r, i) => {
+    const ratio = r.rec > 0 ? (r.don / r.rec).toFixed(1).replace('.', ',') : (r.don > 0 ? '∞' : '-');
+    html += `<a class="don-row${i < 3 && r.don > 0 ? ' top' : ''}${r.don === 0 ? ' zero' : ''}" href="https://link.clashofclans.com/id?action=OpenPlayerProfile&tag=%23${esc(r.tag)}" target="_blank" rel="noopener" title="Buka profil ${esc(r.m.name || '')} di game">
+      <span class="don-rank">${i < 3 && r.don > 0 ? medals[i] : i + 1}</span>
+      <span class="don-name">${esc(r.m.name || '-')}${r.m.th ? ` <span class="log-meta">TH${esc(r.m.th)}</span>` : ''}${r.isNew ? ' <span class="badge in">baru</span>' : ''}${r.don === 0 ? ' <span class="log-meta">belum donasi</span>' : ''}</span>
+      <span class="don-num">${fmt(r.don)}</span>
+      <span class="don-num">${fmt(r.rec)}</span>
+      <span class="don-ratio">${ratio}</span>
+      <span class="log-chev" aria-hidden="true">›</span>
+    </a>`;
+  });
+  box.innerHTML = html;
+  if (more) {
+    more.hidden = rows.length <= 15;
+    more.textContent = DON_ALL ? 'Tampilkan 15 teratas saja' : `Lihat semua ${rows.length} member`;
+  }
+}
+
 function renderHistory(clanTag) {
   const hb = $('historyBox');
   const all = DATA.history || [];
@@ -1248,6 +1308,7 @@ function initUI() {
       () => renderJoin(clanKey),
       () => renderDiffs(clanKey),
       () => renderMembers(clanKey, $('memberSearch').value),
+      () => renderDonasiMingguan(clanKey),
       () => renderMemberLog(clanKey),
       () => renderHistory(clanKey),
       () => renderPlayers(clanKey),
@@ -1278,6 +1339,7 @@ function initUI() {
   markSort();
   $('memMore').addEventListener('click', () => { MEM_ALL = !MEM_ALL; renderMembers(select.value, $('memberSearch').value); });
   const logMoreBtn = $('memberLogMore'); if (logMoreBtn) logMoreBtn.addEventListener('click', () => { LOG_ALL = !LOG_ALL; renderMemberLog(select.value); });
+  const donMoreBtn = $('donasiMore'); if (donMoreBtn) donMoreBtn.addEventListener('click', () => { DON_ALL = !DON_ALL; renderDonasiMingguan(select.value); });
     document.querySelectorAll('details.fold').forEach(d => d.addEventListener('toggle', () => window.dispatchEvent(new Event('resize'))));
     $('sortSel').addEventListener('change', e => { const k = e.target.value; MS = { k, d: !['rank', 'name'].includes(k) }; markSort(); renderMembers(select.value, $('memberSearch').value); });
   initTheme();
