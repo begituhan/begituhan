@@ -1988,9 +1988,27 @@ document.addEventListener('click', e => {
     u.searchParams.set('t', Date.now());
     location.replace(u.toString());
   }
+  // Tombol tinggal di menu Pengaturan (ikon gear), bukan di header (permintaan
+  // Raikhan 14 Des 2026: header sempit, nama clan + teks diperbarui terpotong).
+  // Pengaturan dirender tools.js ke #alatCard (judul berubah jadi "Pengaturan"),
+  // jadi tombol disisipkan ulang tiap kartu itu tampil sebagai Pengaturan.
   function pasang() {
-    var b = document.getElementById('clearCacheBtn');
-    if (b && !b.dataset.terpasang) { b.dataset.terpasang = '1'; b.addEventListener('click', hapusCacheMuatUlang); }
+    var card = document.getElementById('alatCard');
+    if (!card) return;
+    var ttl = card.querySelector('h2.label');
+    function sisip() {
+      var t = ttl ? ttl.textContent.trim() : '';
+      if (t !== 'Pengaturan' && t !== 'Settings') return;
+      if (document.getElementById('clearCacheBtn')) return;
+      var wrap = document.createElement('div');
+      wrap.style.cssText = 'margin-top:16px;padding-top:14px;border-top:1px solid var(--border,#333)';
+      wrap.innerHTML = '<button id="clearCacheBtn" type="button" style="width:100%;min-height:44px" aria-label="Hapus cache dan muat ulang">Hapus Cache &amp; Muat Ulang</button>' +
+        '<p class="small" style="margin:8px 0 0">Membersihkan cache aplikasi lalu memuat ulang seperti restart. Catatan leader dan riwayat Roda Undian tetap aman.</p>';
+      card.appendChild(wrap);
+      wrap.querySelector('#clearCacheBtn').addEventListener('click', hapusCacheMuatUlang);
+    }
+    if (window.MutationObserver) new MutationObserver(sisip).observe(card, { childList: true, characterData: true, subtree: true });
+    sisip();
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', pasang);
   else pasang();
