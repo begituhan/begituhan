@@ -158,6 +158,236 @@ const COMBOS = [
     tutorial: "https://www.youtube.com/watch?v=ceveOteECeQ",
     tutorialTitle: "Project Rank TH 15. Rank Naga 30. — Bang Maul",
     link: "https://link.clashofclans.com/id?action=CopyArmy&army=h1p9e17_48-2p8e24_4-4p3e40_13-7p4e52_53i1x1-1x5-1x57-2x53-1x135d3x120u2x58-4x110-4x12-3x5-5x7-1x97-2x82-4x57-5x26-4x1-1x75-1x91-1x62s4x35-1x53-1x9-1x70-1x98"
+  },
+  {
+    name: "Mass Loons", th: 19, diff: "Meta", meta: true,
+    troops: [["Ice Hound", 1], ["Balloon Squad", 16], ["Inferno Dragon", 3], ["Minion", 4], ["Archer", 3]],
+    spells: [["Totem", 2], ["Earthquake", 3], ["Freeze", 3], ["Overgrowth", 1], ["Poison", 1]],
+    ccTroops: [["Ice Hound", 1], ["Naga", 1]], ccSpells: [["Haste", 4]], ccSiege: "",
+    note: "Army Meta Ranked Desember 2026 TH19 dari iTzu — link CopyArmy diambil dari deskripsi videonya, komposisi tile hasil decode link.",
+    tutorial: "https://www.youtube.com/watch?v=5D5prsfmslY",
+    tutorialTitle: "Mass Loons TH19 — iTzu",
+    link: "https://link.clashofclans.com/en?action=CopyArmy&army=h7p4e59_53-1p9e48_17-2m1p16e4_5-6p11e35_43i1x76-1x8d4x11u1x76-16x199-3x63-4x10-3x1-1x188s2x120-3x10-3x5-1x70-1x9"
+  },
+  {
+    name: "QC Sb", th: 19, diff: "Meta", meta: true,
+    troops: [["Golem Witch Squad", 1], ["Balon", 4], ["Super Wall Breaker", 3], ["Baby Dragon", 1], ["Ice Golem", 2], ["Super Bowler", 5], ["Furnace", 1], ["Valkyrie", 1], ["Headhunter", 1], ["Wizard", 2], ["Minion", 1], ["Archer", 4], ["Electro Titan", 1], ["Druid", 1]],
+    spells: [["Rage", 3], ["Invisibility", 3], ["Freeze", 1], ["Poison", 1]],
+    ccTroops: [["Super Yeti", 1], ["Balon", 1], ["Troop 64", 1]], ccSpells: [["Recall", 1], ["Totem", 2]], ccSiege: "Siege Barracks + Sky Wagon",
+    note: "Army Meta Ranked Desember 2026 TH19 dari iTzu — link CopyArmy diambil dari deskripsi videonya, komposisi tile hasil decode link.",
+    tutorial: "https://www.youtube.com/watch?v=5D5prsfmslY",
+    tutorialTitle: "QC Sb TH19 — iTzu",
+    link: "https://link.clashofclans.com/en?action=CopyArmy&army=h0p9e32_14-1p11e16_48-2p7e19_4-7p10e52_56i1x147-1x75-1x188-1x5-1x64d1x53-2x120u1x203-4x5-3x28-1x23-2x58-5x80-1x97-1x12-1x82-2x6-1x10-4x1-1x91-1x135-1x87s3x2-3x35-1x5-1x9"
+  },
+  {
+    name: "DragLaLo", th: 19, diff: "Meta", meta: true,
+    troops: [["Naga", 5], ["Balon", 3], ["Balloon Squad", 6], ["Ice Hound", 2], ["Rocket Balloon", 4], ["Baby Dragon", 2], ["Wizard", 1], ["Minion", 1], ["Archer", 3]],
+    spells: [["Invisibility", 3], ["Earthquake", 2], ["Totem", 2], ["Freeze", 3], ["Poison", 1]],
+    ccTroops: [["Furnace", 1], ["Inferno Dragon", 1], ["Ice Hound", 1], ["Balon", 1]], ccSpells: [["Overgrowth", 2]], ccSiege: "Sky Wagon",
+    note: "Army Meta Ranked Desember 2026 TH19 dari iTzu — link CopyArmy diambil dari deskripsi videonya, komposisi tile hasil decode link.",
+    tutorial: "https://www.youtube.com/watch?v=5D5prsfmslY",
+    tutorialTitle: "DragLaLo TH19 — iTzu",
+    link: "https://link.clashofclans.com/en?action=CopyArmy&army=h4p4e6_13-2m1p16e22_5-6p17e49_61-7p2e59_56i1x62-1x63-1x76-1x188-1x5d2x70u5x8-3x5-6x199-2x76-4x57-2x23-1x6-1x10-3x1-1x188s3x35-2x10-2x120-3x5-1x9"
+  },
+  {
+    name: "Dragon Riders", th: 18, diff: "Meta", meta: true,
+    troops: [["Dragon Rider", 9], ["Inferno Dragon", 3], ["Rocket Balloon", 4], ["Lava", 1], ["Baby Dragon", 1], ["Barbarian", 2], ["Archer", 4], ["Minion", 2]],
+    spells: [["Earthquake", 5], ["Revive", 1], ["Totem", 3], ["Poison", 1]],
+    ccTroops: [["Dragon Rider", 2], ["Balon", 1]], ccSpells: [["Overgrowth", 1], ["Freeze", 2]], ccSiege: "Sky Wagon",
+    note: "Army Meta Ranked Desember 2026 TH18 dari CorruptYT — link CopyArmy diambil dari deskripsi videonya, komposisi tile hasil decode link.",
+    tutorial: "https://www.youtube.com/watch?v=8vQon_-c54U",
+    tutorialTitle: "Dragon Riders TH18 — CorruptYT",
+    link: "https://link.clashofclans.com/en?action=CopyArmy&army=h1p9e17_48-7p11e52_53-6p4e49_43-2m1p16e4_34i2x188-2x65-1x5d1x70-2x5u9x65-3x63-4x57-1x17-1x23-2x0-4x1-2x10s5x10-1x98-3x120-1x9"
+  },
+  {
+    name: "Super Yeti Spam", th: 18, diff: "Meta", meta: true,
+    troops: [["Super Yeti", 5], ["Furnace", 1], ["Ice Golem", 2], ["Super Wall Breaker", 1], ["Ruin Witch", 2], ["Super Witch", 3], ["Archer", 5], ["Wizard", 1], ["Minion", 2], ["Headhunter", 1]],
+    spells: [["Ice Block", 3], ["Revive", 2], ["Rage", 1], ["Freeze", 2]],
+    ccTroops: [["Ice Golem", 2], ["P.E.K.K.A", 1]], ccSpells: [["Totem", 2], ["Poison", 1], ["Skeleton", 1]], ccSiege: "Sky Wagon",
+    note: "Army Meta Ranked Desember 2026 TH18 dari CorruptYT — link CopyArmy diambil dari deskripsi videonya, komposisi tile hasil decode link.",
+    tutorial: "https://www.youtube.com/watch?v=8vQon_-c54U",
+    tutorialTitle: "Super Yeti Spam TH18 — CorruptYT",
+    link: "https://link.clashofclans.com/en?action=CopyArmy&army=h7p4e60_59-2p7e24_19-1p9e17_48-0p8e8_14i2x188-2x58-1x9d2x120-1x9-1x17u5x147-1x97-2x58-1x28-2x109-3x123-5x1-1x6-2x10-1x82s3x109-2x98-1x2-2x5"
+  },
+  {
+    name: "Super Bowler Torch", th: 18, diff: "Meta", meta: true,
+    troops: [["Healer", 5], ["Ice Golem", 2], ["Furnace", 1], ["Super Bowler", 5], ["Super Wall Breaker", 3], ["Balon", 4], ["Baby Dragon", 1], ["Wizard", 2], ["Valkyrie", 1], ["Headhunter", 1], ["Archer", 4], ["Minion", 1]],
+    spells: [["Rage", 3], ["Invisibility", 3], ["Freeze", 2]],
+    ccTroops: [["Super Yeti", 1], ["Troop 64", 1]], ccSpells: [["Recall", 1], ["Poison", 1], ["Totem", 1]], ccSiege: "Sky Wagon",
+    note: "Army Meta Ranked Desember 2026 TH18 dari CorruptYT — link CopyArmy diambil dari deskripsi videonya, komposisi tile hasil decode link.",
+    tutorial: "https://www.youtube.com/watch?v=8vQon_-c54U",
+    tutorialTitle: "Super Bowler Torch TH18 — CorruptYT",
+    link: "https://link.clashofclans.com/en?action=CopyArmy&army=h1p11e16_48-2p7e4_19-7p4e60_52-0p10e32_14i2x188-1x147-1x64d1x53-1x9-1x120u5x7-2x58-1x97-5x80-3x28-4x5-1x23-2x6-1x12-1x82-4x1-1x10s3x2-3x35-2x5"
+  },
+  {
+    name: "Hydra Spam", th: 18, diff: "Meta", meta: true,
+    troops: [["Naga", 8], ["Dragon Rider", 5], ["Ice Hound", 1], ["Rocket Balloon", 3], ["Archer", 3]],
+    spells: [["Overgrowth", 2], ["Freeze", 3], ["Totem", 3], ["Poison", 1]],
+    ccTroops: [["Ice Hound", 1], ["Inferno Dragon", 1]], ccSpells: [["Rage", 1], ["Revive", 1]], ccSiege: "Sky Wagon",
+    note: "Army Meta Ranked Desember 2026 TH18 dari CorruptYT — link CopyArmy diambil dari deskripsi videonya, komposisi tile hasil decode link.",
+    tutorial: "https://www.youtube.com/watch?v=8vQon_-c54U",
+    tutorialTitle: "Hydra Spam TH18 — CorruptYT",
+    link: "https://link.clashofclans.com/en?action=CopyArmy&army=h1p9e17_48-2m1p16e4_41-6p17e61_49-7p4e60_53i2x188-1x76-1x63d1x2-1x98u8x8-5x65-1x76-3x57-3x1s2x70-3x5-3x120-1x9"
+  },
+  {
+    name: "Thrower Smash", th: 18, diff: "Meta", meta: true,
+    troops: [["Archer", 1], ["Goblin", 1], ["Balon", 2], ["Minion", 1], ["Ice Golem", 1], ["Ruin Witch", 2], ["Headhunter", 1], ["Healer", 5], ["Super Barbarian", 3], ["Super Wall Breaker", 2], ["Thrower", 10]],
+    spells: [["Freeze", 1], ["Ice Block", 2], ["Revive", 2], ["Totem", 4]],
+    ccTroops: [["Rocket Balloon", 1], ["Balon", 2], ["Root Rider", 1], ["Ice Golem", 1], ["Minion", 1]], ccSpells: [["Poison", 1], ["Invisibility", 1], ["Overgrowth", 1]], ccSiege: "Troop Launcher",
+    note: "Army Meta Ranked Desember 2026 TH18 dari CorruptYT — link CopyArmy diambil dari deskripsi videonya, komposisi tile hasil decode link.",
+    tutorial: "https://www.youtube.com/watch?v=8vQon_-c54U",
+    tutorialTitle: "Thrower Smash TH18 — CorruptYT",
+    link: "https://link.clashofclans.com/en?action=CopyArmy&army=h2p3e5_24-1p9e39_48-0p10e32_14-7p4e60_52i2x135-1x57-2x5-1x110-1x58-1x10d1x9-1x35-1x70u1x1-1x3-2x5-1x10-1x58-2x109-1x82-5x7-3x26-2x28-10x132s1x5-2x109-2x98-4x120"
+  },
+  {
+    name: "Root Rider Smash", th: 17, diff: "Meta", meta: true,
+    troops: [["Healer", 5], ["Root Rider", 5], ["Furnace", 1], ["Ice Golem", 2], ["Balon", 3], ["Headhunter", 2], ["Troop 64", 4], ["Super Barbarian", 2], ["Minion", 1], ["Archer", 1]],
+    spells: [["Invisibility", 5], ["Earthquake", 3], ["Recall", 1], ["Poison", 1]],
+    ccTroops: [["Rocket Balloon", 1], ["Ice Golem", 2], ["Balon", 3], ["Minion", 1]], ccSpells: [["Overgrowth", 1], ["Totem", 1]], ccSiege: "Troop Launcher + Sky Wagon",
+    note: "Army Meta Ranked Desember 2026 TH17 dari CorruptYT — link CopyArmy diambil dari deskripsi videonya, komposisi tile hasil decode link.",
+    tutorial: "https://www.youtube.com/watch?v=lgdAfhp1DHA",
+    tutorialTitle: "Root Rider Smash TH17 — CorruptYT",
+    link: "https://link.clashofclans.com/en?action=CopyArmy&army=h2p8e4_24-4p10e13_40-7p4e52_53-1p9e17_48i1x135-1x188-1x57-2x58-3x5-1x10d1x70-1x120u5x7-5x110-1x97-2x58-3x5-2x82-4x64-2x26-1x10-1x1s5x35-3x10-1x53-1x9"
+  },
+  {
+    name: "Icy Super Minions", th: 17, diff: "Meta", meta: true,
+    troops: [["Ice Hound", 3], ["Super Minion", 16], ["Balon", 4], ["Minion", 2], ["Archer", 4]],
+    spells: [["Recall", 1], ["Earthquake", 2], ["Invisibility", 3], ["Revive", 1], ["Totem", 1], ["Poison", 1]],
+    ccTroops: [["Ice Hound", 1], ["Inferno Dragon", 1]], ccSpells: [["Ice Block", 2], ["Freeze", 1]], ccSiege: "Sky Wagon",
+    note: "Army Meta Ranked Desember 2026 TH17 dari CorruptYT — link CopyArmy diambil dari deskripsi videonya, komposisi tile hasil decode link.",
+    tutorial: "https://www.youtube.com/watch?v=lgdAfhp1DHA",
+    tutorialTitle: "Icy Super Minions TH17 — CorruptYT",
+    link: "https://link.clashofclans.com/en?action=CopyArmy&army=h6p2e49_43-2m1p16e5_22-7p11e60_52-4p4e6_13i2x188-1x76-1x63d2x109-1x5u3x76-16x84-4x5-2x10-4x1s1x53-2x10-3x35-1x98-1x120-1x9"
+  },
+  {
+    name: "Mass Ruin Witch", th: 17, diff: "Meta", meta: true,
+    troops: [["Healer", 5], ["Balon", 2], ["Meteor Golem", 1], ["Ruin Witch", 4], ["Ice Golem", 2], ["Super Wall Breaker", 2], ["Furnace", 1], ["Super Witch", 2], ["Rocket Balloon", 4], ["Headhunter", 1], ["Minion", 1]],
+    spells: [["Invisibility", 3], ["Earthquake", 2], ["Totem", 2], ["Freeze", 1], ["Ice Block", 1], ["Overgrowth", 1]],
+    ccTroops: [["Ice Golem", 1], ["Rocket Balloon", 5], ["Druid", 1]], ccSpells: [["Revive", 1], ["Poison", 1]], ccSiege: "Troop Launcher",
+    note: "Army Meta Ranked Desember 2026 TH17 dari CorruptYT — link CopyArmy diambil dari deskripsi videonya, komposisi tile hasil decode link.",
+    tutorial: "https://www.youtube.com/watch?v=lgdAfhp1DHA",
+    tutorialTitle: "Mass Ruin Witch TH17 — CorruptYT",
+    link: "https://link.clashofclans.com/en?action=CopyArmy&army=h1p9e39_48-0p11e51_10-2p16e24_22-7p4e60_52i1x58-5x57-1x135-1x87d1x98-1x9u5x7-2x5-1x150-4x109-2x58-2x28-1x97-2x123-4x57-1x82-1x10s3x35-2x10-2x120-1x5-1x109-1x70"
+  },
+  {
+    name: "Hydra Spam", th: 17, diff: "Meta", meta: true,
+    troops: [["Ice Hound", 1], ["Naga", 8], ["Dragon Rider", 5], ["Baby Dragon", 1], ["Minion", 2], ["Archer", 1]],
+    spells: [["Revive", 1], ["Freeze", 1], ["Totem", 2], ["Rage", 1], ["Overgrowth", 2]],
+    ccTroops: [["Super Dragon", 1], ["Inferno Dragon", 1]], ccSpells: [["Freeze", 2], ["Totem", 1]], ccSiege: "Sky Wagon",
+    note: "Army Meta Ranked Desember 2026 TH17 dari CorruptYT — link CopyArmy diambil dari deskripsi videonya, komposisi tile hasil decode link.",
+    tutorial: "https://www.youtube.com/watch?v=lgdAfhp1DHA",
+    tutorialTitle: "Hydra Spam TH17 — CorruptYT",
+    link: "https://link.clashofclans.com/en?action=CopyArmy&army=h7p4e52_53-1p9e17_48-6p2e49_43-2m1p16e4_34i2x188-1x81-1x63d2x5-1x120u1x76-8x8-5x65-1x23-2x10-1x1s1x98-1x5-2x120-1x2-2x70"
+  },
+  {
+    name: "Thrower Smash", th: 17, diff: "Meta", meta: true,
+    troops: [["Healer", 5], ["Ruin Witch", 2], ["Thrower", 8], ["Super Witch", 1], ["Super Wall Breaker", 3], ["Super Barbarian", 4], ["Ice Golem", 1], ["Balon", 2], ["Minion", 2], ["Archer", 1]],
+    spells: [["Revive", 2], ["Freeze", 2], ["Totem", 3], ["Overgrowth", 1]],
+    ccTroops: [["Rocket Balloon", 2], ["Ice Golem", 2], ["Balon", 1], ["Minion", 2]], ccSpells: [["Poison", 1], ["Ice Block", 2]], ccSiege: "Troop Launcher + Sky Wagon",
+    note: "Army Meta Ranked Desember 2026 TH17 dari CorruptYT — link CopyArmy diambil dari deskripsi videonya, komposisi tile hasil decode link.",
+    tutorial: "https://www.youtube.com/watch?v=lgdAfhp1DHA",
+    tutorialTitle: "Thrower Smash TH17 — CorruptYT",
+    link: "https://link.clashofclans.com/en?action=CopyArmy&army=h2p16e5_24-1p9e39_48-7p4e60_52-0p10e32_14i2x57-2x58-1x5-2x10-1x135-1x188d1x9-2x109u5x7-2x109-8x132-1x123-3x28-4x26-1x58-2x5-2x10-1x1s2x98-2x5-3x120-1x70"
+  },
+  {
+    name: "Fireball Barch", th: 16, diff: "Meta", meta: true,
+    troops: [["Ice Golem", 3], ["Super Wall Breaker", 3], ["Furnace", 1], ["Barch Squad", 10], ["Ruin Witch", 1], ["Super Witch", 3], ["Minion", 3], ["Archer", 1]],
+    spells: [["Invisibility", 3], ["Earthquake", 2], ["Recall", 1], ["Ice Block", 2], ["Zap", 2]],
+    ccTroops: [["Druid", 1], ["Super Yeti", 1], ["Ice Golem", 1]], ccSpells: [["Revive", 1], ["Earthquake", 1]], ccSiege: "Troop Launcher",
+    note: "Army Meta Ranked Desember 2026 TH16 dari CorruptYT — link CopyArmy diambil dari deskripsi videonya, komposisi tile hasil decode link.",
+    tutorial: "https://www.youtube.com/watch?v=6DGWA2kLbKY",
+    tutorialTitle: "Fireball Barch TH16 — CorruptYT",
+    link: "https://link.clashofclans.com/en?action=CopyArmy&army=h2p3e24_22-1p9e16_48-7p11e52_60-4p4e6_13i1x135-1x87-1x147-1x58d1x98-1x10u3x58-3x28-1x97-10x195-1x109-3x123-3x10-1x1s3x35-2x10-1x53-2x109-2x0"
+  },
+  {
+    name: "QC Hybrid", th: 16, diff: "Meta", meta: true,
+    troops: [["Healer", 5], ["Balon", 1], ["Hog Rider", 10], ["Miner", 27], ["Barch Squad", 1], ["Super Wall Breaker", 2], ["Minion", 1]],
+    spells: [["Recall", 1], ["Rage", 1], ["Heal", 2], ["Freeze", 1], ["Invisibility", 2]],
+    ccTroops: [["Hog Rider", 10]], ccSpells: [["Overgrowth", 1], ["Poison", 1]], ccSiege: "Siege Barracks",
+    note: "Army Meta Ranked Desember 2026 TH16 dari CorruptYT — link CopyArmy diambil dari deskripsi videonya, komposisi tile hasil decode link.",
+    tutorial: "https://www.youtube.com/watch?v=6DGWA2kLbKY",
+    tutorialTitle: "QC Hybrid TH16 — CorruptYT",
+    link: "https://link.clashofclans.com/en?action=CopyArmy&army=h2p8e4_5-1p9e16_17-7p11e52_60-4p10e40_50i10x11-2x75d1x70-1x9u5x7-1x5-10x11-27x24-1x195-2x28-1x10s1x53-1x2-2x1-1x5-2x35"
+  },
+  {
+    name: "Mass Ruin Witch", th: 16, diff: "Meta", meta: true,
+    troops: [["Healer", 5], ["Balon", 1], ["Rocket Balloon", 4], ["Golem", 1], ["Witch", 4], ["Ruin Witch", 3], ["Furnace", 1], ["Super Wall Breaker", 2], ["Barch Squad", 1], ["Wizard", 1], ["Minion", 1]],
+    spells: [["Invisibility", 3], ["Earthquake", 2], ["Totem", 2], ["Freeze", 1], ["Ice Block", 1], ["Overgrowth", 1]],
+    ccTroops: [["Druid", 1], ["Rocket Balloon", 4], ["Balon", 1], ["Baby Dragon", 1], ["Minion", 1], ["Archer", 1]], ccSpells: [["Revive", 1], ["Poison", 1]], ccSiege: "Troop Launcher",
+    note: "Army Meta Ranked Desember 2026 TH16 dari CorruptYT — link CopyArmy diambil dari deskripsi videonya, komposisi tile hasil decode link.",
+    tutorial: "https://www.youtube.com/watch?v=6DGWA2kLbKY",
+    tutorialTitle: "Mass Ruin Witch TH16 — CorruptYT",
+    link: "https://link.clashofclans.com/en?action=CopyArmy&army=h2p3e22_24-1p9e39_48-7p4e52_60-0p11e10_51i1x87-1x135-4x57-1x5-1x23-1x10-1x1d1x98-1x9u5x7-1x5-4x57-1x13-4x15-3x109-1x97-2x28-1x195-1x6-1x10s3x35-2x10-2x120-1x5-1x109-1x70"
+  },
+  {
+    name: "Super Bowler Smash", th: 16, diff: "Meta", meta: true,
+    troops: [["Balon", 1], ["Healer", 5], ["Barch Squad", 2], ["Super Bowler", 4], ["Super Wall Breaker", 2], ["Ice Golem", 2], ["Furnace", 1], ["Ruin Witch", 1], ["Minion", 1], ["Archer", 1]],
+    spells: [["Rage", 2], ["Invisibility", 3], ["Recall", 1], ["Totem", 2]],
+    ccTroops: [["Super Yeti", 1], ["Ice Golem", 1]], ccSpells: [["Heroic", 1], ["Poison", 1]], ccSiege: "Sky Wagon + Troop Launcher",
+    note: "Army Meta Ranked Desember 2026 TH16 dari CorruptYT — link CopyArmy diambil dari deskripsi videonya, komposisi tile hasil decode link.",
+    tutorial: "https://www.youtube.com/watch?v=6DGWA2kLbKY",
+    tutorialTitle: "Super Bowler Smash TH16 — CorruptYT",
+    link: "https://link.clashofclans.com/en?action=CopyArmy&army=h2p7e4_19-1p3e16_48-7p4e52_60-0p9e14_32i1x188-1x135-1x147-1x58d1x153-1x9u1x5-5x7-2x195-4x80-2x28-2x58-1x97-1x109-1x10-1x1s2x2-3x35-1x53-2x120"
+  },
+  {
+    name: "Hydra Spam", th: 16, diff: "Meta", meta: true,
+    troops: [["Ice Hound", 1], ["Balon", 8], ["Naga", 7], ["Dragon Rider", 4]],
+    spells: [["Rage", 1], ["Revive", 1], ["Freeze", 1], ["Totem", 2], ["Overgrowth", 2]],
+    ccTroops: [["Super Dragon", 1], ["Rocket Balloon", 1], ["Minion", 1]], ccSpells: [["Freeze", 2], ["Poison", 1]], ccSiege: "Sky Wagon",
+    note: "Army Meta Ranked Desember 2026 TH16 dari CorruptYT — link CopyArmy diambil dari deskripsi videonya, komposisi tile hasil decode link.",
+    tutorial: "https://www.youtube.com/watch?v=6DGWA2kLbKY",
+    tutorialTitle: "Hydra Spam TH16 — CorruptYT",
+    link: "https://link.clashofclans.com/en?action=CopyArmy&army=h1p9e17_48-6p11e49_43-2m1p2e4_41-7p4e53_60i2x188-1x81-1x57-1x10d2x5-1x9u1x76-8x5-7x8-4x65s1x2-1x98-1x5-2x120-2x70"
+  },
+  {
+    name: "Super Yeti Spam", th: 15, diff: "Meta", meta: true,
+    troops: [["Healer Squad", 2], ["Super Yeti", 4], ["Super Witch", 3], ["Super Wall Breaker", 2], ["Headhunter", 1]],
+    spells: [["Ice Block", 3], ["Revive", 2], ["Rage", 1], ["Freeze", 2]],
+    ccTroops: [["Ice Golem", 1], ["Baby Dragon", 1], ["P.E.K.K.A", 1]], ccSpells: [["Totem", 2], ["Poison", 1]], ccSiege: "Sky Wagon",
+    note: "Army Meta Ranked Desember 2026 TH15 dari CorruptYT — link CopyArmy diambil dari deskripsi videonya, komposisi tile hasil decode link.",
+    tutorial: "https://www.youtube.com/watch?v=_R8F6SxR3C0",
+    tutorialTitle: "Super Yeti Spam TH15 — CorruptYT",
+    link: "https://link.clashofclans.com/en?action=CopyArmy&army=h1p9e17_48-2p7e24_19-7p4e60_52-0p8e8_14i1x188-1x58-1x23-1x9d2x120-1x9u2x200-4x147-3x123-2x28-1x82s3x109-2x98-1x2-2x5"
+  },
+  {
+    name: "QC Hybrid", th: 15, diff: "Meta", meta: true,
+    troops: [["Miner Squad", 2], ["Hog Rider Squad", 1], ["Healer", 5], ["Balon", 2], ["Rocket Balloon", 4], ["Barch Squad", 2], ["Super Wall Breaker", 2], ["Ice Golem", 1], ["Archer", 1], ["Minion", 1]],
+    spells: [["Rage", 1], ["Invisibility", 2], ["Heal", 2], ["Freeze", 2], ["Earthquake", 1]],
+    ccTroops: [["Troop 98", 4], ["Minion", 1]], ccSpells: [["Overgrowth", 1], ["Poison", 1]], ccSiege: "Siege Barracks",
+    note: "Army Meta Ranked Desember 2026 TH15 dari CorruptYT — link CopyArmy diambil dari deskripsi videonya, komposisi tile hasil decode link.",
+    tutorial: "https://www.youtube.com/watch?v=_R8F6SxR3C0",
+    tutorialTitle: "QC Hybrid TH15 — CorruptYT",
+    link: "https://link.clashofclans.com/en?action=CopyArmy&army=h1p9e16_48-2p7e24_4-4p8e50_40-7p4e53_57i1x75-4x98-1x10d1x70-1x9u2x202-1x201-5x7-2x5-4x57-2x195-2x28-1x58-1x1-1x10s1x2-2x35-2x1-2x5-1x10"
+  },
+  {
+    name: "Root Riders", th: 15, diff: "Meta", meta: true,
+    troops: [["Healer", 5], ["Root Rider", 4], ["Valkyrie", 4], ["Ice Golem", 1], ["Furnace", 1], ["Super Wall Breaker", 2], ["Barch Squad", 2], ["Headhunter", 2], ["Balon", 2], ["Rocket Balloon", 4], ["Archer", 3]],
+    spells: [["Invisibility", 3], ["Freeze", 3], ["Overgrowth", 1], ["Recall", 1], ["Skeleton", 1]],
+    ccTroops: [["Super Yeti", 1], ["Ice Golem", 1]], ccSpells: [["Totem", 1], ["Poison", 1], ["Earthquake", 1]], ccSiege: "Sky Wagon",
+    note: "Army Meta Ranked Desember 2026 TH15 dari CorruptYT — link CopyArmy diambil dari deskripsi videonya, komposisi tile hasil decode link.",
+    tutorial: "https://www.youtube.com/watch?v=_R8F6SxR3C0",
+    tutorialTitle: "Root Riders TH15 — CorruptYT",
+    link: "https://link.clashofclans.com/en?action=CopyArmy&army=h1p9e16_48-2p7e24_4-4p8e50_40-7p4e53_57i1x188-1x147-1x58d1x120-1x9-1x10u5x7-4x110-4x12-1x58-1x97-2x28-2x195-2x82-2x5-4x57-3x1s3x35-3x5-1x70-1x53-1x17"
+  },
+  {
+    name: "Hydra Spam", th: 15, diff: "Meta", meta: true,
+    troops: [["Naga", 6], ["Dragon Rider", 5], ["Ice Hound", 1], ["Minion Squad", 2], ["Baby Dragon", 1], ["Archer", 1]],
+    spells: [["Overgrowth", 1], ["Rage", 1], ["Revive", 1], ["Ice Block", 2], ["Freeze", 3]],
+    ccTroops: [["Super Dragon", 1], ["Balon", 2]], ccSpells: [["Overgrowth", 1], ["Poison", 1]], ccSiege: "Sky Wagon",
+    note: "Army Meta Ranked Desember 2026 TH15 dari CorruptYT — link CopyArmy diambil dari deskripsi videonya, komposisi tile hasil decode link.",
+    tutorial: "https://www.youtube.com/watch?v=_R8F6SxR3C0",
+    tutorialTitle: "Hydra Spam TH15 — CorruptYT",
+    link: "https://link.clashofclans.com/en?action=CopyArmy&army=h7p4e53_60-1p9e17_20-2m1e4_41-6p2e49_43i1x188-1x81-2x5d1x70-1x9u6x8-5x65-1x76-2x198-1x23-1x1s1x70-1x2-1x98-2x109-3x5"
+  },
+  {
+    name: "Mass Balloon LaLo", th: 15, diff: "Meta", meta: true,
+    troops: [["Balloon Squad", 16], ["Minion Squad", 5], ["Minion", 2]],
+    spells: [["Earthquake", 2], ["Haste", 4], ["Freeze", 3], ["Revive", 1]],
+    ccTroops: [["Ice Hound", 1], ["Rocket Balloon", 1], ["Minion", 1]], ccSpells: [["Overgrowth", 1], ["Totem", 1]], ccSiege: "Sky Wagon",
+    note: "Army Meta Ranked Desember 2026 TH15 dari CorruptYT — link CopyArmy diambil dari deskripsi videonya, komposisi tile hasil decode link.",
+    tutorial: "https://www.youtube.com/watch?v=_R8F6SxR3C0",
+    tutorialTitle: "Mass Balloon LaLo TH15 — CorruptYT",
+    link: "https://link.clashofclans.com/en?action=CopyArmy&army=h2e41_5-6p2e35_43-1p9e17_48-7p4e53_52i1x188-1x76-1x57-1x10d1x70-1x120u16x199-5x198-2x10s2x10-4x11-3x5-1x98"
   }
 ];
 
@@ -338,37 +568,37 @@ const META_UPDATED = "13 Desember 2026";
 const META_SOURCE = "Ranking kreator CorruptYT (Nov 2026) & iTzu (TH19, 22 Nov 2026), dirangkum playtested.guide (dicek 8 Des 2026)";
 const META = {
   19: [
-    { name: "Mass Loons", core: ["Balon"], note: "Pilihan awal iTzu di TH19 — army balon massal, tanpa Squad." },
-    { name: "QC Sb", core: ["Super Bowler"], note: "Queen Charge + Super Bowler, masuk 3 besar awal TH19 versi iTzu." },
-    { name: "DragLaLo", core: ["Naga", "Lava", "Balon"], note: "Naga + LavaLoon, opsi udara TH19 versi iTzu. Di clan kita ada DragLoon Spam + Balloon Squad TH19 di tab Kombo." }
+    { name: "Mass Loons", link: "https://link.clashofclans.com/en?action=CopyArmy&army=h7p4e59_53-1p9e48_17-2m1p16e4_5-6p11e35_43i1x76-1x8d4x11u1x76-16x199-3x63-4x10-3x1-1x188s2x120-3x10-3x5-1x70-1x9", core: ["Balon"], note: "Pilihan awal iTzu di TH19 — army balon massal, tanpa Squad." },
+    { name: "QC Sb", link: "https://link.clashofclans.com/en?action=CopyArmy&army=h0p9e32_14-1p11e16_48-2p7e19_4-7p10e52_56i1x147-1x75-1x188-1x5-1x64d1x53-2x120u1x203-4x5-3x28-1x23-2x58-5x80-1x97-1x12-1x82-2x6-1x10-4x1-1x91-1x135-1x87s3x2-3x35-1x5-1x9", core: ["Super Bowler"], note: "Queen Charge + Super Bowler, masuk 3 besar awal TH19 versi iTzu." },
+    { name: "DragLaLo", link: "https://link.clashofclans.com/en?action=CopyArmy&army=h4p4e6_13-2m1p16e22_5-6p17e49_61-7p2e59_56i1x62-1x63-1x76-1x188-1x5d2x70u5x8-3x5-6x199-2x76-4x57-2x23-1x6-1x10-3x1-1x188s3x35-2x10-2x120-3x5-1x9", core: ["Naga", "Lava", "Balon"], note: "Naga + LavaLoon, opsi udara TH19 versi iTzu. Di clan kita ada DragLoon Spam + Balloon Squad TH19 di tab Kombo." }
   ],
   18: [
-    { name: "Dragon Riders", core: ["Dragon Rider", "Naga"], note: "#1 TH18 versi CorruptYT (4 Nov 2026). Army udara Dragon Duke juga army war terpopuler di data resmi Supercell." },
-    { name: "Super Yeti Spam", core: ["Super Yeti"], note: "#2 TH18 versi CorruptYT." },
-    { name: "Super Bowler Torch", core: ["Super Bowler"], note: "#3 TH18 versi CorruptYT — varian Fireball/Torch." },
-    { name: "Hydra Spam", core: [], note: "#4 TH18 versi CorruptYT, army udara Hydra." },
-    { name: "Thrower Smash", core: ["Thrower", "Healer"], note: "#5 TH18 versi CorruptYT; Thrower smash juga army terpopuler ke-2 di data war resmi Supercell dan tidak kena nerf Oktober 2026." }
+    { name: "Dragon Riders", link: "https://link.clashofclans.com/en?action=CopyArmy&army=h1p9e17_48-7p11e52_53-6p4e49_43-2m1p16e4_34i2x188-2x65-1x5d1x70-2x5u9x65-3x63-4x57-1x17-1x23-2x0-4x1-2x10s5x10-1x98-3x120-1x9", core: ["Dragon Rider", "Naga"], note: "#1 TH18 versi CorruptYT (4 Nov 2026). Army udara Dragon Duke juga army war terpopuler di data resmi Supercell." },
+    { name: "Super Yeti Spam", link: "https://link.clashofclans.com/en?action=CopyArmy&army=h7p4e60_59-2p7e24_19-1p9e17_48-0p8e8_14i2x188-2x58-1x9d2x120-1x9-1x17u5x147-1x97-2x58-1x28-2x109-3x123-5x1-1x6-2x10-1x82s3x109-2x98-1x2-2x5", core: ["Super Yeti"], note: "#2 TH18 versi CorruptYT." },
+    { name: "Super Bowler Torch", link: "https://link.clashofclans.com/en?action=CopyArmy&army=h1p11e16_48-2p7e4_19-7p4e60_52-0p10e32_14i2x188-1x147-1x64d1x53-1x9-1x120u5x7-2x58-1x97-5x80-3x28-4x5-1x23-2x6-1x12-1x82-4x1-1x10s3x2-3x35-2x5", core: ["Super Bowler"], note: "#3 TH18 versi CorruptYT — varian Fireball/Torch." },
+    { name: "Hydra Spam", link: "https://link.clashofclans.com/en?action=CopyArmy&army=h1p9e17_48-2m1p16e4_41-6p17e61_49-7p4e60_53i2x188-1x76-1x63d1x2-1x98u8x8-5x65-1x76-3x57-3x1s2x70-3x5-3x120-1x9", core: [], note: "#4 TH18 versi CorruptYT, army udara Hydra." },
+    { name: "Thrower Smash", link: "https://link.clashofclans.com/en?action=CopyArmy&army=h2p3e5_24-1p9e39_48-0p10e32_14-7p4e60_52i2x135-1x57-2x5-1x110-1x58-1x10d1x9-1x35-1x70u1x1-1x3-2x5-1x10-1x58-2x109-1x82-5x7-3x26-2x28-10x132s1x5-2x109-2x98-4x120", core: ["Thrower", "Healer"], note: "#5 TH18 versi CorruptYT; Thrower smash juga army terpopuler ke-2 di data war resmi Supercell dan tidak kena nerf Oktober 2026." }
   ],
   17: [
-    { name: "Root Rider Smash", core: ["Root Rider", "Healer"], note: "#1 TH17 versi CorruptYT (28 Okt 2026). Versi clan: Root Rider Valkyrie TH17 di tab Kombo." },
-    { name: "Icy Super Minions", core: ["Super Minion", "Freeze"], note: "#2 TH17 versi CorruptYT." },
-    { name: "Mass Ruin Witch", core: ["Ruin Witch"], note: "#3 TH17 versi CorruptYT. Ruin Witch = troop 3-bintang tertinggi di data war resmi Supercell (Okt 2026), walau Ruin Knight-nya di-nerf." },
-    { name: "Hydra Spam", core: [], note: "#4 TH17 versi CorruptYT." },
-    { name: "Thrower Smash", core: ["Thrower", "Healer"], note: "#5 TH17 versi CorruptYT." }
+    { name: "Root Rider Smash", link: "https://link.clashofclans.com/en?action=CopyArmy&army=h2p8e4_24-4p10e13_40-7p4e52_53-1p9e17_48i1x135-1x188-1x57-2x58-3x5-1x10d1x70-1x120u5x7-5x110-1x97-2x58-3x5-2x82-4x64-2x26-1x10-1x1s5x35-3x10-1x53-1x9", core: ["Root Rider", "Healer"], note: "#1 TH17 versi CorruptYT (28 Okt 2026). Versi clan: Root Rider Valkyrie TH17 di tab Kombo." },
+    { name: "Icy Super Minions", link: "https://link.clashofclans.com/en?action=CopyArmy&army=h6p2e49_43-2m1p16e5_22-7p11e60_52-4p4e6_13i2x188-1x76-1x63d2x109-1x5u3x76-16x84-4x5-2x10-4x1s1x53-2x10-3x35-1x98-1x120-1x9", core: ["Super Minion", "Freeze"], note: "#2 TH17 versi CorruptYT." },
+    { name: "Mass Ruin Witch", link: "https://link.clashofclans.com/en?action=CopyArmy&army=h1p9e39_48-0p11e51_10-2p16e24_22-7p4e60_52i1x58-5x57-1x135-1x87d1x98-1x9u5x7-2x5-1x150-4x109-2x58-2x28-1x97-2x123-4x57-1x82-1x10s3x35-2x10-2x120-1x5-1x109-1x70", core: ["Ruin Witch"], note: "#3 TH17 versi CorruptYT. Ruin Witch = troop 3-bintang tertinggi di data war resmi Supercell (Okt 2026), walau Ruin Knight-nya di-nerf." },
+    { name: "Hydra Spam", link: "https://link.clashofclans.com/en?action=CopyArmy&army=h7p4e52_53-1p9e17_48-6p2e49_43-2m1p16e4_34i2x188-1x81-1x63d2x5-1x120u1x76-8x8-5x65-1x23-2x10-1x1s1x98-1x5-2x120-1x2-2x70", core: [], note: "#4 TH17 versi CorruptYT." },
+    { name: "Thrower Smash", link: "https://link.clashofclans.com/en?action=CopyArmy&army=h2p16e5_24-1p9e39_48-7p4e60_52-0p10e32_14i2x57-2x58-1x5-2x10-1x135-1x188d1x9-2x109u5x7-2x109-8x132-1x123-3x28-4x26-1x58-2x5-2x10-1x1s2x98-2x5-3x120-1x70", core: ["Thrower", "Healer"], note: "#5 TH17 versi CorruptYT." }
   ],
   16: [
-    { name: "Fireball Barch", core: ["Barbarian", "Archer"], note: "#1 TH16 versi CorruptYT (18 Nov 2026) — Fireball Warden + Barbarian/Archer." },
-    { name: "QC Hybrid", core: ["Hog Rider", "Miner", "Healer"], note: "#2 TH16 versi CorruptYT — Queen Charge + Hog/Miner." },
-    { name: "Mass Ruin Witch", core: ["Ruin Witch"], note: "#3 TH16 versi CorruptYT." },
-    { name: "Super Bowler Smash", core: ["Super Bowler", "Healer"], note: "#4 TH16 versi CorruptYT." },
-    { name: "Hydra Spam", core: [], note: "#5 TH16 versi CorruptYT." }
+    { name: "Fireball Barch", link: "https://link.clashofclans.com/en?action=CopyArmy&army=h2p3e24_22-1p9e16_48-7p11e52_60-4p4e6_13i1x135-1x87-1x147-1x58d1x98-1x10u3x58-3x28-1x97-10x195-1x109-3x123-3x10-1x1s3x35-2x10-1x53-2x109-2x0", core: ["Barbarian", "Archer"], note: "#1 TH16 versi CorruptYT (18 Nov 2026) — Fireball Warden + Barbarian/Archer." },
+    { name: "QC Hybrid", link: "https://link.clashofclans.com/en?action=CopyArmy&army=h2p8e4_5-1p9e16_17-7p11e52_60-4p10e40_50i10x11-2x75d1x70-1x9u5x7-1x5-10x11-27x24-1x195-2x28-1x10s1x53-1x2-2x1-1x5-2x35", core: ["Hog Rider", "Miner", "Healer"], note: "#2 TH16 versi CorruptYT — Queen Charge + Hog/Miner." },
+    { name: "Mass Ruin Witch", link: "https://link.clashofclans.com/en?action=CopyArmy&army=h2p3e22_24-1p9e39_48-7p4e52_60-0p11e10_51i1x87-1x135-4x57-1x5-1x23-1x10-1x1d1x98-1x9u5x7-1x5-4x57-1x13-4x15-3x109-1x97-2x28-1x195-1x6-1x10s3x35-2x10-2x120-1x5-1x109-1x70", core: ["Ruin Witch"], note: "#3 TH16 versi CorruptYT." },
+    { name: "Super Bowler Smash", link: "https://link.clashofclans.com/en?action=CopyArmy&army=h2p7e4_19-1p3e16_48-7p4e52_60-0p9e14_32i1x188-1x135-1x147-1x58d1x153-1x9u1x5-5x7-2x195-4x80-2x28-2x58-1x97-1x109-1x10-1x1s2x2-3x35-1x53-2x120", core: ["Super Bowler", "Healer"], note: "#4 TH16 versi CorruptYT." },
+    { name: "Hydra Spam", link: "https://link.clashofclans.com/en?action=CopyArmy&army=h1p9e17_48-6p11e49_43-2m1p2e4_41-7p4e53_60i2x188-1x81-1x57-1x10d2x5-1x9u1x76-8x5-7x8-4x65s1x2-1x98-1x5-2x120-2x70", core: [], note: "#5 TH16 versi CorruptYT." }
   ],
   15: [
-    { name: "Super Yeti Spam", core: ["Super Yeti"], note: "#1 TH15 versi CorruptYT (23 Nov 2026)." },
-    { name: "QC Hybrid", core: ["Hog Rider", "Miner", "Healer"], note: "#2 TH15 versi CorruptYT." },
-    { name: "Root Riders", core: ["Root Rider", "Healer"], note: "#3 TH15 versi CorruptYT. Versi clan: Rank Naga TH15 di tab Kombo." },
-    { name: "Hydra Spam", core: [], note: "#4 TH15 versi CorruptYT." },
-    { name: "Mass Balloon LaLo", core: ["Lava", "Balon"], note: "#5 TH15 versi CorruptYT." }
+    { name: "Super Yeti Spam", link: "https://link.clashofclans.com/en?action=CopyArmy&army=h1p9e17_48-2p7e24_19-7p4e60_52-0p8e8_14i1x188-1x58-1x23-1x9d2x120-1x9u2x200-4x147-3x123-2x28-1x82s3x109-2x98-1x2-2x5", core: ["Super Yeti"], note: "#1 TH15 versi CorruptYT (23 Nov 2026)." },
+    { name: "QC Hybrid", link: "https://link.clashofclans.com/en?action=CopyArmy&army=h1p9e16_48-2p7e24_4-4p8e50_40-7p4e53_57i1x75-4x98-1x10d1x70-1x9u2x202-1x201-5x7-2x5-4x57-2x195-2x28-1x58-1x1-1x10s1x2-2x35-2x1-2x5-1x10", core: ["Hog Rider", "Miner", "Healer"], note: "#2 TH15 versi CorruptYT." },
+    { name: "Root Riders", link: "https://link.clashofclans.com/en?action=CopyArmy&army=h1p9e16_48-2p7e24_4-4p8e50_40-7p4e53_57i1x188-1x147-1x58d1x120-1x9-1x10u5x7-4x110-4x12-1x58-1x97-2x28-2x195-2x82-2x5-4x57-3x1s3x35-3x5-1x70-1x53-1x17", core: ["Root Rider", "Healer"], note: "#3 TH15 versi CorruptYT. Versi clan: Rank Naga TH15 di tab Kombo." },
+    { name: "Hydra Spam", link: "https://link.clashofclans.com/en?action=CopyArmy&army=h7p4e53_60-1p9e17_20-2m1e4_41-6p2e49_43i1x188-1x81-2x5d1x70-1x9u6x8-5x65-1x76-2x198-1x23-1x1s1x70-1x2-1x98-2x109-3x5", core: [], note: "#4 TH15 versi CorruptYT." },
+    { name: "Mass Balloon LaLo", link: "https://link.clashofclans.com/en?action=CopyArmy&army=h2e41_5-6p2e35_43-1p9e17_48-7p4e53_52i1x188-1x76-1x57-1x10d1x70-1x120u16x199-5x198-2x10s2x10-4x11-3x5-1x98", core: ["Lava", "Balon"], note: "#5 TH15 versi CorruptYT." }
   ]
 };
 
@@ -393,7 +623,7 @@ function renderMeta() {
   $("metaList").innerHTML =
     `<div class="st-meta-head"><b>🔥 Meta Desember 2026</b> · diperbarui ${META_UPDATED}<br>
      Army populer ranked/war TH${metaTH} menurut ranking kreator — bukan statistik win-rate.
-     Sumber: ${META_SOURCE}. Komposisi lengkap + tombol Pakai Kombo ada di tab Kombo Serangan untuk army yang sudah disiapkan clan.</div>`
+     Sumber: ${META_SOURCE}. Link CopyArmy dari deskripsi video kreatornya — kartu lengkapnya juga ada di tab Kombo Serangan (label Meta).</div>`
     + items.map((m, i) => `
     <article class="st-card">
       <div class="st-card-top">
@@ -402,6 +632,7 @@ function renderMeta() {
       </div>
       ${coreTiles(m.core)}
       ${m.note ? `<div class="st-note">${esc(m.note)}</div>` : ""}
+      ${m.link ? `<div class="st-actions"><a class="st-btn gold" href="${esc(m.link)}" target="_blank" rel="noopener">⚔️ Pakai Kombo Ini</a><button type="button" class="st-btn" data-copy="${esc(m.link)}">Salin Link</button></div>` : ""}
     </article>`).join("");
 }
 
