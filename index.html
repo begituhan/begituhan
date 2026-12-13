@@ -154,7 +154,7 @@
       </section>
 
       <section class="pane" data-pane="alat" aria-label="Alat" hidden>
-        <div class="card"><h2 class="label">Alat</h2>
+        <div class="card" id="alatCard" style="display:none"><h2 class="label">Alat</h2>
           <div class="small alat-sub" id="alatSub"></div>
           <div class="atabs" id="alatTabs" role="group" aria-label="Pilih alat"></div>
           <div id="alatBody"></div>
@@ -210,5 +210,22 @@
   <script src="assets/roda.js?v=roda1" defer></script>
   <script src="assets/season.js?v=season3" defer></script>
   <script src="assets/pengumuman.js?v=1" defer></script>
+  <script>
+  // Menu Alat hanya menampilkan Roda Undian (permintaan Raikhan 13 Des 2026).
+  // Kartu alat lain (tools.js) disembunyikan, kecuali saat Pengaturan dibuka dari ikon gear
+  // (judul kartu berubah jadi "Pengaturan"), supaya pengaturan tetap bisa diakses.
+  (function () {
+    var card = document.getElementById('alatCard');
+    if (!card) return;
+    var ttl = card.querySelector('h2.label');
+    function sync() {
+      var t = ttl ? ttl.textContent.trim() : '';
+      var show = t === 'Pengaturan' || t === 'Settings';
+      card.style.display = show ? '' : 'none';
+    }
+    if (ttl && window.MutationObserver) new MutationObserver(sync).observe(ttl, { childList: true, characterData: true, subtree: true });
+    sync();
+  })();
+  </script>
 </body>
 </html>
