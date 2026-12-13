@@ -458,6 +458,54 @@ function renderMembers(clanTag, filterText) {
   }
 }
 
+let LOG_ALL = false;
+function renderMemberLog(clanTag) {
+  const box = $('memberLogBox'); if (!box) return;
+  const nk = normTagKey(clanTag);
+  const H = (DATA.history || []).filter(e => normTagKey(e.clanTag) === nk && Array.isArray(e.members_snapshot))
+    .slice().sort((a, b) => (parseT(a.ts) || 0) - (parseT(b.ts) || 0));
+  const events = [];
+  for (let i = 1; i < H.length; i++) {
+    const prev = new Map(H[i - 1].members_snapshot.map(m => [normTagKey(m.tag), m]));
+    const cur = new Map(H[i].members_snapshot.map(m => [normTagKey(m.tag), m]));
+    cur.forEach((m, t) => { if (!prev.has(t)) events.push({ ts: H[i].ts, type: 'MASUK', m }); });
+    prev.forEach((m, t) => { if (!cur.has(t)) events.push({ ts: H[i].ts, type: 'KELUAR', m }); });
+  }
+  events.reverse();
+  const more = $('memberLogMore');
+  if (!events.length) {
+    box.innerHTML = '<div class="small">Belum ada log keluar-masuk tercatat.</div>';
+    if (more) more.hidden = true;
+    return;
+  }
+  const shown = LOG_ALL ? events : events.slice(0, 50);
+  const dFmt = new Intl.DateTimeFormat('id-ID', { timeZone: 'Asia/Jakarta', day: 'numeric', month: 'short', year: 'numeric' });
+  const tFmt = new Intl.DateTimeFormat('id-ID', { timeZone: 'Asia/Jakarta', hour: '2-digit', minute: '2-digit', hour12: false });
+  let html = '', lastDate = '';
+  shown.forEach(ev => {
+    const d = new Date(ev.ts);
+    const dateLabel = isNaN(d) ? '' : dFmt.format(d);
+    if (dateLabel && dateLabel !== lastDate) { html += `<div class="log-date">${esc(dateLabel)}</div>`; lastDate = dateLabel; }
+    const m = ev.m || {};
+    const tag = normTagKey(m.tag);
+    const masuk = ev.type === 'MASUK';
+    const when = isNaN(d) ? '' : tFmt.format(d).replace(':', '.') + ' WIB';
+    html += `<a class="log-row ${masuk ? 't-JOIN' : 't-LEFT'}" href="https://link.clashofclans.com/id?action=OpenPlayerProfile&tag=%23${esc(tag)}" target="_blank" rel="noopener" title="Buka profil ${esc(m.name || '')} di game">
+      <span class="badge ${masuk ? 'in' : 'out'}">${ev.type}</span>
+      <span class="log-name">${esc(m.name || '-')}</span>
+      ${m.th ? `<span class="log-meta">TH${esc(m.th)}</span>` : ''}
+      <span class="log-meta">#${esc(tag)}</span>
+      <span class="log-when">${esc(when)}</span>
+      <span class="log-chev" aria-hidden="true">›</span>
+    </a>`;
+  });
+  box.innerHTML = html;
+  if (more) {
+    more.hidden = events.length <= 50;
+    more.textContent = LOG_ALL ? 'Tampilkan 50 terbaru saja' : `Lihat lebih banyak (${events.length} kejadian)`;
+  }
+}
+
 function renderHistory(clanTag) {
   const hb = $('historyBox');
   const all = DATA.history || [];
@@ -1200,6 +1248,7 @@ function initUI() {
       () => renderJoin(clanKey),
       () => renderDiffs(clanKey),
       () => renderMembers(clanKey, $('memberSearch').value),
+      () => renderMemberLog(clanKey),
       () => renderHistory(clanKey),
       () => renderPlayers(clanKey),
       () => window.__renderTools && window.__renderTools(),
@@ -1228,6 +1277,7 @@ function initUI() {
   });
   markSort();
   $('memMore').addEventListener('click', () => { MEM_ALL = !MEM_ALL; renderMembers(select.value, $('memberSearch').value); });
+  const logMoreBtn = $('memberLogMore'); if (logMoreBtn) logMoreBtn.addEventListener('click', () => { LOG_ALL = !LOG_ALL; renderMemberLog(select.value); });
     document.querySelectorAll('details.fold').forEach(d => d.addEventListener('toggle', () => window.dispatchEvent(new Event('resize'))));
     $('sortSel').addEventListener('change', e => { const k = e.target.value; MS = { k, d: !['rank', 'name'].includes(k) }; markSort(); renderMembers(select.value, $('memberSearch').value); });
   initTheme();
