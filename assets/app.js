@@ -1312,8 +1312,22 @@ function initUI() {
   let savedClan = select.value; if (!savedClan) { try { savedClan = localStorage.getItem('clan') || ''; } catch (e) {} }   // klan pilihan terakhir bertahan setelah muat ulang
   const allKeys = Object.keys(DATA.clans || {}).sort();
   if (!allKeys.length) {
+    // Data awal kosong (tidak ada lagi data tertanam): unduh data.json dulu, baru init ulang.
     select.innerHTML = '';
-    $('meta').textContent = 'Tidak ada data klan tersedia.';
+    $('meta').textContent = 'Memuat data klan…';
+    if (!window.__bootRetry) {
+      const coba = async () => {
+        await autoLoad();
+        if (Object.keys(DATA.clans || {}).length) {
+          clearInterval(window.__bootRetry); window.__bootRetry = null;
+          initUI();
+        } else if (ERRMSG) {
+          $('meta').textContent = 'Tidak ada data klan tersedia. ' + ERRMSG;
+        }
+      };
+      window.__bootRetry = setInterval(coba, 5000);
+      coba();
+    }
     return;
   }
   // Di aplikasi Android, hanya klan yang dicentang di Pengaturan notifikasi yang tampil di pilihan klan.
