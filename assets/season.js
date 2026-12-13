@@ -185,7 +185,7 @@
     if (!imgPromise) {
       imgPromise = new Promise(function (resolve, reject) {
         var sc = document.createElement('script');
-        sc.src = 'assets/season-img.js?v=season2';
+        sc.src = 'assets/season-img.js?v=20261213r1';
         sc.onload = function () { resolve(window.SEASON_IMG || {}); };
         sc.onerror = reject;
         document.head.appendChild(sc);

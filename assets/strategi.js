@@ -544,18 +544,28 @@ function renderBases() {
     </article>`).join("");
 }
 
-let thFilter = "Semua";
+let thFilter = "Semua", srcFilter = "Semua";   // sumber: Semua | Meta | Clan
 function renderChips() {
   $("thChips").innerHTML = ["Semua", "TH19", "TH18", "TH17", "TH16", "TH15"].map(f =>
-    `<button type="button" class="st-chip" data-f="${f}" aria-pressed="${thFilter === f}">${f}</button>`).join("");
-  document.querySelectorAll(".st-chip").forEach(ch => ch.addEventListener("click", () => {
-    thFilter = ch.dataset.f; renderChips(); renderCombos();
+    `<button type="button" class="st-chip" data-f="${f}" aria-pressed="${thFilter === f}">${f}</button>`).join("")
+    + '<span class="st-chip-sep" aria-hidden="true"></span>'
+    + ["Semua", "Meta", "Clan"].map(f =>
+    `<button type="button" class="st-chip" data-src="${f}" aria-pressed="${srcFilter === f}">${f === "Semua" ? "Semua sumber" : f + " saja"}</button>`).join("");
+  document.querySelectorAll("#thChips .st-chip").forEach(ch => ch.addEventListener("click", () => {
+    if (ch.dataset.src) srcFilter = ch.dataset.src; else thFilter = ch.dataset.f;
+    renderChips(); renderCombos();
   }));
 }
 function renderCombos() {
-  const items = COMBOS.filter(c => thFilter === "Semua" || ("TH" + c.th) === thFilter);
-  $("comboList").innerHTML = items.map(c => `
-    <article class="st-card">
+  const items = COMBOS.filter(c => (thFilter === "Semua" || ("TH" + c.th) === thFilter)
+    && (srcFilter === "Semua" || (srcFilter === "Meta") === !!c.meta))
+    .slice().sort((a, b) => b.th - a.th);
+  let lastTH = null;
+  $("comboList").innerHTML = items.map(c => {
+    const head = (thFilter === "Semua" && c.th !== lastTH) ? `<h2 class="st-th-head">Town Hall ${c.th}</h2>` : "";
+    lastTH = c.th;
+    return head + `
+    <article class="st-card" id="kombo-${c.th}-${esc(c.name).replace(/[^A-Za-z0-9]+/g, "-")}">
       <div class="st-card-top">
         <span class="st-name">${esc(c.name)}</span>
         <span class="st-badges"><span class="st-diff">${esc(c.diff)}</span><span class="st-th">TH${c.th}</span></span>
@@ -573,7 +583,8 @@ function renderCombos() {
       </div>
       ${c.link ? "" : `<div class="st-soon">Link kombo menyusul — minta ke leader buat ditambahin.</div>`}
       ${c.tutorialTitle ? `<div class="st-tut-src">Tutorial: ${esc(c.tutorialTitle)}</div>` : ""}
-    </article>`).join("");
+    </article>`;
+  }).join("") || '<div class="st-empty">Tidak ada kombo untuk filter ini.</div>';
 }
 
 
@@ -650,7 +661,7 @@ function renderMeta() {
       </div>
       ${coreTiles(m.core)}
       ${m.note ? `<div class="st-note">${esc(m.note)}</div>` : ""}
-      ${m.link ? `<div class="st-actions"><a class="st-btn gold" href="${esc(m.link)}" target="_blank" rel="noopener">⚔️ Pakai Kombo Ini</a><button type="button" class="st-btn" data-copy="${esc(m.link)}">Salin Link</button></div>` : ""}
+      <div class="st-actions">${m.link ? `<a class="st-btn gold" href="${esc(m.link)}" target="_blank" rel="noopener">⚔️ Pakai Kombo Ini</a><button type="button" class="st-btn" data-copy="${esc(m.link)}">Salin Link</button>` : ""}<button type="button" class="st-btn" data-goto-kombo="${esc(m.name)}" data-goto-th="${metaTH}">Lihat kartu lengkap</button></div>
     </article>`).join("");
 }
 
@@ -668,6 +679,13 @@ $("tabBtnMeta").addEventListener("click", () => setTab("meta"));
 document.addEventListener("click", e => {
   const b = e.target.closest("[data-copy]");
   if (b) copyLink(b.dataset.copy);
+  const g = e.target.closest("[data-goto-kombo]");
+  if (g) {
+    thFilter = "TH" + g.dataset.gotoTh; srcFilter = "Meta";
+    renderChips(); renderCombos(); setTab("kombo");
+    const el = document.getElementById("kombo-" + g.dataset.gotoTh + "-" + g.dataset.gotoKombo.replace(/[^A-Za-z0-9]+/g, "-"));
+    if (el) setTimeout(() => el.scrollIntoView({ behavior: "smooth", block: "start" }), 60);
+  }
 });
 
 renderBases();

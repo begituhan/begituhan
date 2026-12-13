@@ -3,7 +3,7 @@
   'use strict';
   var PRIMARY = ['overview', 'war', 'members', 'alat'];       /* tombol tetap di bilah bawah (ubah sesuai selera) */
   var MORE_INFO = {                                            /* isi lembar "Lainnya" */
-    players: 'Cari profil pemain', capital: 'Capital Raid dan jam aktif', stats: 'Skor, strike, Clan Games'
+    capital: 'Capital Raid', stats: 'Performa war, peringatan, Clan Games, jam aktif'
   };
   var root = document.documentElement;
   if (window.AndroidBridge || /[?&]app=1/.test(location.search)) root.classList.add('app-mode');

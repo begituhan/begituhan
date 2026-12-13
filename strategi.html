@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="assets/style.css?v=1c6f6899" />
+<link rel="stylesheet" href="assets/style.css?v=20261213r1" />
 <script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
 <style>
   .st-wrap{max-width:860px;margin:0 auto;padding:18px 16px calc(104px + env(safe-area-inset-bottom,0px))}
@@ -21,7 +21,7 @@
   .st-tab{flex:1;cursor:pointer;border:1px solid var(--line);background:var(--surface);color:var(--mut);font:600 .95rem var(--f-body);border-radius:12px;padding:11px 8px}
   .st-tab[aria-selected="true"]{background:#f2b93b;border-color:#f2b93b;color:#131a2e;font-weight:700}
   .st-chips{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0 4px}
-  .st-chip{cursor:pointer;border-radius:999px;padding:5px 13px;font:600 .8rem var(--f-body);border:1px solid var(--line);background:transparent;color:var(--mut)}
+  .st-chip{cursor:pointer;border-radius:999px;min-height:40px;padding:9px 15px;font:600 .8rem var(--f-body);border:1px solid var(--line);background:transparent;color:var(--mut)}
   .st-chip[aria-pressed="true"]{background:#f2b93b;border-color:#f2b93b;color:#131a2e;font-weight:700}
   .st-list{display:flex;flex-direction:column;gap:12px;margin-top:12px}
   .st-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-md);padding:14px 16px}
@@ -81,6 +81,8 @@
   .st-more a{display:flex;align-items:center;gap:10px;padding:11px 12px;border-radius:10px;color:var(--text);text-decoration:none;font-weight:600;font-size:.9rem}
   .st-more a:hover{background:var(--raised)}
   .st-more svg{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;color:var(--mut)}
+  .st-chip-sep{width:1px;align-self:stretch;background:var(--line);margin:4px 2px}
+  .st-th-head{position:sticky;top:0;z-index:5;margin:18px 0 10px;padding:10px 14px;border-radius:12px;background:color-mix(in srgb,var(--surface) 92%,transparent);backdrop-filter:blur(10px);border:1px solid var(--line);font-size:1rem}
 </style>
 </head>
 <body>
@@ -128,7 +130,6 @@
   <button type="button" id="stMoreBtn" aria-haspopup="true" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.8" fill="currentColor" stroke="none"/><circle cx="12" cy="12" r="1.8" fill="currentColor" stroke="none"/><circle cx="19" cy="12" r="1.8" fill="currentColor" stroke="none"/></svg>Lainnya</button>
 </nav>
 <div class="st-more" id="stMore" hidden>
-  <a href="index.html#players"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c0-3.9 3.1-7 7-7s7 3.1 7 7"/></svg>Pemain</a>
   <a href="index.html#capital"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V9l4 2V6l4 2 4-2v5l4-2v11zM10 20v-4h4v4"/></svg>Capital</a>
   <a href="index.html#stats"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V11M10 20V4M16 20v-7M2 20h20"/></svg>Analisis</a>
 </div>
@@ -139,6 +140,6 @@
   document.addEventListener('click',function(e){if(!m.hidden&&!m.contains(e.target)){m.hidden=true;b.setAttribute('aria-expanded','false');}});
 })();
 </script>
-<script src="assets/strategi.js?v=meta4"></script>
+<script src="assets/strategi.js?v=20261213r1"></script>
 </body>
 </html>

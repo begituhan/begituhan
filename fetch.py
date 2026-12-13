@@ -455,10 +455,17 @@ def main():
         if t not in new_tags:
             changes.append({"ts": now, "text": f"LEFT: {o['name']} ({t[1:]})"})
     changes = changes[-300:]
-    snap = [{"tag": m["tag"], "name": m["name"], "role": m["role"], "th": m["th"],
-             "trophies": m["trophies"], "donations": m["donations"],
-             "received": m["received"], "rank": m["rank"],
-             "capitalContributions": m["capitalContributions"]} for m in clan["memberList"]]
+    # Snapshot ringkas [tag, nama, th, donasi, terima, trofi] — hanya field yang
+    # dipakai Log Member/Donasi Mingguan/Proyeksi Liga (data.json jauh lebih kecil).
+    snap = [[m["tag"], m["name"], m["th"], m["donations"], m["received"], m["trophies"]]
+            for m in clan["memberList"]]
+    # Normalkan snapshot lama (format objek) ke format ringkas yang sama.
+    for e in history:
+        ms = e.get("members_snapshot") or []
+        if ms and isinstance(ms[0], dict):
+            e["members_snapshot"] = [[m.get("tag"), m.get("name"), m.get("th"),
+                                      m.get("donations"), m.get("received"), m.get("trophies")] for m in ms]
+        e.pop("clanName", None)
     # Snapshot riwayat maksimal 1x per jam (biar repo hemat & grafik tren tetap jalan)
     hist_due = True
     if history:
@@ -468,7 +475,7 @@ def main():
         except Exception:
             hist_due = True
     if hist_due:
-        history.append({"ts": now, "clanTag": TAG, "clanName": clan["name"],
+        history.append({"ts": now, "clanTag": TAG,
                         "memberCount": clan["memberCount"], "points": clan["points"],
                         "members_snapshot": snap})
     history = history[-200:]

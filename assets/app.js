@@ -163,8 +163,9 @@ function initTheme() {
   });
 }
 
-const VIEWS = ['overview', 'war', 'members', 'players', 'capital', 'stats', 'alat'];
+const VIEWS = ['overview', 'war', 'members', 'capital', 'stats', 'alat'];
 function setView(v, keepScroll) {
+  if (v === 'players') v = 'members';   // tab Pemain dilebur ke Anggota
   if (!VIEWS.includes(v)) v = 'overview';
   document.querySelectorAll('[data-pane]').forEach(p => { p.hidden = p.dataset.pane !== v; });
   document.querySelectorAll('.nav a').forEach(a => a.setAttribute('aria-current', a.dataset.view === v ? 'page' : 'false'));
@@ -172,11 +173,13 @@ function setView(v, keepScroll) {
   try { localStorage.setItem('view', v); } catch (e) {}
   if (!keepScroll) window.scrollTo(0, 0);
   window.dispatchEvent(new Event('resize'));
-  if (v === 'players' && window.__renderPlayers) window.__renderPlayers();
+  if (v === 'members' && window.__renderPlayers) window.__renderPlayers();
   if (v === 'alat' && window.__renderTools) window.__renderTools();
   if (window.__cowMusicSync) window.__cowMusicSync();   // musik war hanya di tab Ringkasan
 }
 document.addEventListener('click', e => {
+  const oc = e.target.closest('[data-open-card]');
+  if (oc) { setView('members'); const c = document.getElementById(oc.dataset.openCard); if (c) { c.open = true; setTimeout(() => c.scrollIntoView({ behavior: 'smooth', block: 'start' }), 60); } return; }
   const a = e.target.closest('.nav a, [data-go]'); if (!a) return;
   const v = a.dataset.view || a.dataset.go; if (!v) return;
   e.preventDefault(); setView(v);
@@ -303,28 +306,29 @@ function renderOverviewCards(clan, tag) {
 function renderDonationChart(clanTag) {
   const key = resolveClanKey(clanTag);
   const weekly = (DATA.meta && DATA.meta[key] && DATA.meta[key].weekly_top) || [];
-  let labels = weekly.map(x => x[0]), vals = weekly.map(x => x[1]), season = false;
+  let labels = weekly.slice(0, 3).map(x => x[0]), vals = weekly.slice(0, 3).map(x => x[1]), season = false;   // Ringkasan cukup 3 teratas
   if (!labels.length) {
     // Cadangan: top donor musim ini bila riwayat 7 hari belum tersedia
-    const top = ((getClanObj(key).clan || {}).memberList || []).filter(m => (m.donations || 0) > 0).sort((a, b) => b.donations - a.donations).slice(0, 8);
+    const top = ((getClanObj(key).clan || {}).memberList || []).filter(m => (m.donations || 0) > 0).sort((a, b) => b.donations - a.donations).slice(0, 3);
     labels = top.map(m => m.name); vals = top.map(m => m.donations); season = top.length > 0;
   }
-  const dt = $('donTitle'); if (dt) dt.textContent = season ? 'Top donor musim ini' : 'Top donor 7 hari';
+  const dt = $('donTitle'); if (dt) dt.textContent = season ? 'Donatur teratas musim ini' : 'Donatur teratas 7 hari';
 
   const wrap = $('donationWrap'), note = $('donationEmpty');
+  if (wrap && !document.getElementById('donMoreLink')) wrap.insertAdjacentHTML('afterend', '<button type="button" class="see-all" data-open-card="donasiCard">Lihat semua donatur</button>');
   if (!labels.length) {
     if (donationChartInstance) { donationChartInstance.destroy(); donationChartInstance = null; }
     wrap.style.display = 'none';
     note.style.display = 'block';
     const sp = (DATA.historySpanHours || {})[key];
     note.textContent = (sp != null && sp < 24)
-      ? `Riwayat donasi baru terkumpul ${Math.round(sp)} jam, jadi top donor 7 hari belum bisa dihitung. Total donasi musim ini ada di tabel anggota.`
+      ? `Riwayat donasi baru terkumpul ${Math.round(sp)} jam, jadi donatur teratas 7 hari belum bisa dihitung. Total donasi musim ini ada di tabel anggota.`
       : 'Belum ada donasi baru dalam 7 hari terakhir. Total donasi musim ini ada di tabel anggota.';
     return;
   }
   wrap.style.display = '';
   note.style.display = season ? 'block' : 'none';
-  if (season) note.textContent = 'Top donor 7 hari belum bisa dihitung, jadi grafik ini menampilkan total donasi musim ini.';
+  if (season) note.textContent = 'Donatur teratas 7 hari belum bisa dihitung, jadi grafik ini menampilkan total donasi musim ini.';
   if (typeof Chart === 'undefined') return;   // CDN gagal dimuat: lewati chart, bagian lain tetap tampil
   const ctx = $('donationChart').getContext('2d');
 
@@ -398,14 +402,14 @@ function renderDiffs(clanTag) {
   const key = resolveClanKey(clanTag);
   const meta = (DATA.meta && DATA.meta[key]) || {};
   const f = ($('diffFilter') || {}).value || '';
-  const changes = (meta.changes || []).filter(c => !f || f.split(',').some(p => String(c.text).startsWith(p))).slice().reverse().slice(0, 20);
+  const changes = (meta.changes || []).filter(c => !f || f.split(',').some(p => String(c.text).startsWith(p))).slice().reverse().slice(0, 3);   // Ringkasan cukup 3 terbaru
   if (!changes.length) {
     diffBox.innerHTML = '<div class="small">Belum ada perubahan tercatat. Join, keluar, ganti role, dan donasi akan muncul di sini.</div>';
     return;
   }
   diffBox.innerHTML = changes.map(c =>
     `<div class="change-row t-${esc(String(c.text).split(":")[0])}"><span class="when">${esc(fmtTime(c.ts))}</span>${esc(c.text)}</div>`
-  ).join('');
+  ).join('') + '<button type="button" class="see-all" data-open-card="memberLogCard">Lihat semua di Log Member</button>';
 }
 
 function renderMembers(clanTag, filterText) {
@@ -463,6 +467,11 @@ function renderMembers(clanTag, filterText) {
 }
 
 let LOG_ALL = false;
+// Snapshot history ringkas: [tag, nama, th, donasi, terima, trofi]; format lama (objek) tetap dibaca.
+function snapMembers(e) {
+  return (e.members_snapshot || []).map(m => Array.isArray(m)
+    ? { tag: m[0], name: m[1], th: m[2], donations: m[3], received: m[4], trophies: m[5] } : m);
+}
 function renderMemberLog(clanTag) {
   const box = $('memberLogBox'); if (!box) return;
   const nk = normTagKey(clanTag);
@@ -470,8 +479,8 @@ function renderMemberLog(clanTag) {
     .slice().sort((a, b) => (parseT(a.ts) || 0) - (parseT(b.ts) || 0));
   const events = [];
   for (let i = 1; i < H.length; i++) {
-    const prev = new Map(H[i - 1].members_snapshot.map(m => [normTagKey(m.tag), m]));
-    const cur = new Map(H[i].members_snapshot.map(m => [normTagKey(m.tag), m]));
+    const prev = new Map(snapMembers(H[i - 1]).map(m => [normTagKey(m.tag), m]));
+    const cur = new Map(snapMembers(H[i]).map(m => [normTagKey(m.tag), m]));
     cur.forEach((m, t) => { if (!prev.has(t)) events.push({ ts: H[i].ts, type: 'MASUK', m }); });
     prev.forEach((m, t) => { if (!cur.has(t)) events.push({ ts: H[i].ts, type: 'KELUAR', m }); });
   }
@@ -525,15 +534,15 @@ function renderDonasiMingguan(clanTag) {
   const latest = H[H.length - 1], lt = parseT(latest.ts), target = lt - 7 * 864e5;
   let base = H[0];
   H.slice(0, -1).forEach(e => { if (Math.abs(parseT(e.ts) - target) < Math.abs(parseT(base.ts) - target)) base = e; });
-  const baseMap = new Map(base.members_snapshot.map(m => [normTagKey(m.tag), m]));
-  const rows = (latest.members_snapshot || []).map(m => {
+  const baseMap = new Map(snapMembers(base).map(m => [normTagKey(m.tag), m]));
+  const rows = snapMembers(latest).map(m => {
     const tag = normTagKey(m.tag);
     let b = baseMap.get(tag), isNew = false;
     if (!b) {
       isNew = true;
       for (const e of H) {
         if (parseT(e.ts) < parseT(base.ts)) continue;
-        const f = e.members_snapshot.find(x => normTagKey(x.tag) === tag);
+        const f = snapMembers(e).find(x => normTagKey(x.tag) === tag);
         if (f) { b = f; break; }
       }
       if (!b) b = m;
@@ -587,7 +596,7 @@ function renderProyeksiLiga(clanTag) {
   const latest = H[H.length - 1], target = parseT(latest.ts) - 7 * 864e5;
   let base = H[0];
   H.slice(0, -1).forEach(e => { if (Math.abs(parseT(e.ts) - target) < Math.abs(parseT(base.ts) - target)) base = e; });
-  const baseMap = new Map(base.members_snapshot.map(m => [normTagKey(m.tag), m]));
+  const baseMap = new Map(snapMembers(base).map(m => [normTagKey(m.tag), m]));
   const rows = members.map(m => {
     const tag = normTagKey(m.tag);
     const b = baseMap.get(tag);
@@ -651,7 +660,7 @@ function buildBadges(clan, tag) {
 }
 function badgeOf(m) {
   const b = BADGES[m.tag]; if (!b) return '';
-  return (b.medal ? ` <span title="Top donor musim ini">${b.medal}</span>` : '') + (b.isNew ? ' <span class="chip" title="Bergabung dalam 7 hari terakhir">baru</span>' : '');
+  return (b.medal ? ` <span title="Donatur teratas musim ini">${b.medal}</span>` : '') + (b.isNew ? ' <span class="chip" title="Bergabung dalam 7 hari terakhir">baru</span>' : '');
 }
 function renderExtra(clan) {
   const ml = clan.memberList || [], sum = k => ml.reduce((a, m) => a + (m[k] || 0), 0);
@@ -1348,7 +1357,6 @@ function initUI() {
       () => renderStats(clanKey),
       () => renderStrike(clanKey),
       () => renderGames(clanKey),
-      () => renderScore(clanKey),
       () => renderTrends(clanKey),
       () => renderWar(clanKey),
       () => renderOpp(curWar(clanKey)),
@@ -1362,7 +1370,6 @@ function initUI() {
       () => renderDonasiMingguan(clanKey),
       () => renderProyeksiLiga(clanKey),
       () => renderMemberLog(clanKey),
-      () => renderHistory(clanKey),
       () => renderPlayers(clanKey),
       () => window.__renderTools && window.__renderTools(),
     ];
@@ -1757,7 +1764,7 @@ function renderOppPlayers(key) {
     <div class="plist mini">${M.map(m => `<button type="button" class="prow mini" data-player="${esc(m.tag)}" title="${esc(heroLine(m) || 'hero belum diambil')}"><span class="lg">${m.pos || ''}</span><span class="pn"><b>${esc(m.name)}</b></span><span class="th">TH${esc(m.th || '?')}</span><span class="st">${fmt(m.warStars)} ★</span></button>`).join('')}</div>`;
 }
 function renderPlayers(key) {
-  const pane = document.querySelector('[data-pane=players]');
+  const pane = document.querySelector('[data-pane=members]');
   if (!pane || pane.hidden) return;
   renderPlayerResults();
   loadPlayers().then(() => { if (!pane.hidden) renderPlayerResults(); });
@@ -1841,5 +1848,12 @@ if (document.readyState === 'loading') {
 if (window.AndroidBridge) {
   const sb = $('settingsBtn');
   if (sb) sb.hidden = false;
-  document.addEventListener('click', e => { if (e.target.closest('#settingsBtn') && window.__openSettings) window.__openSettings(); });
+  document.addEventListener('click', e => {
+    if (!e.target.closest('#settingsBtn')) return;
+    if (window.__openSettings) { window.__openSettings(); return; }
+    const sc = document.createElement('script');   // tools.js 180KB dimuat malas, hanya saat Pengaturan dibuka
+    sc.src = 'assets/tools.js?v=20261213r1';
+    sc.onload = () => { if (window.__openSettings) window.__openSettings(); };
+    document.head.appendChild(sc);
+  });
 }
