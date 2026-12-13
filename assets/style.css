@@ -961,3 +961,14 @@ html{-webkit-tap-highlight-color:transparent}
 #rodaNames{width:100%;box-sizing:border-box;margin-top:6px}
 .roda-hist{display:flex;justify-content:space-between;gap:10px;padding:7px 2px;border-bottom:1px solid rgba(128,128,128,.18)}
 .roda-hist small{opacity:.65;white-space:nowrap}
+
+/* Statistik Season + Hall of Fame */
+.season-table{width:100%;border-collapse:collapse;font-size:.92rem}
+.season-table th,.season-table td{padding:7px 8px;text-align:left;white-space:nowrap}
+.season-table tbody tr{border-top:1px solid var(--border)}
+.season-sort{background:none;border:0;color:inherit;font:inherit;font-weight:700;cursor:pointer;padding:0}
+.season-left{opacity:.55}
+.hof-cat{margin:14px 0 4px}
+.hof-line{display:flex;justify-content:space-between;gap:12px;padding:7px 0;border-top:1px solid var(--border)}
+.hof-dl{margin-top:8px}
+#hofSeason{font:inherit}

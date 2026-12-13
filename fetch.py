@@ -194,6 +194,161 @@ def update_notifications(new_items, now_dt):
                   open(path, "w"), ensure_ascii=False, indent=1)
     return added
 
+# ===== Statistik season + Hall of Fame -> key "season" di data.json =====
+# Per member per season: bintang war (reguler + CWL) dan donasi.
+# Arsip disimpan DI DALAM data.json supaya workflow yang ada (commit
+# data.json/players.json/notifications.json) tidak perlu diubah: fetcher
+# membaca arsip dari data.json checkout, memperbaruinya, menulis ulang.
+# Bintang war dicatat sekali per war (id = jenis + waktu akhir war).
+# War yang sedang berjalan disimpan sebagai "pending" dan diperbarui tiap
+# run; begitu war berakhir (state warEnded) atau tergantikan war baru,
+# snapshot pending terakhir diarsipkan — jadi war tidak hilang walau klan
+# langsung mencari war berikutnya sebelum fetcher sempat melihat warEnded.
+# Pergantian season dideteksi dari reset donasi: kalau mayoritas member
+# yang donasi arsipnya besar tiba-tiba turun drastis, season lama ditutup
+# ke Hall of Fame (angka arsip = nilai terakhir sebelum reset) dan season
+# baru dimulai.
+BULAN_ID = ["Januari", "Februari", "Maret", "April", "Mei", "Juni", "Juli",
+            "Agustus", "September", "Oktober", "November", "Desember"]
+
+def season_label(sid):
+    try:
+        y, m = sid.split("-")
+        return f"{BULAN_ID[int(m) - 1]} {y}"
+    except Exception:
+        return sid
+
+def new_season(now_dt, after_rollover=False):
+    y, m = now_dt.year, now_dt.month
+    # Season CoC berganti di akhir bulan; season baru yang mulai setelah
+    # tanggal 20 adalah season bulan berikutnya (mis. reset 28 Des ->
+    # season Januari).
+    if after_rollover and now_dt.day >= 20:
+        m += 1
+        if m > 12:
+            m, y = 1, y + 1
+    sid = f"{y}-{m:02d}"
+    return {"id": sid, "label": season_label(sid),
+            "startedAt": now_dt.isoformat(), "wars": [], "pending": {},
+            "players": {}}
+
+def war_snapshot(w, kind):
+    us = (w or {}).get("us") or {}
+    members = []
+    for m in us.get("members") or []:
+        atks = m.get("attacks") or []
+        members.append({"tag": m.get("tag"), "name": m.get("name"),
+                        "th": m.get("th"),
+                        "stars": sum(a.get("stars") or 0 for a in atks),
+                        "attacks": len(atks)})
+    return {"id": f"{kind}|{w.get('end')}", "kind": kind, "end": w.get("end"),
+            "opponent": ((w.get("them") or {}).get("name")),
+            "members": members}
+
+def archive_war(cur, snap):
+    if not snap or snap["id"] in cur["wars"]:
+        return False
+    cur["wars"].append(snap["id"])
+    for m in snap["members"]:
+        if not m.get("tag"):
+            continue
+        p = cur["players"].setdefault(m["tag"], {
+            "name": m.get("name"), "th": m.get("th"), "warStars": 0,
+            "warAttacks": 0, "wars": 0, "cwlStars": 0,
+            "donations": 0, "received": 0, "inClan": True})
+        p["warStars"] = p.get("warStars", 0) + m["stars"]
+        p["warAttacks"] = p.get("warAttacks", 0) + m["attacks"]
+        p["wars"] = p.get("wars", 0) + 1
+        if snap["kind"] == "cwl":
+            p["cwlStars"] = p.get("cwlStars", 0) + m["stars"]
+        if m.get("name"):
+            p["name"] = m["name"]
+        if m.get("th"):
+            p["th"] = m["th"]
+    return True
+
+def update_season(old, clan, war, cwl, now_dt):
+    season = old.get("season") if isinstance(old.get("season"), dict) else {}
+    cur = season.get("current") if isinstance(season.get("current"), dict) else None
+    hof = season.get("hallOfFame") if isinstance(season.get("hallOfFame"), list) else []
+    if not cur:
+        cur = new_season(now_dt)
+    cur.setdefault("wars", [])
+    cur.setdefault("pending", {})
+    cur.setdefault("players", {})
+
+    # Deteksi reset donasi (pergantian season).
+    members = clan.get("memberList") or []
+    common = [m for m in members
+              if (cur["players"].get(m["tag"]) or {}).get("donations", 0) >= 200]
+    dropped = [m for m in common
+               if m["donations"] < cur["players"][m["tag"]]["donations"] * 0.3]
+    if len(common) >= 8 and len(dropped) >= max(5, len(common) * 0.6):
+        closed = {k: cur[k] for k in ("id", "label", "startedAt", "wars", "players")}
+        closed["closedAt"] = now_dt.isoformat()
+        if not any(h.get("id") == closed["id"] for h in hof):
+            hof.append(closed)
+        cur = new_season(now_dt, after_rollover=True)
+        print(f"Season {closed['label']} ditutup ke Hall of Fame; "
+              f"season {cur['label']} dimulai.")
+
+    # Catat war reguler + CWL.
+    candidates = [("war", war)]
+    for cw in ((cwl or {}).get("wars") or {}).values():
+        candidates.append(("cwl", cw))
+    seen_keys = set()
+    for kind, w in candidates:
+        if not w or not w.get("us") or not w.get("end"):
+            continue
+        snap = war_snapshot(w, kind)
+        key = "war" if kind == "war" else snap["id"]
+        seen_keys.add(key)
+        state = w.get("state")
+        if state == "warEnded":
+            if archive_war(cur, snap):
+                print(f"Bintang {kind} diarsipkan: vs {snap['opponent']}")
+            cur["pending"].pop(key, None)
+        elif state == "inWar":
+            cur["pending"][key] = snap
+        elif state == "preparation" and kind == "war":
+            prev = cur["pending"].get("war")
+            if prev and prev["id"] != snap["id"]:
+                end = parse_api_dt(prev.get("end"))
+                if end and end < now_dt:
+                    if archive_war(cur, prev):
+                        print(f"Bintang war diarsipkan (pending): vs {prev.get('opponent')}")
+                    cur["pending"].pop("war", None)
+    # Pending yang sudah tidak muncul lagi dan waktunya lewat -> arsipkan
+    # snapshot terakhirnya (mis. CWL selesai / war tergantikan).
+    for key in list(cur["pending"]):
+        if key in seen_keys:
+            continue
+        prev = cur["pending"][key]
+        end = parse_api_dt(prev.get("end"))
+        if end and end < now_dt:
+            if archive_war(cur, prev):
+                print(f"Bintang {prev['kind']} diarsipkan (pending): vs {prev.get('opponent')}")
+            cur["pending"].pop(key, None)
+
+    # Donasi/nama/TH terbaru per member; member yang keluar tetap di arsip.
+    in_clan = set()
+    for m in members:
+        in_clan.add(m["tag"])
+        p = cur["players"].setdefault(m["tag"], {
+            "name": m["name"], "th": m["th"], "warStars": 0, "warAttacks": 0,
+            "wars": 0, "cwlStars": 0, "donations": 0, "received": 0,
+            "inClan": True})
+        p["name"] = m["name"]
+        p["th"] = m["th"]
+        p["donations"] = m["donations"]
+        p["received"] = m["received"]
+        p["inClan"] = True
+    for tag, p in cur["players"].items():
+        if tag not in in_clan:
+            p["inClan"] = False
+    return {"current": cur, "hallOfFame": hof[-24:]}
+
+
 def conv_player(p):
     heroes, bbheroes = [], []
     for it in p.get("heroes", []):
@@ -314,6 +469,8 @@ def main():
     weekly_top = [[m["name"], m["donations"]] for m in
                   sorted(clan["memberList"], key=lambda x: -x["donations"]) if m["donations"] > 0][:10]
 
+    season = update_season(old, clan, war, cwl, now_dt)
+
     data = {"generated": now, "clans": {TAG: clan},
             "wars": {TAG: war} if war else {},
             "raids": {TAG: raid} if raid else {},
@@ -323,6 +480,7 @@ def main():
             "meta": {TAG: {"diffs": [], "weekly_top": weekly_top,
                            "changes": changes, "warlogTried": True}},
             "history": history, "historySpanHours": {TAG: 168},
+            "season": season,
             "rules": old.get("rules") or {"minDonations": 1, "warnMissed": 2, "kickMissed": 3,
                      "minWarsPromote": 2, "strikeWarn": 2, "strikeKick": 4, "strikeWars": 10,
                      "strikeRaids": 4, "gamesCap": 4000, "gamesMin": 500},
