@@ -285,19 +285,87 @@
           ctx.fillStyle = '#96a2b6';
           ctx.font = '400 30px system-ui, sans-serif';
           ctx.fillText(foot, W / 2, 1232);
-          return new Promise(function (resolve) { cv.toBlob(resolve, 'image/png'); });
+          return new Promise(function (resolve) {
+            cv.toBlob(function (blob) {
+              resolve({ blob: blob, dataUrl: cv.toDataURL('image/png') });
+            }, 'image/png');
+          });
         });
-    }).then(function (blob) {
+    }).then(function (res) {
       btn.disabled = false; btn.textContent = oldText;
-      if (!blob) return;
-      var a = document.createElement('a');
-      a.href = URL.createObjectURL(blob);
-      a.download = 'Kartu_' + cat.title.replace(/\s+/g, '_') + '_BIG_COMBAT.png';
-      document.body.appendChild(a); a.click(); a.remove();
-      setTimeout(function () { URL.revokeObjectURL(a.href); }, 4000);
+      if (!res || !res.dataUrl) return;
+      var fname = 'Kartu_' + cat.title.replace(/\s+/g, '_') + '_BIG_COMBAT.png';
+      showCardPreview(res, fname, cat.title);
     }).catch(function () {
       btn.disabled = false; btn.textContent = oldText;
     });
+  }
+
+  /* Preview kartu dalam modal: unduhan blob: di WebView Android sering
+     tersimpan rusak/tanpa ekstensi, jadi cara simpan utama adalah
+     tekan lama pada gambar preview (data URL PNG). Tombol bagikan
+     memakai navigator.share bila tersedia; unduh blob tetap cadangan
+     untuk browser biasa. */
+  function showCardPreview(res, fname, title) {
+    closeCardPreview();
+    var file = null;
+    try {
+      if (res.blob && typeof File !== 'undefined') {
+        file = new File([res.blob], fname, { type: 'image/png' });
+      }
+    } catch (e) { file = null; }
+    var canShare = !!(file && navigator.share && navigator.canShare &&
+      navigator.canShare({ files: [file] }));
+    var ov = document.createElement('div');
+    ov.className = 'hof-modal';
+    ov.id = 'hofCardModal';
+    ov.innerHTML =
+      '<div class="hof-modal-box" role="dialog" aria-label="Kartu ' +
+        esc(title) + '">' +
+      '<img class="hof-modal-img" alt="Kartu ' + esc(title) +
+        ' BIG COMBAT" src="' + res.dataUrl + '">' +
+      '<p class="hof-modal-hint">Tekan lama gambar untuk menyimpan ' +
+        'ke galeri.</p>' +
+      '<div class="hof-modal-actions">' +
+      (canShare
+        ? '<button type="button" class="btn-primary" data-hof-share>' +
+          'Simpan / Bagikan</button>'
+        : '') +
+      '<button type="button" data-hof-download>Download PNG</button>' +
+      '<button type="button" data-hof-close>Tutup</button>' +
+      '</div></div>';
+    document.body.appendChild(ov);
+    document.body.classList.add('hof-modal-open');
+    ov.addEventListener('click', function (e) {
+      if (e.target === ov || e.target.closest('[data-hof-close]')) {
+        closeCardPreview();
+        return;
+      }
+      if (e.target.closest('[data-hof-share]')) {
+        navigator.share({ files: [file], title: 'Kartu ' + title +
+          ' BIG COMBAT' }).catch(function () { /* dibatalkan pengguna */ });
+        return;
+      }
+      if (e.target.closest('[data-hof-download]')) {
+        var blob = res.blob;
+        if (!blob) { /* cadangan: unduh data URL langsung */
+          var a0 = document.createElement('a');
+          a0.href = res.dataUrl; a0.download = fname;
+          document.body.appendChild(a0); a0.click(); a0.remove();
+          return;
+        }
+        var a = document.createElement('a');
+        a.href = URL.createObjectURL(blob);
+        a.download = fname;
+        document.body.appendChild(a); a.click(); a.remove();
+        setTimeout(function () { URL.revokeObjectURL(a.href); }, 4000);
+      }
+    });
+  }
+  function closeCardPreview() {
+    var ov = $('hofCardModal');
+    if (ov) ov.remove();
+    document.body.classList.remove('hof-modal-open');
   }
 
   function init() {

@@ -976,3 +976,9 @@ html{-webkit-tap-highlight-color:transparent}
 .hof-line{display:flex;justify-content:space-between;gap:12px;padding:7px 0;border-top:1px solid var(--border)}
 .hof-dl{margin-top:8px}
 #hofSeason{font:inherit}
+.hof-modal{position:fixed;inset:0;z-index:999;background:rgba(0,0,0,.78);display:flex;align-items:center;justify-content:center;padding:16px;overflow-y:auto}
+.hof-modal-box{max-width:420px;width:100%;text-align:center}
+.hof-modal-img{width:100%;height:auto;border-radius:14px;display:block;-webkit-touch-callout:default;user-select:auto}
+.hof-modal-hint{color:#f3f0fa;margin:12px 0 4px;font-weight:600}
+.hof-modal-actions{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:10px}
+body.hof-modal-open{overflow:hidden}
