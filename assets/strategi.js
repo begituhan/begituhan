@@ -247,7 +247,7 @@ function tiles(list, mini) {
   return list.map(([n, c]) => {
     const slug = TILE_ICONS[n];
     const img = slug
-      ? `<img class="st-tile-img" src="assets/troops/${slug}.png" alt="${esc(n)}" loading="lazy" onload="this.classList.add('ok')" onerror="this.remove()">`
+      ? `<img class="st-tile-img" src="assets/troops/${slug}.png" alt="${esc(n)}" onload="this.classList.add('ok')" onerror="this.remove()">`
       : "";
     return `<div class="st-tile${mini ? " mini" : ""}"><div class="st-tile-box" style="background:${TILE_COLORS[n] || "#475569"}">${img}<span class="st-tile-fb">${esc(n)}</span></div><div class="st-tile-name">${esc(n)}</div><div class="st-tile-n">×${c}</div></div>`;
   }).join("");
@@ -256,7 +256,7 @@ function tiles(list, mini) {
 function siegeChip(name) {
   const slug = TILE_ICONS[name];
   const img = slug
-    ? `<img src="assets/troops/${slug}.png" alt="${esc(name)}" loading="lazy" onerror="this.remove()">`
+    ? `<img src="assets/troops/${slug}.png" alt="${esc(name)}" onerror="this.remove()">`
     : "";
   return `<span class="st-siege">${img}Mesin: ${esc(name)}</span>`;
 }
