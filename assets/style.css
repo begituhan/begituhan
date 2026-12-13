@@ -233,8 +233,15 @@ input[type=search]{padding-left:16px}
 .fold[open]>summary::after{background:color-mix(in srgb,var(--accent) 20%,var(--raised));color:var(--accent)}
 .fold[open] .fold-body{animation:rise .25s var(--ease)}
 
-/* Animasi pindah tab */
-.pane:not([hidden]){animation:rise .3s var(--ease)}
+/* Satu pane saja yang tampil: data-view di <html> diset sebelum cat pertama
+   (skrip inline di index) dan disinkronkan setView(). Tanpa animasi fade/slide
+   antar-pane — di WebView animasi itu membuat pane lama+baru terlihat bertumpuk. */
+html[data-view=overview] .pane:not([data-pane=overview]),
+html[data-view=war] .pane:not([data-pane=war]),
+html[data-view=members] .pane:not([data-pane=members]),
+html[data-view=capital] .pane:not([data-pane=capital]),
+html[data-view=stats] .pane:not([data-pane=stats]),
+html[data-view=alat] .pane:not([data-pane=alat]){display:none!important}
 @keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 
 /* Statistik */

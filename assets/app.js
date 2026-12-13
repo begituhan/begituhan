@@ -167,11 +167,14 @@ const VIEWS = ['overview', 'war', 'members', 'capital', 'stats', 'alat'];
 function setView(v, keepScroll) {
   if (v === 'players') v = 'members';   // tab Pemain dilebur ke Anggota
   if (!VIEWS.includes(v)) v = 'overview';
+  document.documentElement.dataset.view = v;
   document.querySelectorAll('[data-pane]').forEach(p => { p.hidden = p.dataset.pane !== v; });
   document.querySelectorAll('.nav a').forEach(a => a.setAttribute('aria-current', a.dataset.view === v ? 'page' : 'false'));
   try { history.replaceState(null, '', '#' + v); } catch (e) {}
   try { localStorage.setItem('view', v); } catch (e) {}
-  if (!keepScroll) window.scrollTo(0, 0);
+  /* Instan, bukan smooth: scroll halus saat pane berganti membuat isi lama/baru
+     terlihat meluncur bertumpuk di WebView. */
+  if (!keepScroll) window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
   window.dispatchEvent(new Event('resize'));
   if (v === 'members' && window.__renderPlayers) window.__renderPlayers();
   if (v === 'alat' && window.__renderTools) window.__renderTools();
