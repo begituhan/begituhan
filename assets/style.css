@@ -1024,3 +1024,11 @@ body.hof-modal-open{overflow:hidden}
 .roda-hist .roda-actions{justify-content:flex-start;margin-top:6px}
 .roda-hist .roda-act{min-height:40px;padding:7px 14px;font-size:.85rem}
 .roda-hist-comment{display:block;margin-top:3px;font-size:.88rem;opacity:.85;overflow-wrap:anywhere}
+
+/* Tombol melayang dua arah: ke bawah saat di atas, ke atas setelah scroll jauh */
+.back-top{position:fixed;right:16px;bottom:24px;z-index:29;width:48px;height:48px;min-height:48px;padding:0;border-radius:50%;display:grid;place-items:center;background:var(--surface);color:var(--yellow);border:1.5px solid var(--yellow);box-shadow:0 10px 24px -8px rgba(0,0,0,.55);cursor:pointer;opacity:1;transform:translateY(0);transition:opacity .2s var(--ease),transform .2s var(--ease)}
+.back-top svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.back-top:hover{background:var(--raised)}
+.back-top:active{transform:scale(.94)}
+.back-top.is-hidden{opacity:0;pointer-events:none;transform:translateY(12px)}
+@media (max-width:859px){.back-top{right:14px;bottom:calc(var(--nav-h) + 14px + var(--sab))}}
