@@ -174,6 +174,75 @@
     else $('rodaHint').textContent = 'Peserta tersisa kurang dari 2.';
   }
 
+  /* Ambil komentator TikTok otomatis dari link video.
+   * Jalur: API publik tikwm (CORS terbuka, tanpa login) yang meneruskan
+   * endpoint komentar publik TikTok. Endpoint TikTok langsung tidak bisa
+   * dipanggil dari browser (tanpa header CORS + bertanda tangan), jadi
+   * tikwm dipakai sebagai perantara; bila gagal, peserta manual tetap ada. */
+  var ttBusy = false;
+  function ttStatus(msg) { var el = $('rodaTtStatus'); if (el) el.textContent = msg; }
+  function ttVideoUrl(raw) {
+    var s = String(raw || '').trim();
+    if (!s) return null;
+    var m = s.match(/\/video\/(\d{6,})/) || s.match(/^(\d{6,})$/);
+    if (m) return 'https://www.tiktok.com/video/' + m[1];
+    if (/tiktok\.com\//i.test(s)) return s.split(/\s+/)[0];
+    return null;
+  }
+  function ttFetchPage(url, cursor) {
+    var api = 'https://www.tikwm.com/api/comment/list?url=' + encodeURIComponent(url) +
+      '&count=50&cursor=' + encodeURIComponent(cursor);
+    return fetch(api).then(function (r) {
+      if (!r.ok) throw new Error('HTTP ' + r.status);
+      return r.json();
+    }).then(function (d) {
+      if (!d || d.code !== 0 || !d.data) throw new Error((d && d.msg) || 'respons kosong');
+      return d.data;
+    });
+  }
+  function fetchTikTokCommenters() {
+    if (ttBusy || spinning) return;
+    var url = ttVideoUrl($('rodaTtUrl').value);
+    if (!url) { ttStatus('Link video TikTok-nya belum benar. Tempel link video giveaway-nya ya.'); return; }
+    var keyword = String($('rodaTtKeyword').value || '').trim().toLowerCase();
+    ttBusy = true;
+    var btn = $('rodaTtFetch'); btn.disabled = true;
+    var seen = {}, names = [], fetched = 0, total = null, pages = 0;
+    ttStatus('Mengambil komentar…');
+    function step(cursor) {
+      return ttFetchPage(url, cursor).then(function (data) {
+        pages++;
+        if (total == null && typeof data.total === 'number') total = data.total;
+        (data.comments || []).forEach(function (c) {
+          fetched++;
+          var u = c && c.user && c.user.unique_id;
+          if (!u) return;
+          if (keyword && String(c.text || '').toLowerCase().indexOf(keyword) < 0) return;
+          var key = String(u).toLowerCase();
+          if (key === 'bigcombatclan' || seen[key]) return;
+          seen[key] = true; names.push('@' + u);
+        });
+        ttStatus('Mengambil komentar… ' + fetched + ' komentar terbaca, ' + names.length + ' username unik.');
+        if (data.hasMore && (data.comments || []).length && pages < 40) {
+          return new Promise(function (res) { setTimeout(res, 700); }).then(function () { return step(data.cursor); });
+        }
+        return null;
+      });
+    }
+    step(0).then(function () {
+      var added = 0;
+      names.forEach(function (n) { if (manual.indexOf(n) < 0) { manual.push(n); added++; } });
+      renderChips(); draw();
+      if (!fetched) ttStatus('Tidak ada komentar publik yang terambil dari video itu. Cek link-nya, atau komentarnya memang masih kosong.');
+      else ttStatus('Selesai: ' + fetched + ' komentar terbaca' + (total != null ? ' dari total ±' + total : '') +
+        ', ' + names.length + ' username unik' + (keyword ? ' sesuai kata kunci' : '') +
+        ', ' + added + ' baru masuk roda. Ketuk PUTAR! untuk mengundi.');
+    }).catch(function (e) {
+      ttStatus('Gagal mengambil komentator (' + (e && e.message ? e.message : 'jaringan') +
+        '). Coba lagi sebentar lagi, atau tambah nama manual di bawah.');
+    }).then(function () { ttBusy = false; btn.disabled = false; });
+  }
+
   function init() {
     if (!$('rodaCard')) return;
     $('rodaMembers').addEventListener('click', function (e) {
@@ -201,6 +270,8 @@
       names.forEach(function (n) { if (manual.indexOf(n) < 0) manual.push(n.slice(0, 60)); });
       ta.value = ''; renderChips(); draw();
     });
+    var ttBtn = $('rodaTtFetch');
+    if (ttBtn) ttBtn.addEventListener('click', fetchTikTokCommenters);
     $('rodaSpin').addEventListener('click', spin);
     $('rodaAgain').addEventListener('click', spin);
     $('rodaRemoveSpin').addEventListener('click', removeWinnerAndSpin);

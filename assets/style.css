@@ -970,6 +970,9 @@ html{-webkit-tap-highlight-color:transparent}
 .roda-tools{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:10px}
 .roda-tools .spacer{flex:1}
 #rodaNames{width:100%;box-sizing:border-box;margin-top:6px}
+#rodaTtUrl,#rodaTtKeyword{width:100%;box-sizing:border-box;margin:6px 0 8px;min-height:44px;padding:10px 12px;border-radius:10px;border:1px solid var(--border,rgba(128,128,128,.4));background:transparent;color:inherit;font:inherit}
+#rodaTtFetch{min-height:44px;padding:10px 20px;border-radius:999px;border:none;background:var(--yellow);color:#1a1a1a;font-weight:800;cursor:pointer}
+#rodaTtFetch:disabled{opacity:.45;cursor:not-allowed}
 .roda-hist{display:flex;justify-content:space-between;gap:10px;padding:7px 2px;border-bottom:1px solid rgba(128,128,128,.18)}
 .roda-hist small{opacity:.65;white-space:nowrap}
 
