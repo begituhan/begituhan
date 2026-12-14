@@ -1017,3 +1017,10 @@ body.hof-modal-open{overflow:hidden}
 .mp textarea{width:100%;box-sizing:border-box;border-radius:12px;padding:10px;font:inherit}
 .mp-act{display:flex;gap:10px;align-items:center;margin-top:12px;flex-wrap:wrap}
 .mp-act button{min-height:40px;padding:8px 16px;border-radius:999px;border:1px solid var(--line);background:var(--raised);color:var(--text);font-weight:700;cursor:pointer}
+
+.roda-actions{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:10px}
+.roda-act{display:inline-flex;align-items:center;min-height:44px;padding:10px 18px;border-radius:999px;border:1px solid var(--line);background:var(--raised);color:var(--text);font-weight:700;text-decoration:none;cursor:pointer}
+.roda-win-comment{margin-top:8px;font-size:.95rem;opacity:.92;overflow-wrap:anywhere}
+.roda-hist .roda-actions{justify-content:flex-start;margin-top:6px}
+.roda-hist .roda-act{min-height:40px;padding:7px 14px;font-size:.85rem}
+.roda-hist-comment{display:block;margin-top:3px;font-size:.88rem;opacity:.85;overflow-wrap:anywhere}

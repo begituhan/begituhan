@@ -8,7 +8,7 @@
   var HKEY = 'bigcombat_roda_riwayat';
   var members = [];            // {tag,name,th}
   var selected = {};           // tag -> true
-  var manual = [];             // [nama]
+  var manual = [];             // [{name,platform,username,comment,url}]
   var rot = 0, spinning = false, lastWinner = null;
   var badgeImg = new Image(); badgeImg.crossOrigin = 'anonymous'; badgeImg.src = BADGE;
   badgeImg.onload = function () { draw(); };
@@ -18,7 +18,10 @@
   function participants() {
     var out = [];
     members.forEach(function (m) { if (selected[m.tag]) out.push({ id: 'm:' + m.tag, name: m.name, kind: 'member' }); });
-    manual.forEach(function (n, i) { out.push({ id: 'x:' + i + ':' + n, name: n, kind: 'manual' }); });
+    manual.forEach(function (e, i) {
+      out.push({ id: 'x:' + i + ':' + e.name, name: e.name, kind: 'manual', idx: i,
+        platform: e.platform || '', username: e.username || '', comment: e.comment || '', url: e.url || '' });
+    });
     return out;
   }
   function randInt(n) {
@@ -31,6 +34,36 @@
   }
   function history() { try { return JSON.parse(localStorage.getItem(HKEY) || '[]'); } catch (e) { return []; } }
   function saveHistory(h) { try { localStorage.setItem(HKEY, JSON.stringify(h.slice(0, 100))); } catch (e) {} }
+  function manualHas(name) {
+    var k = String(name).toLowerCase();
+    return manual.some(function (e) { return String(e.name).toLowerCase() === k; });
+  }
+  function copyText(text, btn) {
+    function done() { if (btn) { var o = btn.textContent; btn.textContent = 'Tersalin ✓'; setTimeout(function () { btn.textContent = o; }, 1600); } }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(done).catch(function () { fallback(); });
+    } else fallback();
+    function fallback() {
+      var ta = document.createElement('textarea');
+      ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); done(); } catch (e) {}
+      document.body.removeChild(ta);
+    }
+  }
+  function profileActions(w) {
+    if (!w || !w.url) return '';
+    var label = w.platform === 'youtube' ? 'Buka Channel' : 'Buka Profil';
+    return '<span class="roda-actions"><a class="roda-act" href="' + esc(w.url) +
+      '" target="_blank" rel="noopener noreferrer">' + label + '</a>' +
+      '<button type="button" class="roda-act" data-roda-copy="' + esc(w.username || w.name) + '">Salin Username</button></span>';
+  }
+  function winnerHtml(w) {
+    var html = '🎉 Pemenang: <b class="roda-win-name">' + esc(w.name) + '</b>';
+    if (w.comment) html += '<div class="roda-win-comment">“' + esc(w.comment) + '”</div>';
+    html += profileActions(w);
+    return html;
+  }
 
   function draw() {
     var cv = $('rodaCanvas'); if (!cv) return;
@@ -85,8 +118,9 @@
         (on ? '✓ ' : '') + esc(m.name) + ' <small>TH' + esc(m.th) + '</small></button>';
     }).join('') || '<span class="small">Memuat member…</span>';
     var mbox = $('rodaManual');
-    mbox.innerHTML = manual.map(function (n, i) {
-      return '<button type="button" class="roda-chip on manual" data-roda-manual="' + i + '" title="Ketuk untuk hapus">✓ ' + esc(n) + ' <small>✕</small></button>';
+    mbox.innerHTML = manual.map(function (e, i) {
+      var badge = e.platform === 'tiktok' ? 'TikTok' : (e.platform === 'youtube' ? 'YouTube' : '✕');
+      return '<button type="button" class="roda-chip on manual" data-roda-manual="' + i + '" title="Ketuk untuk hapus">✓ ' + esc(e.name) + ' <small>' + badge + ' ✕</small></button>';
     }).join('');
     mbox.style.display = manual.length ? '' : 'none';
     var n = participants().length;
@@ -103,7 +137,9 @@
       var d = new Date(w.t);
       var when = d.toLocaleDateString('id-ID', { day: 'numeric', month: 'short', year: 'numeric' }) + ' • ' +
         d.toLocaleTimeString('id-ID', { hour: '2-digit', minute: '2-digit' }).replace(':', '.') + ' WIB';
-      return '<div class="roda-hist"><span>🏆 <b>' + esc(w.name) + '</b></span><small>' + esc(when) + '</small></div>';
+      return '<div class="roda-hist"><span>🏆 <b>' + esc(w.name) + '</b>' +
+        (w.comment ? '<span class="roda-hist-comment">“' + esc(w.comment) + '”</span>' : '') +
+        profileActions(w) + '</span><small>' + esc(when) + '</small></div>';
     }).join('');
   }
 
@@ -153,9 +189,12 @@
       if (p < 1) { requestAnimationFrame(frame); return; }
       spinning = false;
       lastWinner = ps[target];
-      $('rodaWinner').innerHTML = '🎉 Pemenang: <b class="roda-win-name">' + esc(lastWinner.name) + '</b>';
+      $('rodaWinner').innerHTML = winnerHtml(lastWinner);
       $('rodaAfter').style.display = '';
-      var h = history(); h.unshift({ name: lastWinner.name, t: Date.now() }); saveHistory(h);
+      var h = history();
+      h.unshift({ name: lastWinner.name, t: Date.now(), platform: lastWinner.platform || '',
+        username: lastWinner.username || '', comment: lastWinner.comment || '', url: lastWinner.url || '' });
+      saveHistory(h);
       renderHistory(); renderChips(); confetti();
     })(t0);
   }
@@ -163,10 +202,7 @@
   function removeWinnerAndSpin() {
     if (!lastWinner) return;
     if (lastWinner.kind === 'member') delete selected[lastWinner.id.slice(2)];
-    else {
-      var idx = manual.indexOf(lastWinner.name);
-      if (idx >= 0) manual.splice(idx, 1);
-    }
+    else if (typeof lastWinner.idx === 'number' && manual[lastWinner.idx]) manual.splice(lastWinner.idx, 1);
     lastWinner = null;
     $('rodaWinner').innerHTML = ''; $('rodaAfter').style.display = 'none';
     renderChips(); draw();
@@ -174,25 +210,41 @@
     else $('rodaHint').textContent = 'Peserta tersisa kurang dari 2.';
   }
 
-  /* Ambil komentator TikTok otomatis dari link video.
-   * Jalur: API publik tikwm (CORS terbuka, tanpa login) yang meneruskan
-   * endpoint komentar publik TikTok. Endpoint TikTok langsung tidak bisa
-   * dipanggil dari browser (tanpa header CORS + bertanda tangan), jadi
-   * tikwm dipakai sebagai perantara; bila gagal, peserta manual tetap ada. */
+  /* Ambil komentator TikTok / YouTube otomatis dari satu kolom link.
+   * TikTok: API publik tikwm (CORS terbuka, tanpa login) meneruskan endpoint
+   * komentar publik TikTok (langsung dari browser terhalang CORS + tanda tangan).
+   * YouTube: instance Invidious publik (CORS terbuka, tanpa API key);
+   * beberapa instance dicoba berurutan bila yang pertama gagal.
+   * Bila semua gagal, peserta manual tetap bisa dipakai. */
   var ttBusy = false;
   function ttStatus(msg) { var el = $('rodaTtStatus'); if (el) el.textContent = msg; }
-  function ttVideoUrl(raw) {
+  function detectLink(raw) {
     var s = String(raw || '').trim();
     if (!s) return null;
-    var m = s.match(/\/video\/(\d{6,})/) || s.match(/^(\d{6,})$/);
-    if (m) return 'https://www.tiktok.com/video/' + m[1];
-    if (/tiktok\.com\//i.test(s)) return s.split(/\s+/)[0];
+    var m = s.match(/youtube\.com\/(?:watch\?[^\s]*v=|shorts\/|live\/|embed\/|v\/)([A-Za-z0-9_-]{11})/) ||
+            s.match(/youtu\.be\/([A-Za-z0-9_-]{11})/);
+    if (m) return { platform: 'youtube', id: m[1] };
+    m = s.match(/\/video\/(\d{6,})/);
+    if (m && /tiktok/i.test(s)) return { platform: 'tiktok', url: 'https://www.tiktok.com/video/' + m[1] };
+    if (/tiktok\.com\//i.test(s)) return { platform: 'tiktok', url: s.split(/\s+/)[0] };
+    if (/^\d{6,}$/.test(s)) return { platform: 'tiktok', url: 'https://www.tiktok.com/video/' + s };
+    if (/^[A-Za-z0-9_-]{11}$/.test(s)) return { platform: 'youtube', id: s };
     return null;
+  }
+  function fetchTimeout(api, ms) {
+    if (window.AbortController) {
+      var ctl = new AbortController();
+      var timer = setTimeout(function () { ctl.abort(); }, ms || 25000);
+      return fetch(api, { signal: ctl.signal }).then(function (r) {
+        clearTimeout(timer); return r;
+      }, function (e) { clearTimeout(timer); throw e; });
+    }
+    return fetch(api);
   }
   function ttFetchPage(url, cursor) {
     var api = 'https://www.tikwm.com/api/comment/list?url=' + encodeURIComponent(url) +
       '&count=50&cursor=' + encodeURIComponent(cursor);
-    return fetch(api).then(function (r) {
+    return fetchTimeout(api).then(function (r) {
       if (!r.ok) throw new Error('HTTP ' + r.status);
       return r.json();
     }).then(function (d) {
@@ -200,15 +252,8 @@
       return d.data;
     });
   }
-  function fetchTikTokCommenters() {
-    if (ttBusy || spinning) return;
-    var url = ttVideoUrl($('rodaTtUrl').value);
-    if (!url) { ttStatus('Link video TikTok-nya belum benar. Tempel link video giveaway-nya ya.'); return; }
-    var keyword = String($('rodaTtKeyword').value || '').trim().toLowerCase();
-    ttBusy = true;
-    var btn = $('rodaTtFetch'); btn.disabled = true;
-    var seen = {}, names = [], fetched = 0, total = null, pages = 0;
-    ttStatus('Mengambil komentar…');
+  function fetchTikTok(url, keyword, progress) {
+    var seen = {}, entries = [], fetched = 0, total = null, pages = 0;
     function step(cursor) {
       return ttFetchPage(url, cursor).then(function (data) {
         pages++;
@@ -220,22 +265,90 @@
           if (keyword && String(c.text || '').toLowerCase().indexOf(keyword) < 0) return;
           var key = String(u).toLowerCase();
           if (key === 'bigcombatclan' || seen[key]) return;
-          seen[key] = true; names.push('@' + u);
+          seen[key] = true;
+          entries.push({ name: '@' + u, platform: 'tiktok', username: '@' + u,
+            comment: String(c.text || '').slice(0, 300),
+            url: 'https://www.tiktok.com/@' + encodeURIComponent(u) });
         });
-        ttStatus('Mengambil komentar… ' + fetched + ' komentar terbaca, ' + names.length + ' username unik.');
+        progress(fetched, entries.length);
         if (data.hasMore && (data.comments || []).length && pages < 40) {
           return new Promise(function (res) { setTimeout(res, 700); }).then(function () { return step(data.cursor); });
         }
-        return null;
+        return { entries: entries, fetched: fetched, total: total };
       });
     }
-    step(0).then(function () {
+    return step(0);
+  }
+  var YT_HOSTS = ['inv.nadeko.net', 'invidious.privacyredirect.com', 'invidious.0011.lt',
+    'invidious.priv.au', 'youtube.artemislena.eu', 'invidious.reallyaweso.me'];
+  function ytFetchPage(host, id, continuation) {
+    var api = 'https://' + host + '/api/v1/comments/' + encodeURIComponent(id) +
+      (continuation ? '?continuation=' + encodeURIComponent(continuation) : '');
+    return fetchTimeout(api).then(function (r) {
+      if (!r.ok) throw new Error('HTTP ' + r.status);
+      return r.json();
+    }).then(function (d) {
+      if (!d || !Array.isArray(d.comments)) throw new Error('respons kosong');
+      return d;
+    });
+  }
+  function fetchYouTube(id, keyword, progress) {
+    var seen = {}, entries = [], fetched = 0, total = null, pages = 0;
+    function withHost(hostIdx) {
+      if (hostIdx >= YT_HOSTS.length) return Promise.reject(new Error('semua server YouTube cadangan gagal'));
+      var host = YT_HOSTS[hostIdx];
+      function step(continuation) {
+        return ytFetchPage(host, id, continuation).then(function (data) {
+          pages++;
+          if (total == null && typeof data.commentCount === 'number') total = data.commentCount;
+          (data.comments || []).forEach(function (c) {
+            fetched++;
+            var author = c && c.author;
+            if (!author || c.authorIsChannelOwner) return;
+            if (keyword && String(c.content || '').toLowerCase().indexOf(keyword) < 0) return;
+            var key = String(author).toLowerCase();
+            if (seen[key]) return;
+            seen[key] = true;
+            entries.push({ name: author, platform: 'youtube', username: author,
+              comment: String(c.content || '').slice(0, 300),
+              url: 'https://www.youtube.com/' + (author.charAt(0) === '@'
+                ? author : 'channel/' + encodeURIComponent(c.authorId || '')) });
+          });
+          progress(fetched, entries.length);
+          if (data.continuation && (data.comments || []).length && pages < 50) {
+            return new Promise(function (res) { setTimeout(res, 500); }).then(function () { return step(data.continuation); });
+          }
+          return { entries: entries, fetched: fetched, total: total };
+        });
+      }
+      return step(null).catch(function (e) {
+        if (pages > 0) throw e; // sudah dapat sebagian: jangan ulang dari instance lain
+        return withHost(hostIdx + 1);
+      });
+    }
+    return withHost(0);
+  }
+  function fetchCommenters() {
+    if (ttBusy || spinning) return;
+    var link = detectLink($('rodaTtUrl').value);
+    if (!link) { ttStatus('Link-nya belum dikenali. Tempel link video TikTok atau YouTube giveaway-nya ya.'); return; }
+    var keyword = String($('rodaTtKeyword').value || '').trim().toLowerCase();
+    ttBusy = true;
+    var btn = $('rodaTtFetch'); btn.disabled = true;
+    ttStatus('Mengambil komentar ' + (link.platform === 'youtube' ? 'YouTube' : 'TikTok') + '…');
+    var progress = function (fetched, unik) {
+      ttStatus('Mengambil komentar… ' + fetched + ' komentar terbaca, ' + unik + ' username unik.');
+    };
+    var job = link.platform === 'youtube'
+      ? fetchYouTube(link.id, keyword, progress)
+      : fetchTikTok(link.url, keyword, progress);
+    job.then(function (res) {
       var added = 0;
-      names.forEach(function (n) { if (manual.indexOf(n) < 0) { manual.push(n); added++; } });
+      res.entries.forEach(function (e) { if (!manualHas(e.name)) { manual.push(e); added++; } });
       renderChips(); draw();
-      if (!fetched) ttStatus('Tidak ada komentar publik yang terambil dari video itu. Cek link-nya, atau komentarnya memang masih kosong.');
-      else ttStatus('Selesai: ' + fetched + ' komentar terbaca' + (total != null ? ' dari total ±' + total : '') +
-        ', ' + names.length + ' username unik' + (keyword ? ' sesuai kata kunci' : '') +
+      if (!res.fetched) ttStatus('Tidak ada komentar publik yang terambil dari video itu. Cek link-nya, atau komentarnya memang masih kosong.');
+      else ttStatus('Selesai: ' + res.fetched + ' komentar terbaca' + (res.total != null ? ' dari total ±' + res.total : '') +
+        ', ' + res.entries.length + ' username unik' + (keyword ? ' sesuai kata kunci' : '') +
         ', ' + added + ' baru masuk roda. Ketuk PUTAR! untuk mengundi.');
     }).catch(function (e) {
       ttStatus('Gagal mengambil komentator (' + (e && e.message ? e.message : 'jaringan') +
@@ -267,15 +380,22 @@
     $('rodaAdd').addEventListener('click', function () {
       var ta = $('rodaNames');
       var names = ta.value.split(/[\n,;]+/).map(function (s) { return s.trim(); }).filter(Boolean);
-      names.forEach(function (n) { if (manual.indexOf(n) < 0) manual.push(n.slice(0, 60)); });
+      names.forEach(function (n) {
+        n = n.slice(0, 60);
+        if (!manualHas(n)) manual.push({ name: n, platform: '', username: n, comment: '', url: '' });
+      });
       ta.value = ''; renderChips(); draw();
     });
     var ttBtn = $('rodaTtFetch');
-    if (ttBtn) ttBtn.addEventListener('click', fetchTikTokCommenters);
+    if (ttBtn) ttBtn.addEventListener('click', fetchCommenters);
     $('rodaSpin').addEventListener('click', spin);
     $('rodaAgain').addEventListener('click', spin);
     $('rodaRemoveSpin').addEventListener('click', removeWinnerAndSpin);
     $('rodaHistClear').addEventListener('click', function () { saveHistory([]); renderHistory(); });
+    document.addEventListener('click', function (e) {
+      var b = e.target.closest && e.target.closest('[data-roda-copy]');
+      if (b) copyText(b.getAttribute('data-roda-copy'), b);
+    });
 
     function setMembers(list) {
       members = (list || []).map(function (m) { return { tag: m.tag, name: m.name, th: m.th }; });
