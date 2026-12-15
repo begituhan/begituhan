@@ -1039,6 +1039,7 @@ const warTitle = w => (w && w.cwl ? `CWL ronde ${w.round} · ` : '');
 function bestHits(attackers) {
   const m = {};
   (attackers || []).forEach(a => (a.attacks || []).forEach(x => {
+    if (!x.defender) return;
     const o = m[x.defender] || (m[x.defender] = { stars: 0, pct: 0, hits: [] }), s = x.stars || 0, p = Number(x.pct) || 0;
     if (s > o.stars || (s === o.stars && p > o.pct)) { o.stars = s; o.pct = p; }
     o.hits.push({ n: a.name, s, p, o: x.order || 0 });
@@ -1126,6 +1127,9 @@ function renderWarMap(war) {
   if (!war || war.state === 'notInWar') { b.innerHTML = '<div class="small">Peta war muncul saat ada war atau CWL berlangsung.</div>'; return; }
   const them = MAP.side === 'them', us = war.us || {}, th = war.them || {};
   const def = ((them ? th : us).members || []).slice().sort((a, c) => (a.pos || 0) - (c.pos || 0)), hits = bestHits((them ? us : th).members || []);
+  // Cadangan: bila serangan belum membawa defender, pakai serangan terbaik per basis dari data.
+  const atkNames = {}; ((them ? us : th).members || []).forEach(m => { atkNames[m.tag] = m.name; });
+  def.forEach(m => { if (!hits[m.tag] && m.best) hits[m.tag] = { stars: m.best.stars || 0, pct: Number(m.best.pct) || 0, hits: [{ n: atkNames[m.best.attacker] || 'serangan terbaik', s: m.best.stars || 0, p: Number(m.best.pct) || 0, o: 0 }] }; });
   const st = m => (hits[m.tag] || {}).stars || 0, done = def.filter(m => st(m) === 3).length;
   const rows = def.filter(m => !MAP.open || st(m) < 3);
   const body = rows.map(m => {

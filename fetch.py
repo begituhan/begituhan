@@ -69,10 +69,16 @@ def conv_war_side(s):
     members = []
     for m in sorted(s.get("members", []), key=lambda x: x.get("mapPosition", 0)):
         atks = [{"stars": a.get("stars"), "pct": a.get("destructionPercentage"),
-                 "order": a.get("order")} for a in m.get("attacks", [])]
+                 "order": a.get("order"), "defender": a.get("defenderTag")}
+                for a in m.get("attacks", [])]
+        boa = m.get("bestOpponentAttack") or {}
         members.append({"tag": m.get("tag"), "name": m.get("name"),
                         "th": m.get("townhallLevel"), "pos": m.get("mapPosition"),
-                        "defended": m.get("opponentAttacks", 0), "attacks": atks})
+                        "defended": m.get("opponentAttacks", 0), "attacks": atks,
+                        "best": ({"stars": boa.get("stars"),
+                                  "pct": boa.get("destructionPercentage"),
+                                  "attacker": boa.get("attackerTag")}
+                                 if boa else None)})
     return {"tag": s.get("tag"), "name": s.get("name"), "level": s.get("clanLevel"),
             "stars": s.get("stars"), "pct": s.get("destructionPercentage"),
             "attacks": s.get("attacks"), "badge": badge200(s), "members": members}
