@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T19:43:31.175780+00:00",
+ "generated": "2026-12-16T20:20:38.605977+00:00",
  "clans": {
   "#LJVCL2R2": {
    "tag": "#LJVCL2R2",
@@ -7,7 +7,7 @@
    "level": 18,
    "points": 97450,
    "type": "open",
-   "memberCount": 45,
+   "memberCount": 44,
    "warWins": 310,
    "warTies": 22,
    "warLosses": 164,
@@ -43,7 +43,7 @@
      "th": 19,
      "trophies": 310,
      "donations": 8873,
-     "received": 4766,
+     "received": 4796,
      "rank": 2,
      "capitalContributions": 0,
      "league": "Unranked",
@@ -56,7 +56,7 @@
      "name": "Sudi Yampit 劉家揚",
      "role": "admin",
      "th": 19,
-     "trophies": 277,
+     "trophies": 287,
      "donations": 3657,
      "received": 2452,
      "rank": 3,
@@ -652,10 +652,10 @@
      "leagueTierIcon": "https://api-assets.clashofclans.com/leaguetiers/125/x1c7byHQmOHQVKGxAn1sqOW2XOCzTYW-e6OKjq-FBco.png"
     },
     {
-     "tag": "#GJV90GRU2",
-     "name": "英锐曼柔",
+     "tag": "#GV88LVQQJ",
+     "name": "宏深如天",
      "role": "member",
-     "th": 6,
+     "th": 7,
      "trophies": 0,
      "donations": 0,
      "received": 0,
@@ -667,29 +667,14 @@
      "leagueTierIcon": "https://api-assets.clashofclans.com/leaguetiers/125/yyYo5DUFeFBZvmMEQh0ZxvG-1sUOZ_S3kDMB7RllXX0.png"
     },
     {
-     "tag": "#GVLY9Q82C",
-     "name": "鸿博盼丹",
+     "tag": "#GGQ9LU29U",
+     "name": "国安念芹",
      "role": "member",
-     "th": 6,
+     "th": 8,
      "trophies": 0,
      "donations": 0,
      "received": 0,
      "rank": 44,
-     "capitalContributions": 0,
-     "league": "Unranked",
-     "leagueIcon": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
-     "leagueTier": "Unranked",
-     "leagueTierIcon": "https://api-assets.clashofclans.com/leaguetiers/125/yyYo5DUFeFBZvmMEQh0ZxvG-1sUOZ_S3kDMB7RllXX0.png"
-    },
-    {
-     "tag": "#GQPL9YCQ0",
-     "name": "鑫程雁枫",
-     "role": "member",
-     "th": 6,
-     "trophies": 0,
-     "donations": 0,
-     "received": 0,
-     "rank": 45,
      "capitalContributions": 0,
      "league": "Unranked",
      "leagueIcon": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
@@ -702,7 +687,7 @@
  "wars": {
   "#LJVCL2R2": {
    "state": "inWar",
-   "fetched": "2026-12-16T19:43:31.175780+00:00",
+   "fetched": "2026-12-16T20:20:38.605977+00:00",
    "size": 40,
    "perMember": 2,
    "prepStart": "20261215T112854.000Z",
@@ -712,9 +697,9 @@
     "tag": "#LJVCL2R2",
     "name": "BIG COMBAT",
     "level": 18,
-    "stars": 81,
-    "pct": 67.5,
-    "attacks": 32,
+    "stars": 84,
+    "pct": 70.0,
+    "attacks": 33,
     "badge": "https://api-assets.clashofclans.com/badges/200/CPOBwdCpXBgjvYC5Q315l4LRCIuW-qBjSIFHrLPIikQ.png",
     "members": [
      {
@@ -822,6 +807,12 @@
         "pct": 100,
         "order": 71,
         "defender": "#GLP0CG0JG"
+       },
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 78,
+        "defender": "#GVL99PUPQ"
        }
       ],
       "best": {
@@ -1342,12 +1333,12 @@
       "name": "R-2Az",
       "th": 13,
       "pos": 33,
-      "defended": 1,
+      "defended": 2,
       "attacks": [],
       "best": {
-       "stars": 2,
-       "pct": 94,
-       "attacker": "#GC0PVGC2V"
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#2U2CVRLRJ"
       }
      },
      {
@@ -1401,9 +1392,13 @@
       "name": "Dandi DND",
       "th": 12,
       "pos": 37,
-      "defended": 0,
+      "defended": 1,
       "attacks": [],
-      "best": null
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#2U2CVRLRJ"
+      }
      },
      {
       "tag": "#QCYUP0Y0R",
@@ -1453,9 +1448,9 @@
     "tag": "#2RQPLLCQU",
     "name": "Союз СССР",
     "level": 18,
-    "stars": 113,
-    "pct": 94.85,
-    "attacks": 45,
+    "stars": 117,
+    "pct": 97.5,
+    "attacks": 47,
     "badge": "https://api-assets.clashofclans.com/badges/200/QtZgekLYUCrFjnJO7NFVd0kRgIb-RKyQYG7xMTxdr5o.png",
     "members": [
      {
@@ -1516,7 +1511,20 @@
       "th": 19,
       "pos": 3,
       "defended": 1,
-      "attacks": [],
+      "attacks": [
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 79,
+        "defender": "#Y9GGYJ8U9"
+       },
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 80,
+        "defender": "#99L829P0V"
+       }
+      ],
       "best": {
        "stars": 3,
        "pct": 100,
@@ -1873,7 +1881,7 @@
       "name": "BEAR",
       "th": 15,
       "pos": 18,
-      "defended": 0,
+      "defended": 1,
       "attacks": [
        {
         "stars": 2,
@@ -1888,7 +1896,11 @@
         "defender": "#Y22RVPUC8"
        }
       ],
-      "best": null
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#99VR88UU2"
+      }
      },
      {
       "tag": "#GJC0ULQ8G",
@@ -4365,26 +4377,6 @@
    ],
    "changes": [
     {
-     "ts": "2026-12-12T04:28:42.529228+00:00",
-     "text": "DON: CrownDisini 226 -> 320 (+94)"
-    },
-    {
-     "ts": "2026-12-12T07:40:07.780101+00:00",
-     "text": "JOIN: DIREKTUR UTAMA (YLUVJP2QC)"
-    },
-    {
-     "ts": "2026-12-12T07:40:07.780101+00:00",
-     "text": "DON: Lemon 2688 -> 2723 (+35)"
-    },
-    {
-     "ts": "2026-12-12T07:40:07.780101+00:00",
-     "text": "DON: Setya 389 -> 390 (+1)"
-    },
-    {
-     "ts": "2026-12-12T07:40:07.780101+00:00",
-     "text": "DON: Z E R O 43 -> 58 (+15)"
-    },
-    {
      "ts": "2026-12-12T09:06:43.807064+00:00",
      "text": "DON: LYRAAA 319 -> 349 (+30)"
     },
@@ -5563,6 +5555,26 @@
     {
      "ts": "2026-12-16T19:43:31.175780+00:00",
      "text": "LEFT: 龙天 (G8200PP8G)"
+    },
+    {
+     "ts": "2026-12-16T20:20:38.605977+00:00",
+     "text": "JOIN: 宏深如天 (GV88LVQQJ)"
+    },
+    {
+     "ts": "2026-12-16T20:20:38.605977+00:00",
+     "text": "JOIN: 国安念芹 (GGQ9LU29U)"
+    },
+    {
+     "ts": "2026-12-16T20:20:38.605977+00:00",
+     "text": "LEFT: 英锐曼柔 (GJV90GRU2)"
+    },
+    {
+     "ts": "2026-12-16T20:20:38.605977+00:00",
+     "text": "LEFT: 鸿博盼丹 (GVLY9Q82C)"
+    },
+    {
+     "ts": "2026-12-16T20:20:38.605977+00:00",
+     "text": "LEFT: 鑫程雁枫 (GQPL9YCQ0)"
     }
    ],
    "warlogTried": true
@@ -81099,8 +81111,8 @@
        "tag": "#99VR88UU2",
        "name": "M R A",
        "th": 19,
-       "stars": 3,
-       "attacks": 1
+       "stars": 6,
+       "attacks": 2
       },
       {
        "tag": "#8L8U0RVU2",
@@ -81363,7 +81375,7 @@
      "wars": 1,
      "cwlStars": 0,
      "donations": 8873,
-     "received": 4766,
+     "received": 4796,
      "inClan": true
     },
     "#LPQV2UJ": {
@@ -81991,7 +82003,7 @@
      "cwlStars": 0,
      "donations": 0,
      "received": 0,
-     "inClan": true
+     "inClan": false
     },
     "#GVLY9Q82C": {
      "name": "鸿博盼丹",
@@ -82002,11 +82014,33 @@
      "cwlStars": 0,
      "donations": 0,
      "received": 0,
-     "inClan": true
+     "inClan": false
     },
     "#GQPL9YCQ0": {
      "name": "鑫程雁枫",
      "th": 6,
+     "warStars": 0,
+     "warAttacks": 0,
+     "wars": 0,
+     "cwlStars": 0,
+     "donations": 0,
+     "received": 0,
+     "inClan": false
+    },
+    "#GV88LVQQJ": {
+     "name": "宏深如天",
+     "th": 7,
+     "warStars": 0,
+     "warAttacks": 0,
+     "wars": 0,
+     "cwlStars": 0,
+     "donations": 0,
+     "received": 0,
+     "inClan": true
+    },
+    "#GGQ9LU29U": {
+     "name": "国安念芹",
+     "th": 8,
      "warStars": 0,
      "warAttacks": 0,
      "wars": 0,
@@ -82028,8 +82062,8 @@
     "kind": "war",
     "end": "20261217T102854.000Z",
     "opponent": "Союз СССР",
-    "usStars": 81,
-    "themStars": 113,
+    "usStars": 84,
+    "themStars": 117,
     "size": 40,
     "perMember": 2,
     "zero": [
@@ -82142,12 +82176,6 @@
       "name": "Sudi Yampit 劉家揚",
       "th": 19,
       "pos": 5
-     },
-     {
-      "tag": "#99VR88UU2",
-      "name": "M R A",
-      "th": 19,
-      "pos": 6
      },
      {
       "tag": "#Q90RPUQV9",
