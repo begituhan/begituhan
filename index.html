@@ -86,10 +86,11 @@
       </section>
 
       <section class="pane" data-pane="war" aria-label="War" hidden>
-        <nav class="war-jump" id="warJump" aria-label="Loncat ke bagian war"><button type="button" data-jump="mapCard">Peta</button><button type="button" data-jump="rankCard">Ranking</button><button type="button" data-jump="cwlCard">CWL</button><button type="button" data-jump="oppCard">Lawan</button><button type="button" data-jump="planCard">Perencana</button><button type="button" data-jump="logCard">Riwayat</button></nav>
+        <nav class="war-jump" id="warJump" aria-label="Loncat ke bagian war"><button type="button" data-jump="mapCard">Peta</button><button type="button" data-jump="rankCard">Ranking</button><button type="button" data-jump="hangusCard">Hangus</button><button type="button" data-jump="cwlCard">CWL</button><button type="button" data-jump="oppCard">Lawan</button><button type="button" data-jump="planCard">Perencana</button><button type="button" data-jump="logCard">Riwayat</button></nav>
         <div class="card"><h2 class="label">War</h2><div id="warBox"></div></div>
         <details class="card fold" id="mapCard" open><summary>Peta war</summary><div class="fold-body" id="mapBox"></div></details>
         <details class="card fold" id="rankCard"><summary>Ranking serangan dan pertahanan</summary><div class="fold-body" id="rankBox"></div></details>
+        <details class="card fold" id="hangusCard"><summary>Serangan Hangus</summary><div class="fold-body" id="hangusBox"><p class="small">Memuat data war…</p></div></details>
         <details class="card fold" id="cwlCard" hidden><summary>Clan War League</summary><div class="fold-body" id="cwlBox"></div></details>
         <details class="card fold" id="oppCard"><summary>Analisis lawan</summary><div class="fold-body" id="oppBox"></div></details>
         <details class="card fold" id="planCard"><summary>Perencana war</summary><div class="fold-body" id="planBox"></div></details>
@@ -215,6 +216,7 @@
   <script src="assets/bagikan.js?v=20261213r3" defer></script>
   <script src="assets/roda.js?v=20261214r3" defer></script>
   <script src="assets/season.js?v=20261213r3" defer></script>
+  <script src="assets/hangus.js?v=20261217r1" defer></script>
   <script src="assets/pengumuman.js?v=20261213r3" defer></script>
   <script src="assets/back-top.js?v=20261214r1" defer></script>
   <script>
