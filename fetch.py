@@ -358,6 +358,82 @@ def update_season(old, clan, war, cwl, now_dt):
     return {"current": cur, "hallOfFame": hof[-24:]}
 
 
+# ===== Serangan Hangus -> key "hangus" di data.json =====
+# Arsip war selesai: siapa yang 0 serangan dan siapa yang cuma 1 serangan
+# (war reguler 2x, CWL 1x), plus roster untuk hitung hangus beruntun.
+# Pola sama seperti Statistik Season: war berjalan disimpan "pending",
+# diarsipkan saat warEnded atau tergantikan war baru. Mulai tercatat
+# sejak fitur dipasang; simpan 30 war terakhir.
+def hangus_snapshot(w, kind):
+    us = (w or {}).get("us") or {}
+    per = w.get("perMember") or (1 if kind == "cwl" else 2)
+    zero, one, roster = [], [], []
+    for m in us.get("members") or []:
+        if not m.get("tag"):
+            continue
+        roster.append(m["tag"])
+        used = len(m.get("attacks") or [])
+        row = {"tag": m["tag"], "name": m.get("name"),
+               "th": m.get("th"), "pos": m.get("pos")}
+        if used == 0:
+            zero.append(row)
+        elif used < per:
+            one.append(row)
+    return {"id": f"{kind}|{w.get('end')}", "kind": kind, "end": w.get("end"),
+            "opponent": ((w.get("them") or {}).get("name")),
+            "usStars": us.get("stars"),
+            "themStars": ((w.get("them") or {}).get("stars")),
+            "size": w.get("size"), "perMember": per,
+            "zero": zero, "one": one, "roster": roster}
+
+def update_hangus(old, war, cwl, now_dt):
+    hangus = old.get("hangus") if isinstance(old.get("hangus"), dict) else {}
+    wars = hangus.get("wars") if isinstance(hangus.get("wars"), list) else []
+    pending = hangus.get("pending") if isinstance(hangus.get("pending"), dict) else {}
+    started = hangus.get("startedAt") or now_dt.isoformat()
+    have = {w.get("id") for w in wars}
+
+    def archive(snap):
+        if snap and snap["id"] not in have:
+            wars.append(snap)
+            have.add(snap["id"])
+            print(f"Serangan hangus diarsipkan: vs {snap.get('opponent')} "
+                  f"(0x:{len(snap['zero'])} 1x:{len(snap['one'])})")
+
+    candidates = [("war", war)]
+    for cw in ((cwl or {}).get("wars") or {}).values():
+        candidates.append(("cwl", cw))
+    seen_keys = set()
+    for kind, w in candidates:
+        if not w or not w.get("us") or not w.get("end"):
+            continue
+        snap = hangus_snapshot(w, kind)
+        key = "war" if kind == "war" else snap["id"]
+        seen_keys.add(key)
+        state = w.get("state")
+        if state == "warEnded":
+            archive(snap)
+            pending.pop(key, None)
+        elif state == "inWar":
+            pending[key] = snap
+        elif state == "preparation" and kind == "war":
+            prev = pending.get("war")
+            if prev and prev["id"] != snap["id"]:
+                end = parse_api_dt(prev.get("end"))
+                if end and end < now_dt:
+                    archive(prev)
+                    pending.pop("war", None)
+    for key in list(pending):
+        if key in seen_keys:
+            continue
+        prev = pending[key]
+        end = parse_api_dt(prev.get("end"))
+        if end and end < now_dt:
+            archive(prev)
+            pending.pop(key, None)
+    wars.sort(key=lambda w: w.get("end") or "")
+    return {"startedAt": started, "wars": wars[-30:], "pending": pending}
+
 def conv_player(p):
     heroes, bbheroes = [], []
     for it in p.get("heroes", []):
@@ -489,6 +565,7 @@ def main():
                   sorted(clan["memberList"], key=lambda x: -x["donations"]) if m["donations"] > 0][:10]
 
     season = update_season(old, clan, war, cwl, now_dt)
+    hangus = update_hangus(old, war, cwl, now_dt)
 
     data = {"generated": now, "clans": {TAG: clan},
             "wars": {TAG: war} if war else {},
@@ -499,7 +576,7 @@ def main():
             "meta": {TAG: {"diffs": [], "weekly_top": weekly_top,
                            "changes": changes, "warlogTried": True}},
             "history": history, "historySpanHours": {TAG: 168},
-            "season": season,
+            "season": season, "hangus": hangus,
             "rules": old.get("rules") or {"minDonations": 1, "warnMissed": 2, "kickMissed": 3,
                      "minWarsPromote": 2, "strikeWarn": 2, "strikeKick": 4, "strikeWars": 10,
                      "strikeRaids": 4, "gamesCap": 4000, "gamesMin": 500},
