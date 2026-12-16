@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T22:20:31.033423+00:00",
+ "generated": "2026-12-16T22:57:03.566084+00:00",
  "clans": {
   "#LJVCL2R2": {
    "tag": "#LJVCL2R2",
@@ -717,7 +717,7 @@
  "wars": {
   "#LJVCL2R2": {
    "state": "inWar",
-   "fetched": "2026-12-16T22:20:31.033423+00:00",
+   "fetched": "2026-12-16T22:57:03.566084+00:00",
    "size": 40,
    "perMember": 2,
    "prepStart": "20261215T112854.000Z",
@@ -727,9 +727,9 @@
     "tag": "#LJVCL2R2",
     "name": "BIG COMBAT",
     "level": 18,
-    "stars": 87,
-    "pct": 72.5,
-    "attacks": 36,
+    "stars": 93,
+    "pct": 77.5,
+    "attacks": 38,
     "badge": "https://api-assets.clashofclans.com/badges/200/CPOBwdCpXBgjvYC5Q315l4LRCIuW-qBjSIFHrLPIikQ.png",
     "members": [
      {
@@ -784,6 +784,12 @@
         "pct": 100,
         "order": 23,
         "defender": "#2U2CVRLRJ"
+       },
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 87,
+        "defender": "#GJC0ULQ8G"
        }
       ],
       "best": {
@@ -1271,6 +1277,12 @@
         "pct": 100,
         "order": 85,
         "defender": "#GCVGY9P0Y"
+       },
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 86,
+        "defender": "#GVY0GRGLR"
        }
       ],
       "best": {
@@ -1957,7 +1969,7 @@
       "name": "13 РЕГИОН",
       "th": 15,
       "pos": 19,
-      "defended": 0,
+      "defended": 1,
       "attacks": [
        {
         "stars": 2,
@@ -1972,7 +1984,11 @@
         "defender": "#L0PYL0VCL"
        }
       ],
-      "best": null
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#L0PYL0VCL"
+      }
      },
      {
       "tag": "#R2QU9LLG8",
@@ -2044,9 +2060,13 @@
       "name": "DIMA",
       "th": 14,
       "pos": 23,
-      "defended": 0,
+      "defended": 1,
       "attacks": [],
-      "best": null
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#8JC0808UQ"
+      }
      },
      {
       "tag": "#GU8UYJC9Y",
@@ -81133,8 +81153,8 @@
        "tag": "#L0PYL0VCL",
        "name": "Wan.",
        "th": 19,
-       "stars": 3,
-       "attacks": 1
+       "stars": 6,
+       "attacks": 2
       },
       {
        "tag": "#9UCPCYGR2",
@@ -81301,8 +81321,8 @@
        "tag": "#8JC0808UQ",
        "name": "balon",
        "th": 15,
-       "stars": 3,
-       "attacks": 1
+       "stars": 6,
+       "attacks": 2
       },
       {
        "tag": "#QR9VQ0P88",
@@ -82116,7 +82136,7 @@
     "kind": "war",
     "end": "20261217T102854.000Z",
     "opponent": "Союз СССР",
-    "usStars": 87,
+    "usStars": 93,
     "themStars": 117,
     "size": 40,
     "perMember": 2,
@@ -82208,12 +82228,6 @@
       "pos": 2
      },
      {
-      "tag": "#L0PYL0VCL",
-      "name": "Wan.",
-      "th": 19,
-      "pos": 3
-     },
-     {
       "tag": "#LPQV2UJ",
       "name": "Sudi Yampit 劉家揚",
       "th": 19,
@@ -82278,12 +82292,6 @@
       "name": "M R A",
       "th": 16,
       "pos": 26
-     },
-     {
-      "tag": "#8JC0808UQ",
-      "name": "balon",
-      "th": 15,
-      "pos": 27
      },
      {
       "tag": "#QR9VQ0P88",
