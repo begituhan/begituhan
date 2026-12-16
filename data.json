@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T13:55:40.926995+00:00",
+ "generated": "2026-12-16T14:47:40.897136+00:00",
  "clans": {
   "#LJVCL2R2": {
    "tag": "#LJVCL2R2",
@@ -87,7 +87,7 @@
      "role": "admin",
      "th": 18,
      "trophies": 0,
-     "donations": 1695,
+     "donations": 1781,
      "received": 1604,
      "rank": 5,
      "capitalContributions": 0,
@@ -133,7 +133,7 @@
      "th": 17,
      "trophies": 0,
      "donations": 927,
-     "received": 135,
+     "received": 222,
      "rank": 8,
      "capitalContributions": 0,
      "league": "Unranked",
@@ -147,7 +147,7 @@
      "role": "member",
      "th": 19,
      "trophies": 0,
-     "donations": 89,
+     "donations": 90,
      "received": 0,
      "rank": 9,
      "capitalContributions": 0,
@@ -252,7 +252,7 @@
      "role": "member",
      "th": 15,
      "trophies": 522,
-     "donations": 1442,
+     "donations": 1596,
      "received": 214,
      "rank": 16,
      "capitalContributions": 0,
@@ -553,7 +553,7 @@
      "th": 13,
      "trophies": 47,
      "donations": 104,
-     "received": 2310,
+     "received": 2464,
      "rank": 36,
      "capitalContributions": 0,
      "league": "Unranked",
@@ -747,7 +747,7 @@
  "wars": {
   "#LJVCL2R2": {
    "state": "inWar",
-   "fetched": "2026-12-16T13:55:40.926995+00:00",
+   "fetched": "2026-12-16T14:47:40.897136+00:00",
    "size": 40,
    "perMember": 2,
    "prepStart": "20261215T112854.000Z",
@@ -757,9 +757,9 @@
     "tag": "#LJVCL2R2",
     "name": "BIG COMBAT",
     "level": 18,
-    "stars": 40,
-    "pct": 34.0,
-    "attacks": 15,
+    "stars": 43,
+    "pct": 36.5,
+    "attacks": 16,
     "badge": "https://api-assets.clashofclans.com/badges/200/CPOBwdCpXBgjvYC5Q315l4LRCIuW-qBjSIFHrLPIikQ.png",
     "members": [
      {
@@ -899,7 +899,7 @@
       "name": "LYRAAA",
       "th": 17,
       "pos": 9,
-      "defended": 0,
+      "defended": 1,
       "attacks": [
        {
         "stars": 3,
@@ -914,7 +914,11 @@
         "defender": "#QC92CCC0G"
        }
       ],
-      "best": null
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#QC92CCC0G"
+      }
      },
      {
       "tag": "#GQGY8RUC8",
@@ -967,7 +971,7 @@
       "name": "GRIM REAPER--",
       "th": 16,
       "pos": 13,
-      "defended": 0,
+      "defended": 1,
       "attacks": [
        {
         "stars": 3,
@@ -976,7 +980,11 @@
         "defender": "#GV0GL829Y"
        }
       ],
-      "best": null
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#QC92CCC0G"
+      }
      },
      {
       "tag": "#P20YU2PCL",
@@ -1031,9 +1039,13 @@
       "name": "iya",
       "th": 15,
       "pos": 18,
-      "defended": 0,
+      "defended": 1,
       "attacks": [],
-      "best": null
+      "best": {
+       "stars": 2,
+       "pct": 86,
+       "attacker": "#GVL99PUPQ"
+      }
      },
      {
       "tag": "#8GQRCY0G0",
@@ -1115,9 +1127,13 @@
       "name": "Lemon",
       "th": 14,
       "pos": 23,
-      "defended": 0,
+      "defended": 1,
       "attacks": [],
-      "best": null
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#GVL99PUPQ"
+      }
      },
      {
       "tag": "#2RJ98J2QP",
@@ -1233,7 +1249,14 @@
       "th": 13,
       "pos": 34,
       "defended": 0,
-      "attacks": [],
+      "attacks": [
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 39,
+        "defender": "#GUPJLGRQ0"
+       }
+      ],
       "best": null
      },
      {
@@ -1303,9 +1326,9 @@
     "tag": "#2RQPLLCQU",
     "name": "Союз СССР",
     "level": 18,
-    "stars": 53,
-    "pct": 44.375,
-    "attacks": 21,
+    "stars": 64,
+    "pct": 54.025,
+    "attacks": 25,
     "badge": "https://api-assets.clashofclans.com/badges/200/QtZgekLYUCrFjnJO7NFVd0kRgIb-RKyQYG7xMTxdr5o.png",
     "members": [
      {
@@ -1443,7 +1466,20 @@
       "th": 18,
       "pos": 7,
       "defended": 1,
-      "attacks": [],
+      "attacks": [
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 40,
+        "defender": "#L8UJC808U"
+       },
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 41,
+        "defender": "#LJLPV89UJ"
+       }
+      ],
       "best": {
        "stars": 3,
        "pct": 100,
@@ -1614,7 +1650,20 @@
       "th": 15,
       "pos": 18,
       "defended": 0,
-      "attacks": [],
+      "attacks": [
+       {
+        "stars": 2,
+        "pct": 86,
+        "order": 37,
+        "defender": "#GQLYQ90L0"
+       },
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 38,
+        "defender": "#Y22RVPUC8"
+       }
+      ],
       "best": null
      },
      {
@@ -1799,9 +1848,13 @@
       "name": "МИШАНЯ 79",
       "th": 13,
       "pos": 34,
-      "defended": 0,
+      "defended": 1,
       "attacks": [],
-      "best": null
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#GUPV8JJ02"
+      }
      },
      {
       "tag": "#GLUL8QLLR",
@@ -3986,7 +4039,11 @@
     ],
     [
      "天堂YMIR",
-     1695
+     1781
+    ],
+    [
+     "R-1Az",
+     1596
     ],
     [
      "DamSatoru",
@@ -3999,25 +4056,9 @@
     [
      "CrownDisini",
      1467
-    ],
-    [
-     "R-1Az",
-     1442
     ]
    ],
    "changes": [
-    {
-     "ts": "2026-12-11T09:39:44.371683+00:00",
-     "text": "JOIN: DIREKTUR UTAMA (YLUVJP2QC)"
-    },
-    {
-     "ts": "2026-12-11T09:39:44.371683+00:00",
-     "text": "DON: 天堂YMIR 1408 -> 1440 (+32)"
-    },
-    {
-     "ts": "2026-12-11T09:39:44.371683+00:00",
-     "text": "JOIN: CrownDisini (GLGG8YJVV)"
-    },
     {
      "ts": "2026-12-11T09:39:44.371683+00:00",
      "text": "DON: WhyNot#07 551 -> 611 (+60)"
@@ -5205,6 +5246,18 @@
     {
      "ts": "2026-12-16T13:55:40.926995+00:00",
      "text": "DON: Lemon 4200 -> 4230 (+30)"
+    },
+    {
+     "ts": "2026-12-16T14:47:40.897136+00:00",
+     "text": "DON: 天堂YMIR 1695 -> 1781 (+86)"
+    },
+    {
+     "ts": "2026-12-16T14:47:40.897136+00:00",
+     "text": "DON: DEAN®PRO 89 -> 90 (+1)"
+    },
+    {
+     "ts": "2026-12-16T14:47:40.897136+00:00",
+     "text": "DON: R-1Az 1442 -> 1596 (+154)"
     }
    ],
    "warlogTried": true
@@ -80921,8 +80974,8 @@
        "tag": "#GUPV8JJ02",
        "name": "Setya",
        "th": 13,
-       "stars": 0,
-       "attacks": 0
+       "stars": 3,
+       "attacks": 1
       },
       {
        "tag": "#R8RGYVYG9",
@@ -81043,7 +81096,7 @@
      "warAttacks": 2,
      "wars": 1,
      "cwlStars": 0,
-     "donations": 1695,
+     "donations": 1781,
      "received": 1604,
      "inClan": true
     },
@@ -81066,7 +81119,7 @@
      "wars": 1,
      "cwlStars": 0,
      "donations": 927,
-     "received": 135,
+     "received": 222,
      "inClan": true
     },
     "#GQGY8RUC8": {
@@ -81131,7 +81184,7 @@
      "warAttacks": 2,
      "wars": 1,
      "cwlStars": 0,
-     "donations": 1442,
+     "donations": 1596,
      "received": 214,
      "inClan": true
     },
@@ -81352,7 +81405,7 @@
      "wars": 1,
      "cwlStars": 0,
      "donations": 104,
-     "received": 2310,
+     "received": 2464,
      "inClan": true
     },
     "#R2C9CQ2V0": {
@@ -81483,7 +81536,7 @@
      "warAttacks": 0,
      "wars": 0,
      "cwlStars": 0,
-     "donations": 89,
+     "donations": 90,
      "received": 0,
      "inClan": true
     },
