@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T04:51:32.044609+00:00",
+ "generated": "2026-12-16T05:31:04.254220+00:00",
  "players": {
   "#LYP2VCU28": {
    "tag": "#LYP2VCU28",
@@ -1118,7 +1118,7 @@
    "role": "admin",
    "warPref": "in",
    "donations": 3520,
-   "received": 2172,
+   "received": 2227,
    "capital": 2058658,
    "league": "Titan League I",
    "leagueIcon": "https://api-assets.clashofclans.com/leagues/72/qVCZmeYH0lS7Gaa6YoB7LrNly7bfw7fV_d4Vp2CU-gk.png",
@@ -2228,6 +2228,1133 @@
     "Clan Wars",
     "Hungry Learner",
     "Newbie"
+   ],
+   "legend": {}
+  },
+  "#9UCPCYGR2": {
+   "tag": "#9UCPCYGR2",
+   "name": "DamSatoru",
+   "th": 19,
+   "thWeapon": null,
+   "xp": 211,
+   "trophies": 206,
+   "best": 5011,
+   "warStars": 1119,
+   "atkWins": 0,
+   "defWins": 0,
+   "role": "admin",
+   "warPref": "in",
+   "donations": 1333,
+   "received": 2952,
+   "capital": 1457996,
+   "league": "Unranked",
+   "leagueIcon": "",
+   "leagueTier": "Legend League III",
+   "leagueTierIcon": "https://api-assets.clashofclans.com/leaguetiers/125/BvEu_UE53UzADvTRiU9AdyOrlvb1RqvBmMau_uX6xm0.png",
+   "clan": {
+    "tag": "#LJVCL2R2",
+    "name": "BIG COMBAT",
+    "level": 18
+   },
+   "bbHall": 9,
+   "bbTrophies": 2849,
+   "bbBest": 3004,
+   "heroes": [
+    {
+     "n": "Barbarian King",
+     "l": 100,
+     "m": 115,
+     "eq": [
+      [
+       "Spiky Ball",
+       26,
+       27
+      ],
+      [
+       "Snake Bracelet",
+       23,
+       27
+      ]
+     ]
+    },
+    {
+     "n": "Archer Queen",
+     "l": 100,
+     "m": 115,
+     "eq": [
+      [
+       "Action Figure",
+       27,
+       27
+      ],
+      [
+       "Magic Mirror",
+       23,
+       27
+      ]
+     ]
+    },
+    {
+     "n": "Grand Warden",
+     "l": 76,
+     "m": 90,
+     "eq": [
+      [
+       "Rage Gem",
+       18,
+       18
+      ],
+      [
+       "Life Gem",
+       18,
+       18
+      ]
+     ]
+    },
+    {
+     "n": "Royal Champion",
+     "l": 52,
+     "m": 60,
+     "eq": [
+      [
+       "Rocket Spear",
+       20,
+       27
+      ],
+      [
+       "Electro Boots",
+       27,
+       27
+      ]
+     ]
+    },
+    {
+     "n": "Minion Prince",
+     "l": 87,
+     "m": 100,
+     "eq": [
+      [
+       "Meteor Staff",
+       20,
+       27
+      ],
+      [
+       "Dark Orb",
+       11,
+       18
+      ]
+     ]
+    },
+    {
+     "n": "Dragon Duke",
+     "l": 20,
+     "m": 30,
+     "eq": [
+      [
+       "Revenge Deck",
+       27,
+       27
+      ],
+      [
+       "Fire Heart",
+       18,
+       18
+      ]
+     ]
+    }
+   ],
+   "bbHeroes": [
+    {
+     "n": "Battle Machine",
+     "l": 30,
+     "m": 35,
+     "eq": []
+    },
+    {
+     "n": "Battle Copter",
+     "l": 23,
+     "m": 35,
+     "eq": []
+    }
+   ],
+   "troops": [
+    {
+     "n": "Barbarian",
+     "l": 10,
+     "m": 14
+    },
+    {
+     "n": "Archer",
+     "l": 13,
+     "m": 15
+    },
+    {
+     "n": "Goblin",
+     "l": 8,
+     "m": 11
+    },
+    {
+     "n": "Giant",
+     "l": 10,
+     "m": 15
+    },
+    {
+     "n": "Wall Breaker",
+     "l": 13,
+     "m": 15
+    },
+    {
+     "n": "Balloon",
+     "l": 12,
+     "m": 14
+    },
+    {
+     "n": "Wizard",
+     "l": 11,
+     "m": 15
+    },
+    {
+     "n": "Healer",
+     "l": 12,
+     "m": 12
+    },
+    {
+     "n": "Dragon",
+     "l": 12,
+     "m": 14
+    },
+    {
+     "n": "P.E.K.K.A",
+     "l": 10,
+     "m": 14
+    },
+    {
+     "n": "Minion",
+     "l": 13,
+     "m": 15
+    },
+    {
+     "n": "Hog Rider",
+     "l": 12,
+     "m": 16
+    },
+    {
+     "n": "Valkyrie",
+     "l": 12,
+     "m": 13
+    },
+    {
+     "n": "Golem",
+     "l": 9,
+     "m": 16
+    },
+    {
+     "n": "Witch",
+     "l": 7,
+     "m": 9
+    },
+    {
+     "n": "Lava Hound",
+     "l": 7,
+     "m": 9
+    },
+    {
+     "n": "Bowler",
+     "l": 9,
+     "m": 11
+    },
+    {
+     "n": "Baby Dragon",
+     "l": 9,
+     "m": 13
+    },
+    {
+     "n": "Miner",
+     "l": 9,
+     "m": 13
+    },
+    {
+     "n": "Super Barbarian",
+     "l": 1,
+     "m": 10
+    },
+    {
+     "n": "Super Archer",
+     "l": 1,
+     "m": 11
+    },
+    {
+     "n": "Super Wall Breaker",
+     "l": 1,
+     "m": 11
+    },
+    {
+     "n": "Super Giant",
+     "l": 1,
+     "m": 11
+    },
+    {
+     "n": "Wall Wrecker",
+     "l": 4,
+     "m": 6
+    },
+    {
+     "n": "Battle Blimp",
+     "l": 4,
+     "m": 6
+    },
+    {
+     "n": "Yeti",
+     "l": 7,
+     "m": 9
+    },
+    {
+     "n": "Sneaky Goblin",
+     "l": 1,
+     "m": 7
+    },
+    {
+     "n": "Super Miner",
+     "l": 1,
+     "m": 13
+    },
+    {
+     "n": "Rocket Balloon",
+     "l": 1,
+     "m": 10
+    },
+    {
+     "n": "Ice Golem",
+     "l": 9,
+     "m": 9
+    },
+    {
+     "n": "Electro Dragon",
+     "l": 6,
+     "m": 10
+    },
+    {
+     "n": "Stone Slammer",
+     "l": 4,
+     "m": 6
+    },
+    {
+     "n": "Inferno Dragon",
+     "l": 1,
+     "m": 13
+    },
+    {
+     "n": "Super Valkyrie",
+     "l": 1,
+     "m": 13
+    },
+    {
+     "n": "Dragon Rider",
+     "l": 5,
+     "m": 7
+    },
+    {
+     "n": "Super Witch",
+     "l": 1,
+     "m": 9
+    },
+    {
+     "n": "Siege Barracks",
+     "l": 5,
+     "m": 6
+    },
+    {
+     "n": "Ice Hound",
+     "l": 1,
+     "m": 9
+    },
+    {
+     "n": "Super Bowler",
+     "l": 1,
+     "m": 11
+    },
+    {
+     "n": "Super Dragon",
+     "l": 1,
+     "m": 12
+    },
+    {
+     "n": "Headhunter",
+     "l": 4,
+     "m": 5
+    },
+    {
+     "n": "Super Wizard",
+     "l": 1,
+     "m": 11
+    },
+    {
+     "n": "Super Minion",
+     "l": 1,
+     "m": 12
+    },
+    {
+     "n": "Log Launcher",
+     "l": 4,
+     "m": 6
+    },
+    {
+     "n": "Flame Flinger",
+     "l": 4,
+     "m": 6
+    },
+    {
+     "n": "Battle Drill",
+     "l": 4,
+     "m": 6
+    },
+    {
+     "n": "Electro Titan",
+     "l": 4,
+     "m": 6
+    },
+    {
+     "n": "Apprentice Warden",
+     "l": 4,
+     "m": 4
+    },
+    {
+     "n": "Super Hog Rider",
+     "l": 1,
+     "m": 13
+    },
+    {
+     "n": "Ruin Witch",
+     "l": 5,
+     "m": 5
+    },
+    {
+     "n": "Root Rider",
+     "l": 4,
+     "m": 5
+    },
+    {
+     "n": "Druid",
+     "l": 3,
+     "m": 7
+    },
+    {
+     "n": "Thrower",
+     "l": 5,
+     "m": 5
+    },
+    {
+     "n": "Troop Launcher",
+     "l": 4,
+     "m": 4
+    },
+    {
+     "n": "Super Yeti",
+     "l": 1,
+     "m": 9
+    },
+    {
+     "n": "Furnace",
+     "l": 4,
+     "m": 4
+    },
+    {
+     "n": "Meteor Golem",
+     "l": 4,
+     "m": 4
+    },
+    {
+     "n": "Sky Wagon",
+     "l": 2,
+     "m": 4
+    },
+    {
+     "n": "Barch Squad",
+     "l": 1,
+     "m": 3
+    },
+    {
+     "n": "Giant Wizard Squad",
+     "l": 1,
+     "m": 3
+    },
+    {
+     "n": "Wall Breaker Squad",
+     "l": 1,
+     "m": 3
+    },
+    {
+     "n": "Minion Squad",
+     "l": 1,
+     "m": 3
+    },
+    {
+     "n": "Balloon Squad",
+     "l": 1,
+     "m": 3
+    },
+    {
+     "n": "Golem Witch Squad",
+     "l": 1,
+     "m": 3
+    },
+    {
+     "n": "L.A.S.S.I",
+     "l": 11,
+     "m": 15
+    },
+    {
+     "n": "Mighty Yak",
+     "l": 13,
+     "m": 15
+    },
+    {
+     "n": "Electro Owl",
+     "l": 10,
+     "m": 15
+    },
+    {
+     "n": "Unicorn",
+     "l": 15,
+     "m": 15
+    },
+    {
+     "n": "Phoenix",
+     "l": 10,
+     "m": 10
+    },
+    {
+     "n": "Poison Lizard",
+     "l": 14,
+     "m": 15
+    },
+    {
+     "n": "Diggy",
+     "l": 10,
+     "m": 15
+    },
+    {
+     "n": "Frosty",
+     "l": 11,
+     "m": 15
+    },
+    {
+     "n": "Spirit Fox",
+     "l": 10,
+     "m": 10
+    },
+    {
+     "n": "Angry Jelly",
+     "l": 10,
+     "m": 15
+    },
+    {
+     "n": "Sneezy",
+     "l": 10,
+     "m": 10
+    },
+    {
+     "n": "Greedy Raven",
+     "l": 8,
+     "m": 10
+    }
+   ],
+   "spells": [
+    {
+     "n": "Lightning Spell",
+     "l": 10,
+     "m": 14
+    },
+    {
+     "n": "Healing Spell",
+     "l": 8,
+     "m": 13
+    },
+    {
+     "n": "Rage Spell",
+     "l": 6,
+     "m": 7
+    },
+    {
+     "n": "Jump Spell",
+     "l": 4,
+     "m": 5
+    },
+    {
+     "n": "Freeze Spell",
+     "l": 7,
+     "m": 8
+    },
+    {
+     "n": "Poison Spell",
+     "l": 11,
+     "m": 13
+    },
+    {
+     "n": "Earthquake Spell",
+     "l": 7,
+     "m": 8
+    },
+    {
+     "n": "Haste Spell",
+     "l": 5,
+     "m": 8
+    },
+    {
+     "n": "Clone Spell",
+     "l": 7,
+     "m": 9
+    },
+    {
+     "n": "Skeleton Spell",
+     "l": 5,
+     "m": 8
+    },
+    {
+     "n": "Bat Spell",
+     "l": 5,
+     "m": 9
+    },
+    {
+     "n": "Invisibility Spell",
+     "l": 4,
+     "m": 4
+    },
+    {
+     "n": "Recall Spell",
+     "l": 5,
+     "m": 7
+    },
+    {
+     "n": "Overgrowth Spell",
+     "l": 5,
+     "m": 5
+    },
+    {
+     "n": "Revive Spell",
+     "l": 5,
+     "m": 5
+    },
+    {
+     "n": "Ice Block Spell",
+     "l": 6,
+     "m": 6
+    },
+    {
+     "n": "Totem Spell",
+     "l": 5,
+     "m": 5
+    },
+    {
+     "n": "Angry Spell",
+     "l": 1,
+     "m": 4
+    },
+    {
+     "n": "Heroic Spell",
+     "l": 1,
+     "m": 4
+    }
+   ],
+   "siege": [],
+   "pets": [],
+   "super": [
+    "Super Wall Breaker"
+   ],
+   "ach": {},
+   "eqAll": [],
+   "achAll": [
+    {
+     "name": "Bigger Coffers",
+     "stars": 3,
+     "value": 19,
+     "target": 10,
+     "info": "Upgrade a Gold Storage to level 10",
+     "completionInfo": "Highest Gold Storage level: 19",
+     "village": "home"
+    },
+    {
+     "name": "Get those Goblins!",
+     "stars": 3,
+     "value": 234,
+     "target": 150,
+     "info": "Win 150 Stars on the Campaign Map",
+     "completionInfo": "Stars in Campaign Map: 234",
+     "village": "home"
+    },
+    {
+     "name": "Bigger & Better",
+     "stars": 3,
+     "value": 19,
+     "target": 8,
+     "info": "Upgrade Town Hall to level 8",
+     "completionInfo": "Current Town Hall level: 19",
+     "village": "home"
+    },
+    {
+     "name": "Nice and Tidy",
+     "stars": 3,
+     "value": 5989,
+     "target": 500,
+     "info": "Remove 500 obstacles (trees, rocks, bushes)",
+     "completionInfo": "Total obstacles removed: 5989",
+     "village": "home"
+    },
+    {
+     "name": "Discover New Troops",
+     "stars": 3,
+     "value": 1,
+     "target": 1,
+     "info": "Unlock Dragon in the Barracks",
+     "completionInfo": null,
+     "village": "home"
+    },
+    {
+     "name": "Gold Grab",
+     "stars": 3,
+     "value": 2000000000,
+     "target": 100000000,
+     "info": "Steal 100000000 Gold",
+     "completionInfo": "Total Gold looted: 2000000000",
+     "village": "home"
+    },
+    {
+     "name": "Elixir Escapade",
+     "stars": 3,
+     "value": 2000000000,
+     "target": 100000000,
+     "info": "Steal 100000000 elixir",
+     "completionInfo": "Total Elixir looted: 2000000000",
+     "village": "home"
+    },
+    {
+     "name": "Sweet Victory!",
+     "stars": 3,
+     "value": 5011,
+     "target": 1250,
+     "info": "Achieve a total of 1250 trophies in Multiplayer battles",
+     "completionInfo": "Trophy record: 5011",
+     "village": "home"
+    },
+    {
+     "name": "Empire Builder",
+     "stars": 3,
+     "value": 15,
+     "target": 4,
+     "info": "Upgrade Clan Castle to level 4",
+     "completionInfo": "Current Clan Castle level: 15",
+     "village": "home"
+    },
+    {
+     "name": "Wall Buster",
+     "stars": 3,
+     "value": 223271,
+     "target": 2000,
+     "info": "Destroy 2000 Walls in Multiplayer battles",
+     "completionInfo": "Total Walls destroyed: 223271",
+     "village": "home"
+    },
+    {
+     "name": "Humiliator",
+     "stars": 3,
+     "value": 6155,
+     "target": 2000,
+     "info": "Destroy 2000 Town Halls in Multiplayer battles",
+     "completionInfo": "Total Town Halls destroyed: 6155",
+     "village": "home"
+    },
+    {
+     "name": "Union Buster",
+     "stars": 3,
+     "value": 28116,
+     "target": 2500,
+     "info": "Destroy 2500 Builder's Huts in Multiplayer battles",
+     "completionInfo": "Total Builder's Huts destroyed: 28116",
+     "village": "home"
+    },
+    {
+     "name": "Conqueror",
+     "stars": 3,
+     "value": 6490,
+     "target": 5000,
+     "info": "Win 5000 Multiplayer battles",
+     "completionInfo": "Total multiplayer battles won: 6490",
+     "village": "home"
+    },
+    {
+     "name": "Unbreakable",
+     "stars": 2,
+     "value": 368,
+     "target": 500,
+     "info": "Successfully defend against 500 attacks",
+     "completionInfo": "Total defenses won: 368",
+     "village": "home"
+    },
+    {
+     "name": "Friend in Need",
+     "stars": 3,
+     "value": 53129,
+     "target": 25000,
+     "info": "Donate 25000 capacity worth of reinforcements to Clanmates",
+     "completionInfo": "Total capacity donated: 53129",
+     "village": "home"
+    },
+    {
+     "name": "Mortar Mauler",
+     "stars": 3,
+     "value": 23085,
+     "target": 5000,
+     "info": "Destroy 5000 Mortars in Multiplayer battles",
+     "completionInfo": "Total Mortars destroyed: 23085",
+     "village": "home"
+    },
+    {
+     "name": "Heroic Heist",
+     "stars": 3,
+     "value": 58742127,
+     "target": 1000000,
+     "info": "Steal 1000000 Dark Elixir",
+     "completionInfo": "Total Dark Elixir looted: 58742127",
+     "village": "home"
+    },
+    {
+     "name": "League All-Star",
+     "stars": 3,
+     "value": 22,
+     "target": 1,
+     "info": "Become a Champion!",
+     "completionInfo": null,
+     "village": "home"
+    },
+    {
+     "name": "X-Bow Exterminator",
+     "stars": 3,
+     "value": 21275,
+     "target": 2500,
+     "info": "Destroy 2500 X-Bows in Multiplayer battles",
+     "completionInfo": "Total X-Bows destroyed: 21275",
+     "village": "home"
+    },
+    {
+     "name": "Firefighter",
+     "stars": 3,
+     "value": 15480,
+     "target": 5000,
+     "info": "Destroy 5000 Inferno Towers in Multiplayer battles",
+     "completionInfo": "Total Inferno Towers destroyed: 15480",
+     "village": "home"
+    },
+    {
+     "name": "War Hero",
+     "stars": 3,
+     "value": 1119,
+     "target": 1000,
+     "info": "Score 1000 Stars for your clan in Clan War battles",
+     "completionInfo": "Total Stars scored for clan in Clan War battles: 1119",
+     "village": "home"
+    },
+    {
+     "name": "Clan War Wealth",
+     "stars": 3,
+     "value": 1367455165,
+     "target": 100000000,
+     "info": "Collect 100000000 Gold from the Clan Castle",
+     "completionInfo": "Total Gold collected in Clan War bonuses: 1367455165",
+     "village": "home"
+    },
+    {
+     "name": "Anti-Artillery",
+     "stars": 3,
+     "value": 4422,
+     "target": 2000,
+     "info": "Destroy 2000 Eagle or Inferno Artilleries in Multiplayer battles",
+     "completionInfo": "Total Eagle or Inferno Artilleries destroyed: 4422",
+     "village": "home"
+    },
+    {
+     "name": "Sharing is caring",
+     "stars": 2,
+     "value": 2378,
+     "target": 10000,
+     "info": "Donate 10000 Spell storage capacity worth of Spells",
+     "completionInfo": "Total Spell capacity donated: 2378",
+     "village": "home"
+    },
+    {
+     "name": "Keep Your Account Safe!",
+     "stars": 0,
+     "value": 0,
+     "target": 1,
+     "info": "Protect your Village by connecting to a social network",
+     "completionInfo": "Completed!",
+     "village": "home"
+    },
+    {
+     "name": "Master Engineering",
+     "stars": 3,
+     "value": 9,
+     "target": 8,
+     "info": "Upgrade Builder Hall to level 8",
+     "completionInfo": "Current Builder Hall level: 9",
+     "village": "builderBase"
+    },
+    {
+     "name": "Next Generation Model",
+     "stars": 3,
+     "value": 1,
+     "target": 1,
+     "info": "Unlock Power P.E.K.K.A in the Builder Barracks",
+     "completionInfo": null,
+     "village": "builderBase"
+    },
+    {
+     "name": "Un-Build It",
+     "stars": 2,
+     "value": 461,
+     "target": 2000,
+     "info": "Destroy 2000 Builder Halls in Builder Battles",
+     "completionInfo": "Total Builder Halls destroyed: 461",
+     "village": "builderBase"
+    },
+    {
+     "name": "Champion Builder",
+     "stars": 3,
+     "value": 3004,
+     "target": 3000,
+     "info": "Achieve a total of 3000 trophies in Builder Battles",
+     "completionInfo": "Builder Trophy record: 3004",
+     "village": "builderBase"
+    },
+    {
+     "name": "High Gear",
+     "stars": 3,
+     "value": 3,
+     "target": 3,
+     "info": "Gear Up 3 buildings using the Master Builder",
+     "completionInfo": "Total buildings geared up: 3",
+     "village": "builderBase"
+    },
+    {
+     "name": "Hidden Treasures",
+     "stars": 3,
+     "value": 1,
+     "target": 1,
+     "info": "Rebuild Battle Machine",
+     "completionInfo": null,
+     "village": "builderBase"
+    },
+    {
+     "name": "Games Champion",
+     "stars": 2,
+     "value": 98050,
+     "target": 100000,
+     "info": "Earn 100000 points in Clan Games",
+     "completionInfo": "Total Clan Games points: 98050",
+     "village": "home"
+    },
+    {
+     "name": "Dragon Slayer",
+     "stars": 1,
+     "value": 1,
+     "target": 1,
+     "info": "Slay the Giant Dragon on the Campaign Map",
+     "completionInfo": null,
+     "village": "home"
+    },
+    {
+     "name": "War League Legend",
+     "stars": 3,
+     "value": 311,
+     "target": 250,
+     "info": "Score 250 Stars for your clan in War League battles",
+     "completionInfo": "Total Stars scored for clan in War League battles: 311",
+     "village": "home"
+    },
+    {
+     "name": "Keep Your Account Safe!",
+     "stars": 0,
+     "value": 0,
+     "target": 1,
+     "info": "Connect your account to Supercell ID for safe keeping.",
+     "completionInfo": "Completed!",
+     "village": "home"
+    },
+    {
+     "name": "Well Seasoned",
+     "stars": 3,
+     "value": 124270,
+     "target": 50000,
+     "info": "Earn 50000 points in Season Challenges",
+     "completionInfo": "Total Season Challenges points: 124270",
+     "village": "home"
+    },
+    {
+     "name": "Shattered and Scattered",
+     "stars": 3,
+     "value": 9757,
+     "target": 4000,
+     "info": "Destroy 4000 Scattershots in Multiplayer battles",
+     "completionInfo": "Total Scattershots destroyed: 9757",
+     "village": "home"
+    },
+    {
+     "name": "Not So Easy This Time",
+     "stars": 3,
+     "value": 5447,
+     "target": 2000,
+     "info": "Destroy 2000 weaponized Town Halls in Multiplayer battles",
+     "completionInfo": "Weaponized Town Halls destroyed: 5447",
+     "village": "home"
+    },
+    {
+     "name": "Bust This!",
+     "stars": 3,
+     "value": 20739,
+     "target": 2500,
+     "info": "Destroy 2500 weaponized Builder's Huts in Multiplayer battles",
+     "completionInfo": "Total weaponized Builder's Huts destroyed: 20739",
+     "village": "home"
+    },
+    {
+     "name": "Superb Work",
+     "stars": 3,
+     "value": 503,
+     "target": 250,
+     "info": "Boost a Super Troop 250 times",
+     "completionInfo": "Total times Super Troops boosted: 503",
+     "village": "home"
+    },
+    {
+     "name": "Siege Sharer",
+     "stars": 1,
+     "value": 865,
+     "target": 1000,
+     "info": "Donate 1000 Siege Machines",
+     "completionInfo": "Total Siege Machines donated: 865",
+     "village": "home"
+    },
+    {
+     "name": "Aggressive Capitalism",
+     "stars": 3,
+     "value": 1222245,
+     "target": 1000000,
+     "info": "Loot 1000000 Capital Gold during Raid attacks",
+     "completionInfo": "Total Capital Gold looted: 1222245",
+     "village": "clanCapital"
+    },
+    {
+     "name": "Most Valuable Clanmate",
+     "stars": 2,
+     "value": 1457996,
+     "target": 2000000,
+     "info": "Contribute 2000000 Capital Gold to upgrades in the Clan Capital",
+     "completionInfo": "Total Capital Gold contributed: 1457996",
+     "village": "clanCapital"
+    },
+    {
+     "name": "Counterspell",
+     "stars": 3,
+     "value": 7621,
+     "target": 4000,
+     "info": "Destroy 4000 Spell Towers in Multiplayer Battles",
+     "completionInfo": "Total Spell Towers Destroyed: 7621",
+     "village": "home"
+    },
+    {
+     "name": "Monolith Masher",
+     "stars": 3,
+     "value": 3810,
+     "target": 2000,
+     "info": "Destroy 2000 Monoliths in Multiplayer Battles",
+     "completionInfo": "Total Monoliths Destroyed: 3810",
+     "village": "home"
+    },
+    {
+     "name": "Ungrateful Child",
+     "stars": 0,
+     "value": 0,
+     "target": 1,
+     "info": "Defeat M.O.M.M.A on the Campaign Map",
+     "completionInfo": null,
+     "village": "home"
+    },
+    {
+     "name": "Supercharger",
+     "stars": 0,
+     "value": 0,
+     "target": 5,
+     "info": "Supercharge buildings 5 times",
+     "completionInfo": "Total Supercharges: 0",
+     "village": "home"
+    },
+    {
+     "name": "Multi-Archer Tower Terminator",
+     "stars": 3,
+     "value": 8307,
+     "target": 5000,
+     "info": "Destroy 5000 Multi-Archer Towers in Multiplayer Battles",
+     "completionInfo": "Total Multi-Archer Towers Destroyed: 8307",
+     "village": "home"
+    },
+    {
+     "name": "Ricochet Cannon Crusher",
+     "stars": 3,
+     "value": 8199,
+     "target": 5000,
+     "info": "Destroy 5000 Ricochet Cannons in Multiplayer Battles",
+     "completionInfo": "Total Ricochet Cannons Destroyed: 8199",
+     "village": "home"
+    },
+    {
+     "name": "Firespitter Finisher",
+     "stars": 3,
+     "value": 4563,
+     "target": 4000,
+     "info": "Destroy 4000 Firespitters in Multiplayer Battles",
+     "completionInfo": "Total Firespitters Destroyed: 4563",
+     "village": "home"
+    },
+    {
+     "name": "Multi-Gear Tower Trampler",
+     "stars": 3,
+     "value": 2184,
+     "target": 2000,
+     "info": "Destroy 2000 Multi-Gear Towers in Multiplayer Battles",
+     "completionInfo": "Total Multi-Gear Towers Destroyed: 2184",
+     "village": "home"
+    },
+    {
+     "name": "Crafting Connoisseur",
+     "stars": 1,
+     "value": 22,
+     "target": 25,
+     "info": "Upgrade Crafted Defenses 25 times",
+     "completionInfo": "Total Crafted Defense upgrades: 22",
+     "village": "home"
+    },
+    {
+     "name": "Crafter’s Nightmare",
+     "stars": 2,
+     "value": 1094,
+     "target": 2000,
+     "info": "Destroy 2000 Crafted Defenses in Multiplayer Battles",
+     "completionInfo": "Total Crafted Defenses Destroyed: 1094",
+     "village": "home"
+    },
+    {
+     "name": "League Follower",
+     "stars": 3,
+     "value": 34,
+     "target": 12,
+     "info": "Reach League Wizard 12",
+     "completionInfo": null,
+     "village": "home"
+    }
+   ],
+   "labels": [
+    "Clan Wars",
+    "Trophy Pushing",
+    "Friendly Wars"
    ],
    "legend": {}
   },
@@ -3350,1131 +4477,6 @@
     "Clan Wars",
     "Clan War League",
     "Trophy Pushing"
-   ],
-   "legend": {}
-  },
-  "#9UCPCYGR2": {
-   "tag": "#9UCPCYGR2",
-   "name": "DamSatoru",
-   "th": 19,
-   "thWeapon": null,
-   "xp": 211,
-   "trophies": 192,
-   "best": 5011,
-   "warStars": 1119,
-   "atkWins": 0,
-   "defWins": 0,
-   "role": "admin",
-   "warPref": "in",
-   "donations": 1333,
-   "received": 2858,
-   "capital": 1457996,
-   "league": "Unranked",
-   "leagueIcon": "",
-   "leagueTier": "Legend League III",
-   "leagueTierIcon": "https://api-assets.clashofclans.com/leaguetiers/125/BvEu_UE53UzADvTRiU9AdyOrlvb1RqvBmMau_uX6xm0.png",
-   "clan": {
-    "tag": "#LJVCL2R2",
-    "name": "BIG COMBAT",
-    "level": 18
-   },
-   "bbHall": 9,
-   "bbTrophies": 2849,
-   "bbBest": 3004,
-   "heroes": [
-    {
-     "n": "Barbarian King",
-     "l": 100,
-     "m": 115,
-     "eq": [
-      [
-       "Spiky Ball",
-       26,
-       27
-      ],
-      [
-       "Earthquake Boots",
-       18,
-       18
-      ]
-     ]
-    },
-    {
-     "n": "Archer Queen",
-     "l": 100,
-     "m": 115,
-     "eq": [
-      [
-       "Healer Puppet",
-       18,
-       18
-      ],
-      [
-       "Action Figure",
-       27,
-       27
-      ]
-     ]
-    },
-    {
-     "n": "Grand Warden",
-     "l": 76,
-     "m": 90,
-     "eq": [
-      [
-       "Rage Gem",
-       18,
-       18
-      ],
-      [
-       "Life Gem",
-       18,
-       18
-      ]
-     ]
-    },
-    {
-     "n": "Royal Champion",
-     "l": 52,
-     "m": 60,
-     "eq": [
-      [
-       "Rocket Spear",
-       20,
-       27
-      ],
-      [
-       "Electro Boots",
-       27,
-       27
-      ]
-     ]
-    },
-    {
-     "n": "Minion Prince",
-     "l": 87,
-     "m": 100,
-     "eq": [
-      [
-       "Meteor Staff",
-       20,
-       27
-      ],
-      [
-       "Dark Orb",
-       11,
-       18
-      ]
-     ]
-    },
-    {
-     "n": "Dragon Duke",
-     "l": 20,
-     "m": 30,
-     "eq": [
-      [
-       "Revenge Deck",
-       27,
-       27
-      ],
-      [
-       "Fire Heart",
-       18,
-       18
-      ]
-     ]
-    }
-   ],
-   "bbHeroes": [
-    {
-     "n": "Battle Machine",
-     "l": 30,
-     "m": 35,
-     "eq": []
-    },
-    {
-     "n": "Battle Copter",
-     "l": 23,
-     "m": 35,
-     "eq": []
-    }
-   ],
-   "troops": [
-    {
-     "n": "Barbarian",
-     "l": 10,
-     "m": 14
-    },
-    {
-     "n": "Archer",
-     "l": 13,
-     "m": 15
-    },
-    {
-     "n": "Goblin",
-     "l": 8,
-     "m": 11
-    },
-    {
-     "n": "Giant",
-     "l": 10,
-     "m": 15
-    },
-    {
-     "n": "Wall Breaker",
-     "l": 13,
-     "m": 15
-    },
-    {
-     "n": "Balloon",
-     "l": 12,
-     "m": 14
-    },
-    {
-     "n": "Wizard",
-     "l": 11,
-     "m": 15
-    },
-    {
-     "n": "Healer",
-     "l": 12,
-     "m": 12
-    },
-    {
-     "n": "Dragon",
-     "l": 12,
-     "m": 14
-    },
-    {
-     "n": "P.E.K.K.A",
-     "l": 10,
-     "m": 14
-    },
-    {
-     "n": "Minion",
-     "l": 13,
-     "m": 15
-    },
-    {
-     "n": "Hog Rider",
-     "l": 12,
-     "m": 16
-    },
-    {
-     "n": "Valkyrie",
-     "l": 12,
-     "m": 13
-    },
-    {
-     "n": "Golem",
-     "l": 9,
-     "m": 16
-    },
-    {
-     "n": "Witch",
-     "l": 7,
-     "m": 9
-    },
-    {
-     "n": "Lava Hound",
-     "l": 7,
-     "m": 9
-    },
-    {
-     "n": "Bowler",
-     "l": 9,
-     "m": 11
-    },
-    {
-     "n": "Baby Dragon",
-     "l": 9,
-     "m": 13
-    },
-    {
-     "n": "Miner",
-     "l": 9,
-     "m": 13
-    },
-    {
-     "n": "Super Barbarian",
-     "l": 1,
-     "m": 10
-    },
-    {
-     "n": "Super Archer",
-     "l": 1,
-     "m": 11
-    },
-    {
-     "n": "Super Wall Breaker",
-     "l": 1,
-     "m": 11
-    },
-    {
-     "n": "Super Giant",
-     "l": 1,
-     "m": 11
-    },
-    {
-     "n": "Wall Wrecker",
-     "l": 4,
-     "m": 6
-    },
-    {
-     "n": "Battle Blimp",
-     "l": 4,
-     "m": 6
-    },
-    {
-     "n": "Yeti",
-     "l": 7,
-     "m": 9
-    },
-    {
-     "n": "Sneaky Goblin",
-     "l": 1,
-     "m": 7
-    },
-    {
-     "n": "Super Miner",
-     "l": 1,
-     "m": 13
-    },
-    {
-     "n": "Rocket Balloon",
-     "l": 1,
-     "m": 10
-    },
-    {
-     "n": "Ice Golem",
-     "l": 9,
-     "m": 9
-    },
-    {
-     "n": "Electro Dragon",
-     "l": 6,
-     "m": 10
-    },
-    {
-     "n": "Stone Slammer",
-     "l": 4,
-     "m": 6
-    },
-    {
-     "n": "Inferno Dragon",
-     "l": 1,
-     "m": 13
-    },
-    {
-     "n": "Super Valkyrie",
-     "l": 1,
-     "m": 13
-    },
-    {
-     "n": "Dragon Rider",
-     "l": 5,
-     "m": 7
-    },
-    {
-     "n": "Super Witch",
-     "l": 1,
-     "m": 9
-    },
-    {
-     "n": "Siege Barracks",
-     "l": 5,
-     "m": 6
-    },
-    {
-     "n": "Ice Hound",
-     "l": 1,
-     "m": 9
-    },
-    {
-     "n": "Super Bowler",
-     "l": 1,
-     "m": 11
-    },
-    {
-     "n": "Super Dragon",
-     "l": 1,
-     "m": 12
-    },
-    {
-     "n": "Headhunter",
-     "l": 4,
-     "m": 5
-    },
-    {
-     "n": "Super Wizard",
-     "l": 1,
-     "m": 11
-    },
-    {
-     "n": "Super Minion",
-     "l": 1,
-     "m": 12
-    },
-    {
-     "n": "Log Launcher",
-     "l": 4,
-     "m": 6
-    },
-    {
-     "n": "Flame Flinger",
-     "l": 4,
-     "m": 6
-    },
-    {
-     "n": "Battle Drill",
-     "l": 4,
-     "m": 6
-    },
-    {
-     "n": "Electro Titan",
-     "l": 4,
-     "m": 6
-    },
-    {
-     "n": "Apprentice Warden",
-     "l": 4,
-     "m": 4
-    },
-    {
-     "n": "Super Hog Rider",
-     "l": 1,
-     "m": 13
-    },
-    {
-     "n": "Ruin Witch",
-     "l": 5,
-     "m": 5
-    },
-    {
-     "n": "Root Rider",
-     "l": 4,
-     "m": 5
-    },
-    {
-     "n": "Druid",
-     "l": 3,
-     "m": 7
-    },
-    {
-     "n": "Thrower",
-     "l": 5,
-     "m": 5
-    },
-    {
-     "n": "Troop Launcher",
-     "l": 4,
-     "m": 4
-    },
-    {
-     "n": "Super Yeti",
-     "l": 1,
-     "m": 9
-    },
-    {
-     "n": "Furnace",
-     "l": 4,
-     "m": 4
-    },
-    {
-     "n": "Meteor Golem",
-     "l": 4,
-     "m": 4
-    },
-    {
-     "n": "Sky Wagon",
-     "l": 2,
-     "m": 4
-    },
-    {
-     "n": "Barch Squad",
-     "l": 1,
-     "m": 3
-    },
-    {
-     "n": "Giant Wizard Squad",
-     "l": 1,
-     "m": 3
-    },
-    {
-     "n": "Wall Breaker Squad",
-     "l": 1,
-     "m": 3
-    },
-    {
-     "n": "Minion Squad",
-     "l": 1,
-     "m": 3
-    },
-    {
-     "n": "Balloon Squad",
-     "l": 1,
-     "m": 3
-    },
-    {
-     "n": "Golem Witch Squad",
-     "l": 1,
-     "m": 3
-    },
-    {
-     "n": "L.A.S.S.I",
-     "l": 11,
-     "m": 15
-    },
-    {
-     "n": "Mighty Yak",
-     "l": 13,
-     "m": 15
-    },
-    {
-     "n": "Electro Owl",
-     "l": 10,
-     "m": 15
-    },
-    {
-     "n": "Unicorn",
-     "l": 15,
-     "m": 15
-    },
-    {
-     "n": "Phoenix",
-     "l": 10,
-     "m": 10
-    },
-    {
-     "n": "Poison Lizard",
-     "l": 14,
-     "m": 15
-    },
-    {
-     "n": "Diggy",
-     "l": 10,
-     "m": 15
-    },
-    {
-     "n": "Frosty",
-     "l": 11,
-     "m": 15
-    },
-    {
-     "n": "Spirit Fox",
-     "l": 10,
-     "m": 10
-    },
-    {
-     "n": "Angry Jelly",
-     "l": 10,
-     "m": 15
-    },
-    {
-     "n": "Sneezy",
-     "l": 10,
-     "m": 10
-    },
-    {
-     "n": "Greedy Raven",
-     "l": 8,
-     "m": 10
-    }
-   ],
-   "spells": [
-    {
-     "n": "Lightning Spell",
-     "l": 10,
-     "m": 14
-    },
-    {
-     "n": "Healing Spell",
-     "l": 8,
-     "m": 13
-    },
-    {
-     "n": "Rage Spell",
-     "l": 6,
-     "m": 7
-    },
-    {
-     "n": "Jump Spell",
-     "l": 4,
-     "m": 5
-    },
-    {
-     "n": "Freeze Spell",
-     "l": 7,
-     "m": 8
-    },
-    {
-     "n": "Poison Spell",
-     "l": 11,
-     "m": 13
-    },
-    {
-     "n": "Earthquake Spell",
-     "l": 7,
-     "m": 8
-    },
-    {
-     "n": "Haste Spell",
-     "l": 5,
-     "m": 8
-    },
-    {
-     "n": "Clone Spell",
-     "l": 7,
-     "m": 9
-    },
-    {
-     "n": "Skeleton Spell",
-     "l": 5,
-     "m": 8
-    },
-    {
-     "n": "Bat Spell",
-     "l": 5,
-     "m": 9
-    },
-    {
-     "n": "Invisibility Spell",
-     "l": 4,
-     "m": 4
-    },
-    {
-     "n": "Recall Spell",
-     "l": 5,
-     "m": 7
-    },
-    {
-     "n": "Overgrowth Spell",
-     "l": 5,
-     "m": 5
-    },
-    {
-     "n": "Revive Spell",
-     "l": 5,
-     "m": 5
-    },
-    {
-     "n": "Ice Block Spell",
-     "l": 6,
-     "m": 6
-    },
-    {
-     "n": "Totem Spell",
-     "l": 5,
-     "m": 5
-    },
-    {
-     "n": "Angry Spell",
-     "l": 1,
-     "m": 4
-    },
-    {
-     "n": "Heroic Spell",
-     "l": 1,
-     "m": 4
-    }
-   ],
-   "siege": [],
-   "pets": [],
-   "super": [],
-   "ach": {},
-   "eqAll": [],
-   "achAll": [
-    {
-     "name": "Bigger Coffers",
-     "stars": 3,
-     "value": 19,
-     "target": 10,
-     "info": "Upgrade a Gold Storage to level 10",
-     "completionInfo": "Highest Gold Storage level: 19",
-     "village": "home"
-    },
-    {
-     "name": "Get those Goblins!",
-     "stars": 3,
-     "value": 234,
-     "target": 150,
-     "info": "Win 150 Stars on the Campaign Map",
-     "completionInfo": "Stars in Campaign Map: 234",
-     "village": "home"
-    },
-    {
-     "name": "Bigger & Better",
-     "stars": 3,
-     "value": 19,
-     "target": 8,
-     "info": "Upgrade Town Hall to level 8",
-     "completionInfo": "Current Town Hall level: 19",
-     "village": "home"
-    },
-    {
-     "name": "Nice and Tidy",
-     "stars": 3,
-     "value": 5989,
-     "target": 500,
-     "info": "Remove 500 obstacles (trees, rocks, bushes)",
-     "completionInfo": "Total obstacles removed: 5989",
-     "village": "home"
-    },
-    {
-     "name": "Discover New Troops",
-     "stars": 3,
-     "value": 1,
-     "target": 1,
-     "info": "Unlock Dragon in the Barracks",
-     "completionInfo": null,
-     "village": "home"
-    },
-    {
-     "name": "Gold Grab",
-     "stars": 3,
-     "value": 2000000000,
-     "target": 100000000,
-     "info": "Steal 100000000 Gold",
-     "completionInfo": "Total Gold looted: 2000000000",
-     "village": "home"
-    },
-    {
-     "name": "Elixir Escapade",
-     "stars": 3,
-     "value": 2000000000,
-     "target": 100000000,
-     "info": "Steal 100000000 elixir",
-     "completionInfo": "Total Elixir looted: 2000000000",
-     "village": "home"
-    },
-    {
-     "name": "Sweet Victory!",
-     "stars": 3,
-     "value": 5011,
-     "target": 1250,
-     "info": "Achieve a total of 1250 trophies in Multiplayer battles",
-     "completionInfo": "Trophy record: 5011",
-     "village": "home"
-    },
-    {
-     "name": "Empire Builder",
-     "stars": 3,
-     "value": 15,
-     "target": 4,
-     "info": "Upgrade Clan Castle to level 4",
-     "completionInfo": "Current Clan Castle level: 15",
-     "village": "home"
-    },
-    {
-     "name": "Wall Buster",
-     "stars": 3,
-     "value": 223234,
-     "target": 2000,
-     "info": "Destroy 2000 Walls in Multiplayer battles",
-     "completionInfo": "Total Walls destroyed: 223234",
-     "village": "home"
-    },
-    {
-     "name": "Humiliator",
-     "stars": 3,
-     "value": 6155,
-     "target": 2000,
-     "info": "Destroy 2000 Town Halls in Multiplayer battles",
-     "completionInfo": "Total Town Halls destroyed: 6155",
-     "village": "home"
-    },
-    {
-     "name": "Union Buster",
-     "stars": 3,
-     "value": 28111,
-     "target": 2500,
-     "info": "Destroy 2500 Builder's Huts in Multiplayer battles",
-     "completionInfo": "Total Builder's Huts destroyed: 28111",
-     "village": "home"
-    },
-    {
-     "name": "Conqueror",
-     "stars": 3,
-     "value": 6489,
-     "target": 5000,
-     "info": "Win 5000 Multiplayer battles",
-     "completionInfo": "Total multiplayer battles won: 6489",
-     "village": "home"
-    },
-    {
-     "name": "Unbreakable",
-     "stars": 2,
-     "value": 368,
-     "target": 500,
-     "info": "Successfully defend against 500 attacks",
-     "completionInfo": "Total defenses won: 368",
-     "village": "home"
-    },
-    {
-     "name": "Friend in Need",
-     "stars": 3,
-     "value": 53129,
-     "target": 25000,
-     "info": "Donate 25000 capacity worth of reinforcements to Clanmates",
-     "completionInfo": "Total capacity donated: 53129",
-     "village": "home"
-    },
-    {
-     "name": "Mortar Mauler",
-     "stars": 3,
-     "value": 23081,
-     "target": 5000,
-     "info": "Destroy 5000 Mortars in Multiplayer battles",
-     "completionInfo": "Total Mortars destroyed: 23081",
-     "village": "home"
-    },
-    {
-     "name": "Heroic Heist",
-     "stars": 3,
-     "value": 58733847,
-     "target": 1000000,
-     "info": "Steal 1000000 Dark Elixir",
-     "completionInfo": "Total Dark Elixir looted: 58733847",
-     "village": "home"
-    },
-    {
-     "name": "League All-Star",
-     "stars": 3,
-     "value": 22,
-     "target": 1,
-     "info": "Become a Champion!",
-     "completionInfo": null,
-     "village": "home"
-    },
-    {
-     "name": "X-Bow Exterminator",
-     "stars": 3,
-     "value": 21271,
-     "target": 2500,
-     "info": "Destroy 2500 X-Bows in Multiplayer battles",
-     "completionInfo": "Total X-Bows destroyed: 21271",
-     "village": "home"
-    },
-    {
-     "name": "Firefighter",
-     "stars": 3,
-     "value": 15477,
-     "target": 5000,
-     "info": "Destroy 5000 Inferno Towers in Multiplayer battles",
-     "completionInfo": "Total Inferno Towers destroyed: 15477",
-     "village": "home"
-    },
-    {
-     "name": "War Hero",
-     "stars": 3,
-     "value": 1119,
-     "target": 1000,
-     "info": "Score 1000 Stars for your clan in Clan War battles",
-     "completionInfo": "Total Stars scored for clan in Clan War battles: 1119",
-     "village": "home"
-    },
-    {
-     "name": "Clan War Wealth",
-     "stars": 3,
-     "value": 1367455165,
-     "target": 100000000,
-     "info": "Collect 100000000 Gold from the Clan Castle",
-     "completionInfo": "Total Gold collected in Clan War bonuses: 1367455165",
-     "village": "home"
-    },
-    {
-     "name": "Anti-Artillery",
-     "stars": 3,
-     "value": 4422,
-     "target": 2000,
-     "info": "Destroy 2000 Eagle or Inferno Artilleries in Multiplayer battles",
-     "completionInfo": "Total Eagle or Inferno Artilleries destroyed: 4422",
-     "village": "home"
-    },
-    {
-     "name": "Sharing is caring",
-     "stars": 2,
-     "value": 2378,
-     "target": 10000,
-     "info": "Donate 10000 Spell storage capacity worth of Spells",
-     "completionInfo": "Total Spell capacity donated: 2378",
-     "village": "home"
-    },
-    {
-     "name": "Keep Your Account Safe!",
-     "stars": 0,
-     "value": 0,
-     "target": 1,
-     "info": "Protect your Village by connecting to a social network",
-     "completionInfo": "Completed!",
-     "village": "home"
-    },
-    {
-     "name": "Master Engineering",
-     "stars": 3,
-     "value": 9,
-     "target": 8,
-     "info": "Upgrade Builder Hall to level 8",
-     "completionInfo": "Current Builder Hall level: 9",
-     "village": "builderBase"
-    },
-    {
-     "name": "Next Generation Model",
-     "stars": 3,
-     "value": 1,
-     "target": 1,
-     "info": "Unlock Power P.E.K.K.A in the Builder Barracks",
-     "completionInfo": null,
-     "village": "builderBase"
-    },
-    {
-     "name": "Un-Build It",
-     "stars": 2,
-     "value": 461,
-     "target": 2000,
-     "info": "Destroy 2000 Builder Halls in Builder Battles",
-     "completionInfo": "Total Builder Halls destroyed: 461",
-     "village": "builderBase"
-    },
-    {
-     "name": "Champion Builder",
-     "stars": 3,
-     "value": 3004,
-     "target": 3000,
-     "info": "Achieve a total of 3000 trophies in Builder Battles",
-     "completionInfo": "Builder Trophy record: 3004",
-     "village": "builderBase"
-    },
-    {
-     "name": "High Gear",
-     "stars": 3,
-     "value": 3,
-     "target": 3,
-     "info": "Gear Up 3 buildings using the Master Builder",
-     "completionInfo": "Total buildings geared up: 3",
-     "village": "builderBase"
-    },
-    {
-     "name": "Hidden Treasures",
-     "stars": 3,
-     "value": 1,
-     "target": 1,
-     "info": "Rebuild Battle Machine",
-     "completionInfo": null,
-     "village": "builderBase"
-    },
-    {
-     "name": "Games Champion",
-     "stars": 2,
-     "value": 98050,
-     "target": 100000,
-     "info": "Earn 100000 points in Clan Games",
-     "completionInfo": "Total Clan Games points: 98050",
-     "village": "home"
-    },
-    {
-     "name": "Dragon Slayer",
-     "stars": 1,
-     "value": 1,
-     "target": 1,
-     "info": "Slay the Giant Dragon on the Campaign Map",
-     "completionInfo": null,
-     "village": "home"
-    },
-    {
-     "name": "War League Legend",
-     "stars": 3,
-     "value": 311,
-     "target": 250,
-     "info": "Score 250 Stars for your clan in War League battles",
-     "completionInfo": "Total Stars scored for clan in War League battles: 311",
-     "village": "home"
-    },
-    {
-     "name": "Keep Your Account Safe!",
-     "stars": 0,
-     "value": 0,
-     "target": 1,
-     "info": "Connect your account to Supercell ID for safe keeping.",
-     "completionInfo": "Completed!",
-     "village": "home"
-    },
-    {
-     "name": "Well Seasoned",
-     "stars": 3,
-     "value": 124270,
-     "target": 50000,
-     "info": "Earn 50000 points in Season Challenges",
-     "completionInfo": "Total Season Challenges points: 124270",
-     "village": "home"
-    },
-    {
-     "name": "Shattered and Scattered",
-     "stars": 3,
-     "value": 9755,
-     "target": 4000,
-     "info": "Destroy 4000 Scattershots in Multiplayer battles",
-     "completionInfo": "Total Scattershots destroyed: 9755",
-     "village": "home"
-    },
-    {
-     "name": "Not So Easy This Time",
-     "stars": 3,
-     "value": 5447,
-     "target": 2000,
-     "info": "Destroy 2000 weaponized Town Halls in Multiplayer battles",
-     "completionInfo": "Weaponized Town Halls destroyed: 5447",
-     "village": "home"
-    },
-    {
-     "name": "Bust This!",
-     "stars": 3,
-     "value": 20734,
-     "target": 2500,
-     "info": "Destroy 2500 weaponized Builder's Huts in Multiplayer battles",
-     "completionInfo": "Total weaponized Builder's Huts destroyed: 20734",
-     "village": "home"
-    },
-    {
-     "name": "Superb Work",
-     "stars": 3,
-     "value": 502,
-     "target": 250,
-     "info": "Boost a Super Troop 250 times",
-     "completionInfo": "Total times Super Troops boosted: 502",
-     "village": "home"
-    },
-    {
-     "name": "Siege Sharer",
-     "stars": 1,
-     "value": 865,
-     "target": 1000,
-     "info": "Donate 1000 Siege Machines",
-     "completionInfo": "Total Siege Machines donated: 865",
-     "village": "home"
-    },
-    {
-     "name": "Aggressive Capitalism",
-     "stars": 3,
-     "value": 1222245,
-     "target": 1000000,
-     "info": "Loot 1000000 Capital Gold during Raid attacks",
-     "completionInfo": "Total Capital Gold looted: 1222245",
-     "village": "clanCapital"
-    },
-    {
-     "name": "Most Valuable Clanmate",
-     "stars": 2,
-     "value": 1457996,
-     "target": 2000000,
-     "info": "Contribute 2000000 Capital Gold to upgrades in the Clan Capital",
-     "completionInfo": "Total Capital Gold contributed: 1457996",
-     "village": "clanCapital"
-    },
-    {
-     "name": "Counterspell",
-     "stars": 3,
-     "value": 7620,
-     "target": 4000,
-     "info": "Destroy 4000 Spell Towers in Multiplayer Battles",
-     "completionInfo": "Total Spell Towers Destroyed: 7620",
-     "village": "home"
-    },
-    {
-     "name": "Monolith Masher",
-     "stars": 3,
-     "value": 3809,
-     "target": 2000,
-     "info": "Destroy 2000 Monoliths in Multiplayer Battles",
-     "completionInfo": "Total Monoliths Destroyed: 3809",
-     "village": "home"
-    },
-    {
-     "name": "Ungrateful Child",
-     "stars": 0,
-     "value": 0,
-     "target": 1,
-     "info": "Defeat M.O.M.M.A on the Campaign Map",
-     "completionInfo": null,
-     "village": "home"
-    },
-    {
-     "name": "Supercharger",
-     "stars": 0,
-     "value": 0,
-     "target": 5,
-     "info": "Supercharge buildings 5 times",
-     "completionInfo": "Total Supercharges: 0",
-     "village": "home"
-    },
-    {
-     "name": "Multi-Archer Tower Terminator",
-     "stars": 3,
-     "value": 8304,
-     "target": 5000,
-     "info": "Destroy 5000 Multi-Archer Towers in Multiplayer Battles",
-     "completionInfo": "Total Multi-Archer Towers Destroyed: 8304",
-     "village": "home"
-    },
-    {
-     "name": "Ricochet Cannon Crusher",
-     "stars": 3,
-     "value": 8197,
-     "target": 5000,
-     "info": "Destroy 5000 Ricochet Cannons in Multiplayer Battles",
-     "completionInfo": "Total Ricochet Cannons Destroyed: 8197",
-     "village": "home"
-    },
-    {
-     "name": "Firespitter Finisher",
-     "stars": 3,
-     "value": 4561,
-     "target": 4000,
-     "info": "Destroy 4000 Firespitters in Multiplayer Battles",
-     "completionInfo": "Total Firespitters Destroyed: 4561",
-     "village": "home"
-    },
-    {
-     "name": "Multi-Gear Tower Trampler",
-     "stars": 3,
-     "value": 2183,
-     "target": 2000,
-     "info": "Destroy 2000 Multi-Gear Towers in Multiplayer Battles",
-     "completionInfo": "Total Multi-Gear Towers Destroyed: 2183",
-     "village": "home"
-    },
-    {
-     "name": "Crafting Connoisseur",
-     "stars": 1,
-     "value": 22,
-     "target": 25,
-     "info": "Upgrade Crafted Defenses 25 times",
-     "completionInfo": "Total Crafted Defense upgrades: 22",
-     "village": "home"
-    },
-    {
-     "name": "Crafter’s Nightmare",
-     "stars": 2,
-     "value": 1093,
-     "target": 2000,
-     "info": "Destroy 2000 Crafted Defenses in Multiplayer Battles",
-     "completionInfo": "Total Crafted Defenses Destroyed: 1093",
-     "village": "home"
-    },
-    {
-     "name": "League Follower",
-     "stars": 3,
-     "value": 34,
-     "target": 12,
-     "info": "Reach League Wizard 12",
-     "completionInfo": null,
-     "village": "home"
-    }
-   ],
-   "labels": [
-    "Clan Wars",
-    "Trophy Pushing",
-    "Friendly Wars"
    ],
    "legend": {}
   },
@@ -19861,7 +19863,7 @@
    "defWins": 0,
    "role": "admin",
    "warPref": "in",
-   "donations": 531,
+   "donations": 680,
    "received": 492,
    "capital": 767154,
    "league": "Unranked",
@@ -20448,10 +20450,10 @@
     {
      "name": "Nice and Tidy",
      "stars": 3,
-     "value": 1137,
+     "value": 1139,
      "target": 500,
      "info": "Remove 500 obstacles (trees, rocks, bushes)",
-     "completionInfo": "Total obstacles removed: 1137",
+     "completionInfo": "Total obstacles removed: 1139",
      "village": "home"
     },
     {
@@ -20547,10 +20549,10 @@
     {
      "name": "Friend in Need",
      "stars": 2,
-     "value": 21259,
+     "value": 21374,
      "target": 25000,
      "info": "Donate 25000 capacity worth of reinforcements to Clanmates",
-     "completionInfo": "Total capacity donated: 21259",
+     "completionInfo": "Total capacity donated: 21374",
      "village": "home"
     },
     {
@@ -20610,10 +20612,10 @@
     {
      "name": "Clan War Wealth",
      "stars": 3,
-     "value": 764549374,
+     "value": 771449734,
      "target": 100000000,
      "info": "Collect 100000000 Gold from the Clan Castle",
-     "completionInfo": "Total Gold collected in Clan War bonuses: 764549374",
+     "completionInfo": "Total Gold collected in Clan War bonuses: 771449734",
      "village": "home"
     },
     {
@@ -20628,10 +20630,10 @@
     {
      "name": "Sharing is caring",
      "stars": 1,
-     "value": 877,
+     "value": 881,
      "target": 2000,
      "info": "Donate 2000 Spell storage capacity worth of Spells",
-     "completionInfo": "Total Spell capacity donated: 877",
+     "completionInfo": "Total Spell capacity donated: 881",
      "village": "home"
     },
     {
@@ -20736,10 +20738,10 @@
     {
      "name": "Well Seasoned",
      "stars": 3,
-     "value": 115775,
+     "value": 115855,
      "target": 50000,
      "info": "Earn 50000 points in Season Challenges",
-     "completionInfo": "Total Season Challenges points: 115775",
+     "completionInfo": "Total Season Challenges points: 115855",
      "village": "home"
     },
     {
@@ -20781,10 +20783,10 @@
     {
      "name": "Siege Sharer",
      "stars": 1,
-     "value": 155,
+     "value": 156,
      "target": 1000,
      "info": "Donate 1000 Siege Machines",
-     "completionInfo": "Total Siege Machines donated: 155",
+     "completionInfo": "Total Siege Machines donated: 156",
      "village": "home"
     },
     {
@@ -23064,7 +23066,7 @@
    "heroes": [
     {
      "n": "Barbarian King",
-     "l": 74,
+     "l": 75,
      "m": 115,
      "eq": [
       [
@@ -23327,7 +23329,7 @@
     },
     {
      "n": "Ice Golem",
-     "l": 6,
+     "l": 7,
      "m": 9
     },
     {
@@ -23452,7 +23454,7 @@
     },
     {
      "n": "L.A.S.S.I",
-     "l": 7,
+     "l": 8,
      "m": 15
     },
     {
@@ -23658,37 +23660,37 @@
     {
      "name": "Wall Buster",
      "stars": 3,
-     "value": 92403,
+     "value": 92468,
      "target": 2000,
      "info": "Destroy 2000 Walls in Multiplayer battles",
-     "completionInfo": "Total Walls destroyed: 92403",
+     "completionInfo": "Total Walls destroyed: 92468",
      "village": "home"
     },
     {
      "name": "Humiliator",
      "stars": 3,
-     "value": 3044,
+     "value": 3045,
      "target": 2000,
      "info": "Destroy 2000 Town Halls in Multiplayer battles",
-     "completionInfo": "Total Town Halls destroyed: 3044",
+     "completionInfo": "Total Town Halls destroyed: 3045",
      "village": "home"
     },
     {
      "name": "Union Buster",
      "stars": 3,
-     "value": 15136,
+     "value": 15141,
      "target": 2500,
      "info": "Destroy 2500 Builder's Huts in Multiplayer battles",
-     "completionInfo": "Total Builder's Huts destroyed: 15136",
+     "completionInfo": "Total Builder's Huts destroyed: 15141",
      "village": "home"
     },
     {
      "name": "Conqueror",
      "stars": 2,
-     "value": 4039,
+     "value": 4040,
      "target": 5000,
      "info": "Win 5000 Multiplayer battles",
-     "completionInfo": "Total multiplayer battles won: 4039",
+     "completionInfo": "Total multiplayer battles won: 4040",
      "village": "home"
     },
     {
@@ -23712,19 +23714,19 @@
     {
      "name": "Mortar Mauler",
      "stars": 3,
-     "value": 12637,
+     "value": 12641,
      "target": 5000,
      "info": "Destroy 5000 Mortars in Multiplayer battles",
-     "completionInfo": "Total Mortars destroyed: 12637",
+     "completionInfo": "Total Mortars destroyed: 12641",
      "village": "home"
     },
     {
      "name": "Heroic Heist",
      "stars": 3,
-     "value": 18385495,
+     "value": 18396607,
      "target": 1000000,
      "info": "Steal 1000000 Dark Elixir",
-     "completionInfo": "Total Dark Elixir looted: 18385495",
+     "completionInfo": "Total Dark Elixir looted: 18396607",
      "village": "home"
     },
     {
@@ -23739,19 +23741,19 @@
     {
      "name": "X-Bow Exterminator",
      "stars": 3,
-     "value": 8388,
+     "value": 8392,
      "target": 2500,
      "info": "Destroy 2500 X-Bows in Multiplayer battles",
-     "completionInfo": "Total X-Bows destroyed: 8388",
+     "completionInfo": "Total X-Bows destroyed: 8392",
      "village": "home"
     },
     {
      "name": "Firefighter",
      "stars": 3,
-     "value": 5124,
+     "value": 5127,
      "target": 5000,
      "info": "Destroy 5000 Inferno Towers in Multiplayer battles",
-     "completionInfo": "Total Inferno Towers destroyed: 5124",
+     "completionInfo": "Total Inferno Towers destroyed: 5127",
      "village": "home"
     },
     {
@@ -23775,10 +23777,10 @@
     {
      "name": "Anti-Artillery",
      "stars": 2,
-     "value": 1761,
+     "value": 1762,
      "target": 2000,
      "info": "Destroy 2000 Eagle or Inferno Artilleries in Multiplayer battles",
-     "completionInfo": "Total Eagle or Inferno Artilleries destroyed: 1761",
+     "completionInfo": "Total Eagle or Inferno Artilleries destroyed: 1762",
      "village": "home"
     },
     {
@@ -23892,37 +23894,37 @@
     {
      "name": "Well Seasoned",
      "stars": 3,
-     "value": 136810,
+     "value": 136850,
      "target": 50000,
      "info": "Earn 50000 points in Season Challenges",
-     "completionInfo": "Total Season Challenges points: 136810",
+     "completionInfo": "Total Season Challenges points: 136850",
      "village": "home"
     },
     {
      "name": "Shattered and Scattered",
      "stars": 2,
-     "value": 2669,
+     "value": 2671,
      "target": 4000,
      "info": "Destroy 4000 Scattershots in Multiplayer battles",
-     "completionInfo": "Total Scattershots destroyed: 2669",
+     "completionInfo": "Total Scattershots destroyed: 2671",
      "village": "home"
     },
     {
      "name": "Not So Easy This Time",
      "stars": 2,
-     "value": 1492,
+     "value": 1493,
      "target": 2000,
      "info": "Destroy 2000 weaponized Town Halls in Multiplayer battles",
-     "completionInfo": "Weaponized Town Halls destroyed: 1492",
+     "completionInfo": "Weaponized Town Halls destroyed: 1493",
      "village": "home"
     },
     {
      "name": "Bust This!",
      "stars": 3,
-     "value": 3665,
+     "value": 3670,
      "target": 2500,
      "info": "Destroy 2500 weaponized Builder's Huts in Multiplayer battles",
-     "completionInfo": "Total weaponized Builder's Huts destroyed: 3665",
+     "completionInfo": "Total weaponized Builder's Huts destroyed: 3670",
      "village": "home"
     },
     {
@@ -23964,19 +23966,19 @@
     {
      "name": "Counterspell",
      "stars": 2,
-     "value": 552,
+     "value": 554,
      "target": 4000,
      "info": "Destroy 4000 Spell Towers in Multiplayer Battles",
-     "completionInfo": "Total Spell Towers Destroyed: 552",
+     "completionInfo": "Total Spell Towers Destroyed: 554",
      "village": "home"
     },
     {
      "name": "Monolith Masher",
      "stars": 2,
-     "value": 277,
+     "value": 278,
      "target": 2000,
      "info": "Destroy 2000 Monoliths in Multiplayer Battles",
-     "completionInfo": "Total Monoliths Destroyed: 277",
+     "completionInfo": "Total Monoliths Destroyed: 278",
      "village": "home"
     },
     {
@@ -24045,10 +24047,10 @@
     {
      "name": "Crafter’s Nightmare",
      "stars": 2,
-     "value": 472,
+     "value": 473,
      "target": 2000,
      "info": "Destroy 2000 Crafted Defenses in Multiplayer Battles",
-     "completionInfo": "Total Crafted Defenses Destroyed: 472",
+     "completionInfo": "Total Crafted Defenses Destroyed: 473",
      "village": "home"
     },
     {
@@ -37343,10 +37345,10 @@
     {
      "name": "Unbreakable",
      "stars": 1,
-     "value": 21,
+     "value": 22,
      "target": 250,
      "info": "Successfully defend against 250 attacks",
-     "completionInfo": "Total defenses won: 21",
+     "completionInfo": "Total defenses won: 22",
      "village": "home"
     },
     {
