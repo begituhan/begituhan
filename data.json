@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T21:04:05.957391+00:00",
+ "generated": "2026-12-16T21:44:08.155997+00:00",
  "clans": {
   "#LJVCL2R2": {
    "tag": "#LJVCL2R2",
@@ -7,7 +7,7 @@
    "level": 18,
    "points": 97450,
    "type": "open",
-   "memberCount": 43,
+   "memberCount": 42,
    "warWins": 310,
    "warTies": 22,
    "warLosses": 164,
@@ -42,8 +42,8 @@
      "role": "leader",
      "th": 19,
      "trophies": 310,
-     "donations": 8873,
-     "received": 4796,
+     "donations": 8933,
+     "received": 4856,
      "rank": 2,
      "capitalContributions": 0,
      "league": "Unranked",
@@ -73,7 +73,7 @@
      "th": 19,
      "trophies": 268,
      "donations": 1495,
-     "received": 3108,
+     "received": 3168,
      "rank": 4,
      "capitalContributions": 0,
      "league": "Unranked",
@@ -116,7 +116,7 @@
      "name": "Wan.",
      "role": "admin",
      "th": 19,
-     "trophies": 761,
+     "trophies": 780,
      "donations": 602,
      "received": 1562,
      "rank": 7,
@@ -236,8 +236,8 @@
      "name": "R-1Az",
      "role": "admin",
      "th": 15,
-     "trophies": 522,
-     "donations": 3604,
+     "trophies": 550,
+     "donations": 3664,
      "received": 214,
      "rank": 15,
      "capitalContributions": 0,
@@ -650,21 +650,6 @@
      "leagueIcon": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
      "leagueTier": "Archer League 7",
      "leagueTierIcon": "https://api-assets.clashofclans.com/leaguetiers/125/x1c7byHQmOHQVKGxAn1sqOW2XOCzTYW-e6OKjq-FBco.png"
-    },
-    {
-     "tag": "#GJCYVJR2Q",
-     "name": "宏胜依萱",
-     "role": "member",
-     "th": 6,
-     "trophies": 0,
-     "donations": 0,
-     "received": 0,
-     "rank": 43,
-     "capitalContributions": 0,
-     "league": "Unranked",
-     "leagueIcon": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
-     "leagueTier": "Unranked",
-     "leagueTierIcon": "https://api-assets.clashofclans.com/leaguetiers/125/yyYo5DUFeFBZvmMEQh0ZxvG-1sUOZ_S3kDMB7RllXX0.png"
     }
    ]
   }
@@ -672,7 +657,7 @@
  "wars": {
   "#LJVCL2R2": {
    "state": "inWar",
-   "fetched": "2026-12-16T21:04:05.957391+00:00",
+   "fetched": "2026-12-16T21:44:08.155997+00:00",
    "size": 40,
    "perMember": 2,
    "prepStart": "20261215T112854.000Z",
@@ -684,7 +669,7 @@
     "level": 18,
     "stars": 84,
     "pct": 70.0,
-    "attacks": 33,
+    "attacks": 35,
     "badge": "https://api-assets.clashofclans.com/badges/200/CPOBwdCpXBgjvYC5Q315l4LRCIuW-qBjSIFHrLPIikQ.png",
     "members": [
      {
@@ -753,7 +738,20 @@
       "th": 19,
       "pos": 4,
       "defended": 2,
-      "attacks": [],
+      "attacks": [
+       {
+        "stars": 1,
+        "pct": 45,
+        "order": 81,
+        "defender": "#GLP0CG0JG"
+       },
+       {
+        "stars": 2,
+        "pct": 58,
+        "order": 82,
+        "defender": "#G9JRP9URC"
+       }
+      ],
       "best": {
        "stars": 3,
        "pct": 100,
@@ -1521,7 +1519,7 @@
       "name": "Коломна",
       "th": 18,
       "pos": 4,
-      "defended": 2,
+      "defended": 3,
       "attacks": [
        {
         "stars": 2,
@@ -1541,7 +1539,7 @@
       "name": "Шрам Up",
       "th": 18,
       "pos": 5,
-      "defended": 2,
+      "defended": 3,
       "attacks": [
        {
         "stars": 3,
@@ -4321,19 +4319,19 @@
    "weekly_top": [
     [
      "M R A",
-     8873
+     8933
     ],
     [
      "Lemon",
      4230
     ],
     [
-     "Sudi Yampit 劉家揚",
-     3657
+     "R-1Az",
+     3664
     ],
     [
-     "R-1Az",
-     3604
+     "Sudi Yampit 劉家揚",
+     3657
     ],
     [
      "Mr. Shadow",
@@ -4361,18 +4359,6 @@
     ]
    ],
    "changes": [
-    {
-     "ts": "2026-12-12T10:29:51.007554+00:00",
-     "text": "DON: M R A 6394 -> 6397 (+3)"
-    },
-    {
-     "ts": "2026-12-12T10:29:51.007554+00:00",
-     "text": "DON: ★Warrior Empire 251 -> 363 (+112)"
-    },
-    {
-     "ts": "2026-12-12T10:29:51.007554+00:00",
-     "text": "DON: Sudi Yampit 劉家揚 2652 -> 2746 (+94)"
-    },
     {
      "ts": "2026-12-12T10:29:51.007554+00:00",
      "text": "DON: Crownoside 95 -> 159 (+64)"
@@ -5560,6 +5546,18 @@
     {
      "ts": "2026-12-16T21:04:05.957391+00:00",
      "text": "LEFT: 国安念芹 (GGQ9LU29U)"
+    },
+    {
+     "ts": "2026-12-16T21:44:08.155997+00:00",
+     "text": "DON: M R A 8873 -> 8933 (+60)"
+    },
+    {
+     "ts": "2026-12-16T21:44:08.155997+00:00",
+     "text": "DON: R-1Az 3604 -> 3664 (+60)"
+    },
+    {
+     "ts": "2026-12-16T21:44:08.155997+00:00",
+     "text": "LEFT: 宏胜依萱 (GJCYVJR2Q)"
     }
    ],
    "warlogTried": true
@@ -81058,8 +81056,8 @@
        "tag": "#9UCPCYGR2",
        "name": "DamSatoru",
        "th": 19,
-       "stars": 0,
-       "attacks": 0
+       "stars": 3,
+       "attacks": 2
       },
       {
        "tag": "#LPQV2UJ",
@@ -81335,8 +81333,8 @@
      "warAttacks": 2,
      "wars": 1,
      "cwlStars": 0,
-     "donations": 8873,
-     "received": 4796,
+     "donations": 8933,
+     "received": 4856,
      "inClan": true
     },
     "#LPQV2UJ": {
@@ -81358,7 +81356,7 @@
      "wars": 1,
      "cwlStars": 0,
      "donations": 1495,
-     "received": 3108,
+     "received": 3168,
      "inClan": true
     },
     "#G9U8GCGYG": {
@@ -81478,7 +81476,7 @@
      "warAttacks": 2,
      "wars": 1,
      "cwlStars": 0,
-     "donations": 3604,
+     "donations": 3664,
      "received": 214,
      "inClan": true
     },
@@ -82019,7 +82017,7 @@
      "cwlStars": 0,
      "donations": 0,
      "received": 0,
-     "inClan": true
+     "inClan": false
     }
    }
   },
@@ -82039,12 +82037,6 @@
     "size": 40,
     "perMember": 2,
     "zero": [
-     {
-      "tag": "#9UCPCYGR2",
-      "name": "DamSatoru",
-      "th": 19,
-      "pos": 4
-     },
      {
       "tag": "#8L8U0RVU2",
       "name": "天堂YMIR",
