@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T04:14:36.746760+00:00",
+ "generated": "2026-12-17T05:03:36.672674+00:00",
  "clans": {
   "#LJVCL2R2": {
    "tag": "#LJVCL2R2",
@@ -7,7 +7,7 @@
    "level": 18,
    "points": 97450,
    "type": "open",
-   "memberCount": 40,
+   "memberCount": 41,
    "warWins": 310,
    "warTies": 22,
    "warLosses": 164,
@@ -17,7 +17,7 @@
    "warLeague": "Gold League I",
    "requiredTH": 6,
    "requiredTrophies": 1200,
-   "capitalHall": 9,
+   "capitalHall": 10,
    "capitalLeague": "Unranked",
    "badge": "https://api-assets.clashofclans.com/badges/200/CPOBwdCpXBgjvYC5Q315l4LRCIuW-qBjSIFHrLPIikQ.png",
    "memberList": [
@@ -82,6 +82,21 @@
      "leagueTierIcon": "https://api-assets.clashofclans.com/leaguetiers/125/BvEu_UE53UzADvTRiU9AdyOrlvb1RqvBmMau_uX6xm0.png"
     },
     {
+     "tag": "#G9U8GCGYG",
+     "name": "Crownoside",
+     "role": "admin",
+     "th": 19,
+     "trophies": 11,
+     "donations": 1654,
+     "received": 1614,
+     "rank": 5,
+     "capitalContributions": 0,
+     "league": "Titan League I",
+     "leagueIcon": "https://api-assets.clashofclans.com/leagues/72/qVCZmeYH0lS7Gaa6YoB7LrNly7bfw7fV_d4Vp2CU-gk.png",
+     "leagueTier": "Electro League 33",
+     "leagueTierIcon": "https://api-assets.clashofclans.com/leaguetiers/125/VFqkaQimExWtSmIf9PC8WEpj4Vd58oLjPWyZqfVb5VE.png"
+    },
+    {
      "tag": "#8L8U0RVU2",
      "name": "天堂YMIR",
      "role": "admin",
@@ -89,25 +104,10 @@
      "trophies": 0,
      "donations": 1858,
      "received": 1604,
-     "rank": 5,
+     "rank": 6,
      "capitalContributions": 0,
      "league": "Unranked",
      "leagueIcon": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
-     "leagueTier": "Electro League 33",
-     "leagueTierIcon": "https://api-assets.clashofclans.com/leaguetiers/125/VFqkaQimExWtSmIf9PC8WEpj4Vd58oLjPWyZqfVb5VE.png"
-    },
-    {
-     "tag": "#G9U8GCGYG",
-     "name": "Crownoside",
-     "role": "admin",
-     "th": 19,
-     "trophies": 0,
-     "donations": 1654,
-     "received": 1614,
-     "rank": 6,
-     "capitalContributions": 0,
-     "league": "Titan League I",
-     "leagueIcon": "https://api-assets.clashofclans.com/leagues/72/qVCZmeYH0lS7Gaa6YoB7LrNly7bfw7fV_d4Vp2CU-gk.png",
      "leagueTier": "Electro League 33",
      "leagueTierIcon": "https://api-assets.clashofclans.com/leaguetiers/125/VFqkaQimExWtSmIf9PC8WEpj4Vd58oLjPWyZqfVb5VE.png"
     },
@@ -193,7 +193,7 @@
      "th": 16,
      "trophies": 490,
      "donations": 706,
-     "received": 1196,
+     "received": 1248,
      "rank": 12,
      "capitalContributions": 0,
      "league": "Unranked",
@@ -372,7 +372,7 @@
      "role": "admin",
      "th": 14,
      "trophies": 285,
-     "donations": 4429,
+     "donations": 4553,
      "received": 1370,
      "rank": 24,
      "capitalContributions": 0,
@@ -536,9 +536,9 @@
      "name": "Dandi DND",
      "role": "member",
      "th": 12,
-     "trophies": 279,
+     "trophies": 319,
      "donations": 145,
-     "received": 1552,
+     "received": 1624,
      "rank": 35,
      "capitalContributions": 0,
      "league": "Unranked",
@@ -620,6 +620,21 @@
      "leagueIcon": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
      "leagueTier": "Archer League 7",
      "leagueTierIcon": "https://api-assets.clashofclans.com/leaguetiers/125/x1c7byHQmOHQVKGxAn1sqOW2XOCzTYW-e6OKjq-FBco.png"
+    },
+    {
+     "tag": "#GGRUR8GPP",
+     "name": "彦成诗蕊",
+     "role": "member",
+     "th": 7,
+     "trophies": 0,
+     "donations": 0,
+     "received": 0,
+     "rank": 41,
+     "capitalContributions": 0,
+     "league": "Unranked",
+     "leagueIcon": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
+     "leagueTier": "Unranked",
+     "leagueTierIcon": "https://api-assets.clashofclans.com/leaguetiers/125/yyYo5DUFeFBZvmMEQh0ZxvG-1sUOZ_S3kDMB7RllXX0.png"
     }
    ]
   }
@@ -627,7 +642,7 @@
  "wars": {
   "#LJVCL2R2": {
    "state": "inWar",
-   "fetched": "2026-12-17T04:14:36.746760+00:00",
+   "fetched": "2026-12-17T05:03:36.672674+00:00",
    "size": 40,
    "perMember": 2,
    "prepStart": "20261215T112854.000Z",
@@ -639,7 +654,7 @@
     "level": 18,
     "stars": 120,
     "pct": 100.0,
-    "attacks": 58,
+    "attacks": 59,
     "badge": "https://api-assets.clashofclans.com/badges/200/CPOBwdCpXBgjvYC5Q315l4LRCIuW-qBjSIFHrLPIikQ.png",
     "members": [
      {
@@ -647,7 +662,7 @@
       "name": "Mr. Shadow",
       "th": 19,
       "pos": 1,
-      "defended": 4,
+      "defended": 5,
       "attacks": [
        {
         "stars": 3,
@@ -667,7 +682,7 @@
       "name": "Crownoside",
       "th": 19,
       "pos": 2,
-      "defended": 2,
+      "defended": 3,
       "attacks": [
        {
         "stars": 3,
@@ -693,7 +708,7 @@
       "name": "Wan.",
       "th": 19,
       "pos": 3,
-      "defended": 2,
+      "defended": 3,
       "attacks": [
        {
         "stars": 3,
@@ -987,6 +1002,12 @@
         "pct": 100,
         "order": 47,
         "defender": "#GYY2JQ2Y0"
+       },
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 115,
+        "defender": "#GUJQ2PQYJ"
        }
       ],
       "best": {
@@ -1553,7 +1574,7 @@
     "level": 18,
     "stars": 120,
     "pct": 100.0,
-    "attacks": 53,
+    "attacks": 56,
     "badge": "https://api-assets.clashofclans.com/badges/200/QtZgekLYUCrFjnJO7NFVd0kRgIb-RKyQYG7xMTxdr5o.png",
     "members": [
      {
@@ -1646,6 +1667,12 @@
         "pct": 75,
         "order": 3,
         "defender": "#9UCPCYGR2"
+       },
+       {
+        "stars": 2,
+        "pct": 95,
+        "order": 112,
+        "defender": "#LYP2VCU28"
        }
       ],
       "best": {
@@ -1932,7 +1959,7 @@
       "name": "ДЕЙЛ",
       "th": 16,
       "pos": 16,
-      "defended": 1,
+      "defended": 2,
       "attacks": [
        {
         "stars": 3,
@@ -2141,7 +2168,20 @@
       "th": 14,
       "pos": 25,
       "defended": 2,
-      "attacks": [],
+      "attacks": [
+       {
+        "stars": 1,
+        "pct": 27,
+        "order": 113,
+        "defender": "#G9U8GCGYG"
+       },
+       {
+        "stars": 1,
+        "pct": 31,
+        "order": 114,
+        "defender": "#L0PYL0VCL"
+       }
+      ],
       "best": {
        "stars": 3,
        "pct": 100,
@@ -4530,7 +4570,7 @@
     ],
     [
      "Lemon",
-     4429
+     4553
     ],
     [
      "Sudi Yampit 劉家揚",
@@ -4566,14 +4606,6 @@
     ]
    ],
    "changes": [
-    {
-     "ts": "2026-12-12T22:14:59.791529+00:00",
-     "text": "DON: R-1Az 1120 -> 1385 (+265)"
-    },
-    {
-     "ts": "2026-12-12T23:21:35.214457+00:00",
-     "text": "DON: M R A 6993 -> 7168 (+175)"
-    },
     {
      "ts": "2026-12-12T23:21:35.214457+00:00",
      "text": "DON: Sudi Yampit 劉家揚 2892 -> 2922 (+30)"
@@ -5765,6 +5797,14 @@
     {
      "ts": "2026-12-17T04:14:36.746760+00:00",
      "text": "LEFT: 安顺妤熙 (GQPY920JP)"
+    },
+    {
+     "ts": "2026-12-17T05:03:36.672674+00:00",
+     "text": "DON: Lemon 4429 -> 4553 (+124)"
+    },
+    {
+     "ts": "2026-12-17T05:03:36.672674+00:00",
+     "text": "JOIN: 彦成诗蕊 (GGRUR8GPP)"
     }
    ],
    "warlogTried": true
@@ -81252,8 +81292,8 @@
        "tag": "#2JC8LL2YG",
        "name": "Noob Baru",
        "th": 16,
-       "stars": 3,
-       "attacks": 1
+       "stars": 6,
+       "attacks": 2
       },
       {
        "tag": "#L0V9QVRR0",
@@ -81574,7 +81614,7 @@
      "wars": 1,
      "cwlStars": 0,
      "donations": 706,
-     "received": 1196,
+     "received": 1248,
      "inClan": true
     },
     "#GQLYQ90L0": {
@@ -81727,7 +81767,7 @@
      "warAttacks": 2,
      "wars": 1,
      "cwlStars": 0,
-     "donations": 4429,
+     "donations": 4553,
      "received": 1370,
      "inClan": true
     },
@@ -81860,7 +81900,7 @@
      "wars": 1,
      "cwlStars": 0,
      "donations": 145,
-     "received": 1552,
+     "received": 1624,
      "inClan": true
     },
     "#V9U29VQR": {
@@ -82203,6 +82243,17 @@
      "donations": 0,
      "received": 0,
      "inClan": false
+    },
+    "#GGRUR8GPP": {
+     "name": "彦成诗蕊",
+     "th": 7,
+     "warStars": 0,
+     "warAttacks": 0,
+     "wars": 0,
+     "cwlStars": 0,
+     "donations": 0,
+     "received": 0,
+     "inClan": true
     }
    }
   },
@@ -82271,12 +82322,6 @@
       "name": "iDraxo",
       "th": 17,
       "pos": 10
-     },
-     {
-      "tag": "#2JC8LL2YG",
-      "name": "Noob Baru",
-      "th": 16,
-      "pos": 15
      },
      {
       "tag": "#82R2229RU",
