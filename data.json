@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T07:40:15.906111+00:00",
+ "generated": "2026-12-17T08:31:45.630408+00:00",
  "clans": {
   "#LJVCL2R2": {
    "tag": "#LJVCL2R2",
@@ -7,7 +7,7 @@
    "level": 18,
    "points": 95650,
    "type": "open",
-   "memberCount": 40,
+   "memberCount": 42,
    "warWins": 310,
    "warTies": 22,
    "warLosses": 164,
@@ -15,7 +15,7 @@
    "warFrequency": "always",
    "warLogPublic": true,
    "warLeague": "Gold League I",
-   "requiredTH": 6,
+   "requiredTH": 17,
    "requiredTrophies": 1200,
    "capitalHall": 10,
    "capitalLeague": "Unranked",
@@ -57,7 +57,7 @@
      "role": "leader",
      "th": 19,
      "trophies": 341,
-     "donations": 9108,
+     "donations": 9186,
      "received": 4980,
      "rank": 3,
      "capitalContributions": 0,
@@ -86,7 +86,7 @@
      "name": "Crownoside",
      "role": "admin",
      "th": 19,
-     "trophies": 11,
+     "trophies": 64,
      "donations": 1654,
      "received": 1614,
      "rank": 5,
@@ -132,7 +132,7 @@
      "role": "admin",
      "th": 17,
      "trophies": 0,
-     "donations": 1016,
+     "donations": 1083,
      "received": 222,
      "rank": 8,
      "capitalContributions": 0,
@@ -592,6 +592,21 @@
      "leagueTierIcon": "https://api-assets.clashofclans.com/leaguetiers/125/3kJYaYpDwKF8AEkwRLkm-947_t2mAhpEQcZJYulPPIA.png"
     },
     {
+     "tag": "#R2QRY2UVR",
+     "name": "IZAMLORD.354",
+     "role": "member",
+     "th": 12,
+     "trophies": 0,
+     "donations": 0,
+     "received": 0,
+     "rank": 39,
+     "capitalContributions": 0,
+     "league": "Unranked",
+     "leagueIcon": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
+     "leagueTier": "Wizard League 10",
+     "leagueTierIcon": "https://api-assets.clashofclans.com/leaguetiers/125/3kJYaYpDwKF8AEkwRLkm-947_t2mAhpEQcZJYulPPIA.png"
+    },
+    {
      "tag": "#QCYUP0Y0R",
      "name": "NO PERMATUR COK",
      "role": "member",
@@ -599,12 +614,27 @@
      "trophies": 35,
      "donations": 79,
      "received": 767,
-     "rank": 39,
+     "rank": 40,
      "capitalContributions": 0,
      "league": "Unranked",
      "leagueIcon": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
      "leagueTier": "Archer League 9",
      "leagueTierIcon": "https://api-assets.clashofclans.com/leaguetiers/125/ieEdz9Mqbo7g9iJfXwTnIh7Iwz-37aPEmWma1ENEwXE.png"
+    },
+    {
+     "tag": "#RY20UPUUL",
+     "name": "IZAMLORD.23",
+     "role": "member",
+     "th": 11,
+     "trophies": 25,
+     "donations": 0,
+     "received": 67,
+     "rank": 41,
+     "capitalContributions": 0,
+     "league": "Unranked",
+     "leagueIcon": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
+     "leagueTier": "Archer League 8",
+     "leagueTierIcon": "https://api-assets.clashofclans.com/leaguetiers/125/lzneKpnJ_ADL1Xb1rceH7-svqRN1UaLnI7ldd8BbyxI.png"
     },
     {
      "tag": "#GRJ2R2CQJ",
@@ -614,7 +644,7 @@
      "trophies": 0,
      "donations": 1,
      "received": 0,
-     "rank": 40,
+     "rank": 42,
      "capitalContributions": 0,
      "league": "Unranked",
      "leagueIcon": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
@@ -627,7 +657,7 @@
  "wars": {
   "#LJVCL2R2": {
    "state": "inWar",
-   "fetched": "2026-12-17T07:40:15.906111+00:00",
+   "fetched": "2026-12-17T08:31:45.630408+00:00",
    "size": 40,
    "perMember": 2,
    "prepStart": "20261215T112854.000Z",
@@ -639,7 +669,7 @@
     "level": 18,
     "stars": 120,
     "pct": 100.0,
-    "attacks": 60,
+    "attacks": 61,
     "badge": "https://api-assets.clashofclans.com/badges/200/CPOBwdCpXBgjvYC5Q315l4LRCIuW-qBjSIFHrLPIikQ.png",
     "members": [
      {
@@ -654,6 +684,12 @@
         "pct": 100,
         "order": 42,
         "defender": "#G0VUYYL00"
+       },
+       {
+        "stars": 1,
+        "pct": 4,
+        "order": 117,
+        "defender": "#2U2CVRLRJ"
        }
       ],
       "best": {
@@ -1625,7 +1661,7 @@
       "name": "лялёк",
       "th": 19,
       "pos": 3,
-      "defended": 1,
+      "defended": 2,
       "attacks": [
        {
         "stars": 3,
@@ -4557,7 +4593,7 @@
    "weekly_top": [
     [
      "M R A",
-     9108
+     9186
     ],
     [
      "Lemon",
@@ -4597,22 +4633,6 @@
     ]
    ],
    "changes": [
-    {
-     "ts": "2026-12-13T04:10:46.677186+00:00",
-     "text": "DON: Sudi Yampit 劉家揚 2922 -> 2999 (+77)"
-    },
-    {
-     "ts": "2026-12-13T04:10:46.677186+00:00",
-     "text": "DON: Feit4N-QC 425 -> 502 (+77)"
-    },
-    {
-     "ts": "2026-12-13T06:19:07.256138+00:00",
-     "text": "DON: M R A 7168 -> 7268 (+100)"
-    },
-    {
-     "ts": "2026-12-13T06:19:07.256138+00:00",
-     "text": "DON: Wan. 251 -> 341 (+90)"
-    },
     {
      "ts": "2026-12-13T06:19:07.256138+00:00",
      "text": "JOIN: yuvjh (GCRU8C2PV)"
@@ -5796,6 +5816,22 @@
     {
      "ts": "2026-12-17T07:40:15.906111+00:00",
      "text": "LEFT: RAID 22 (GJJRY9LUG)"
+    },
+    {
+     "ts": "2026-12-17T08:31:45.630408+00:00",
+     "text": "DON: M R A 9108 -> 9186 (+78)"
+    },
+    {
+     "ts": "2026-12-17T08:31:45.630408+00:00",
+     "text": "DON: LYRAAA 1016 -> 1083 (+67)"
+    },
+    {
+     "ts": "2026-12-17T08:31:45.630408+00:00",
+     "text": "JOIN: IZAMLORD.354 (R2QRY2UVR)"
+    },
+    {
+     "ts": "2026-12-17T08:31:45.630408+00:00",
+     "text": "JOIN: IZAMLORD.23 (RY20UPUUL)"
     }
    ],
    "warlogTried": true
@@ -81081,8 +81117,8 @@
        "tag": "#LYP2VCU28",
        "name": "Mr. Shadow",
        "th": 19,
-       "stars": 3,
-       "attacks": 1
+       "stars": 4,
+       "attacks": 2
       },
       {
        "tag": "#G9U8GCGYG",
@@ -81379,7 +81415,7 @@
      "warAttacks": 2,
      "wars": 1,
      "cwlStars": 0,
-     "donations": 9108,
+     "donations": 9186,
      "received": 4980,
      "inClan": true
     },
@@ -81456,7 +81492,7 @@
      "warAttacks": 2,
      "wars": 1,
      "cwlStars": 0,
-     "donations": 1016,
+     "donations": 1083,
      "received": 222,
      "inClan": true
     },
@@ -81808,9 +81844,9 @@
      "warAttacks": 2,
      "wars": 1,
      "cwlStars": 0,
-     "donations": 115,
-     "received": 611,
-     "inClan": false
+     "donations": 0,
+     "received": 0,
+     "inClan": true
     },
     "#G8LU9UGQG": {
      "name": "Yandex",
@@ -81852,9 +81888,9 @@
      "warAttacks": 1,
      "wars": 1,
      "cwlStars": 0,
-     "donations": 55,
-     "received": 806,
-     "inClan": false
+     "donations": 0,
+     "received": 67,
+     "inClan": true
     },
     "#GRJ2R2CQJ": {
      "name": "-iCangzz",
@@ -82192,12 +82228,6 @@
      }
     ],
     "one": [
-     {
-      "tag": "#LYP2VCU28",
-      "name": "Mr. Shadow",
-      "th": 19,
-      "pos": 1
-     },
      {
       "tag": "#Q90RPUQV9",
       "name": "seint sizuqa",
