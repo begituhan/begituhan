@@ -609,7 +609,1832 @@
    ]
   }
  },
- "wars": {},
+ "wars": {
+  "#LJVCL2R2": {
+   "state": "inWar",
+   "fetched": "2026-12-17T05:03:36.672674+00:00",
+   "size": 40,
+   "perMember": 2,
+   "prepStart": "20261215T112854.000Z",
+   "start": "20261216T102854.000Z",
+   "end": "20261217T102854.000Z",
+   "us": {
+    "tag": "#LJVCL2R2",
+    "name": "BIG COMBAT",
+    "level": 18,
+    "stars": 120,
+    "pct": 100.0,
+    "attacks": 59,
+    "badge": "https://api-assets.clashofclans.com/badges/200/CPOBwdCpXBgjvYC5Q315l4LRCIuW-qBjSIFHrLPIikQ.png",
+    "members": [
+     {
+      "tag": "#LYP2VCU28",
+      "name": "Mr. Shadow",
+      "th": 19,
+      "pos": 1,
+      "defended": 5,
+      "attacks": [
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 42,
+        "defender": "#G0VUYYL00"
+       }
+      ],
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#G0VUYYL00"
+      }
+     },
+     {
+      "tag": "#G9U8GCGYG",
+      "name": "Crownoside",
+      "th": 19,
+      "pos": 2,
+      "defended": 3,
+      "attacks": [
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 18,
+        "defender": "#QU0U9P98V"
+       },
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 104,
+        "defender": "#G0VUYYL00"
+       }
+      ],
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#QU0U9P98V"
+      }
+     },
+     {
+      "tag": "#L0PYL0VCL",
+      "name": "Wan.",
+      "th": 19,
+      "pos": 3,
+      "defended": 3,
+      "attacks": [
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 23,
+        "defender": "#2U2CVRLRJ"
+       },
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 87,
+        "defender": "#GJC0ULQ8G"
+       }
+      ],
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#QU0U9P98V"
+      }
+     },
+     {
+      "tag": "#9UCPCYGR2",
+      "name": "DamSatoru",
+      "th": 19,
+      "pos": 4,
+      "defended": 2,
+      "attacks": [
+       {
+        "stars": 1,
+        "pct": 45,
+        "order": 81,
+        "defender": "#GLP0CG0JG"
+       },
+       {
+        "stars": 2,
+        "pct": 58,
+        "order": 82,
+        "defender": "#G9JRP9URC"
+       }
+      ],
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#GUG8LGJCQ"
+      }
+     },
+     {
+      "tag": "#LPQV2UJ",
+      "name": "Sudi Yampit 劉家揚",
+      "th": 19,
+      "pos": 5,
+      "defended": 2,
+      "attacks": [
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 34,
+        "defender": "#G9JRP9URC"
+       },
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 89,
+        "defender": "#GU8UYJC9Y"
+       }
+      ],
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#G9JRP9URC"
+      }
+     },
+     {
+      "tag": "#99VR88UU2",
+      "name": "M R A",
+      "th": 19,
+      "pos": 6,
+      "defended": 1,
+      "attacks": [
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 71,
+        "defender": "#GLP0CG0JG"
+       },
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 78,
+        "defender": "#GVL99PUPQ"
+       }
+      ],
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#GUG8LGJCQ"
+      }
+     },
+     {
+      "tag": "#8L8U0RVU2",
+      "name": "天堂YMIR",
+      "th": 18,
+      "pos": 7,
+      "defended": 1,
+      "attacks": [],
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#G0VUYYL00"
+      }
+     },
+     {
+      "tag": "#Q90RPUQV9",
+      "name": "seint sizuqa",
+      "th": 18,
+      "pos": 8,
+      "defended": 1,
+      "attacks": [
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 22,
+        "defender": "#QJJRYR02Q"
+       }
+      ],
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#G9JRP9URC"
+      }
+     },
+     {
+      "tag": "#L8UJC808U",
+      "name": "LYRAAA",
+      "th": 17,
+      "pos": 9,
+      "defended": 1,
+      "attacks": [
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 7,
+        "defender": "#QC0LLRPUC"
+       },
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 36,
+        "defender": "#QC92CCC0G"
+       }
+      ],
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#QC92CCC0G"
+      }
+     },
+     {
+      "tag": "#GQGY8RUC8",
+      "name": "iDraxo",
+      "th": 17,
+      "pos": 10,
+      "defended": 1,
+      "attacks": [
+       {
+        "stars": 2,
+        "pct": 56,
+        "order": 64,
+        "defender": "#GLP0CG0JG"
+       }
+      ],
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#GUGV9VVYJ"
+      }
+     },
+     {
+      "tag": "#GLGG8YJVV",
+      "name": "CrownDisini",
+      "th": 17,
+      "pos": 11,
+      "defended": 1,
+      "attacks": [
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 19,
+        "defender": "#GUGV9VVYJ"
+       },
+       {
+        "stars": 1,
+        "pct": 32,
+        "order": 103,
+        "defender": "#G0VUYYL00"
+       }
+      ],
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#GUGV9VVYJ"
+      }
+     },
+     {
+      "tag": "#GG0P929GL",
+      "name": "Bayanganmu",
+      "th": 17,
+      "pos": 12,
+      "defended": 1,
+      "attacks": [
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 55,
+        "defender": "#GGQJGCP22"
+       },
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 57,
+        "defender": "#GGUQ2VJ2V"
+       }
+      ],
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#GGQJGCP22"
+      }
+     },
+     {
+      "tag": "#LJLPV89UJ",
+      "name": "GRIM REAPER--",
+      "th": 16,
+      "pos": 13,
+      "defended": 1,
+      "attacks": [
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 21,
+        "defender": "#GV0GL829Y"
+       },
+       {
+        "stars": 1,
+        "pct": 77,
+        "order": 53,
+        "defender": "#GGUQ2VJ2V"
+       }
+      ],
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#QC92CCC0G"
+      }
+     },
+     {
+      "tag": "#P20YU2PCL",
+      "name": "Shogun125",
+      "th": 16,
+      "pos": 14,
+      "defended": 2,
+      "attacks": [
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 61,
+        "defender": "#GUCJVV82Y"
+       },
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 62,
+        "defender": "#GUJQ2PQYJ"
+       }
+      ],
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#QJJRYR02Q"
+      }
+     },
+     {
+      "tag": "#2JC8LL2YG",
+      "name": "Noob Baru",
+      "th": 16,
+      "pos": 15,
+      "defended": 2,
+      "attacks": [
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 47,
+        "defender": "#GYY2JQ2Y0"
+       },
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 115,
+        "defender": "#GUJQ2PQYJ"
+       }
+      ],
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#QJJRYR02Q"
+      }
+     },
+     {
+      "tag": "#L0V9QVRR0",
+      "name": "Do'a Ibu",
+      "th": 16,
+      "pos": 16,
+      "defended": 1,
+      "attacks": [],
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#GUJQ2PQYJ"
+      }
+     },
+     {
+      "tag": "#92VCR9LU0",
+      "name": "M R A",
+      "th": 17,
+      "pos": 17,
+      "defended": 1,
+      "attacks": [
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 52,
+        "defender": "#R0YJYUCVJ"
+       },
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 92,
+        "defender": "#GLUL8QLLR"
+       }
+      ],
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#GGUQ2VJ2V"
+      }
+     },
+     {
+      "tag": "#GQLYQ90L0",
+      "name": "iya",
+      "th": 15,
+      "pos": 18,
+      "defended": 2,
+      "attacks": [
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 93,
+        "defender": "#PL8RG298G"
+       },
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 94,
+        "defender": "#GJUYYQRGV"
+       }
+      ],
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#GUCJVV82Y"
+      }
+     },
+     {
+      "tag": "#8GQRCY0G0",
+      "name": "R-1Az",
+      "th": 15,
+      "pos": 19,
+      "defended": 2,
+      "attacks": [
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 1,
+        "defender": "#GUG8LGJCQ"
+       },
+       {
+        "stars": 2,
+        "pct": 76,
+        "order": 30,
+        "defender": "#G9JRP9URC"
+       }
+      ],
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#R0YJYUCVJ"
+      }
+     },
+     {
+      "tag": "#82R2229RU",
+      "name": "WhyNot#07",
+      "th": 15,
+      "pos": 20,
+      "defended": 2,
+      "attacks": [
+       {
+        "stars": 2,
+        "pct": 70,
+        "order": 2,
+        "defender": "#R2QU9LLG8"
+       }
+      ],
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#GUJQ2PQYJ"
+      }
+     },
+     {
+      "tag": "#QQPGPL02P",
+      "name": "Feit4N-QC",
+      "th": 15,
+      "pos": 21,
+      "defended": 1,
+      "attacks": [
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 31,
+        "defender": "#R2G9VV9UU"
+       }
+      ],
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#R2G9VV9UU"
+      }
+     },
+     {
+      "tag": "#9YY2GCU28",
+      "name": "M R A",
+      "th": 15,
+      "pos": 22,
+      "defended": 1,
+      "attacks": [
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 49,
+        "defender": "#G9Q8R0L2V"
+       },
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 90,
+        "defender": "#GC0PVGC2V"
+       }
+      ],
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#R2G9VV9UU"
+      }
+     },
+     {
+      "tag": "#Y22RVPUC8",
+      "name": "Lemon",
+      "th": 14,
+      "pos": 23,
+      "defended": 1,
+      "attacks": [
+       {
+        "stars": 1,
+        "pct": 18,
+        "order": 108,
+        "defender": "#G0VUYYL00"
+       },
+       {
+        "stars": 1,
+        "pct": 15,
+        "order": 109,
+        "defender": "#QU0U9P98V"
+       }
+      ],
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#GVL99PUPQ"
+      }
+     },
+     {
+      "tag": "#2RJ98J2QP",
+      "name": "Andy Af",
+      "th": 14,
+      "pos": 24,
+      "defended": 1,
+      "attacks": [
+       {
+        "stars": 1,
+        "pct": 15,
+        "order": 106,
+        "defender": "#G0VUYYL00"
+       },
+       {
+        "stars": 1,
+        "pct": 13,
+        "order": 107,
+        "defender": "#QU0U9P98V"
+       }
+      ],
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#GUCJVV82Y"
+      }
+     },
+     {
+      "tag": "#2G9Q88CY0",
+      "name": "Dirfa Herrera",
+      "th": 14,
+      "pos": 25,
+      "defended": 1,
+      "attacks": [
+       {
+        "stars": 2,
+        "pct": 90,
+        "order": 12,
+        "defender": "#GVPV98RU9"
+       }
+      ],
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#GV0GL829Y"
+      }
+     },
+     {
+      "tag": "#PGGUUULU2",
+      "name": "M R A",
+      "th": 16,
+      "pos": 26,
+      "defended": 1,
+      "attacks": [
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 50,
+        "defender": "#R29QQR8QJ"
+       },
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 91,
+        "defender": "#G9GUVYLYJ"
+       }
+      ],
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#GQY89J2V8"
+      }
+     },
+     {
+      "tag": "#8JC0808UQ",
+      "name": "balon",
+      "th": 15,
+      "pos": 27,
+      "defended": 1,
+      "attacks": [
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 85,
+        "defender": "#GCVGY9P0Y"
+       },
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 86,
+        "defender": "#GVY0GRGLR"
+       }
+      ],
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#R2QU9LLG8"
+      }
+     },
+     {
+      "tag": "#QR9VQ0P88",
+      "name": "L O T U S",
+      "th": 15,
+      "pos": 28,
+      "defended": 1,
+      "attacks": [
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 48,
+        "defender": "#GQY89J2V8"
+       },
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 88,
+        "defender": "#QC9JP8PPR"
+       }
+      ],
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#GQY89J2V8"
+      }
+     },
+     {
+      "tag": "#92Q0RJ0PC",
+      "name": "Guitar man Amir",
+      "th": 13,
+      "pos": 29,
+      "defended": 1,
+      "attacks": [],
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#R29QQR8QJ"
+      }
+     },
+     {
+      "tag": "#8PUP0Q0JU",
+      "name": "Mrc",
+      "th": 13,
+      "pos": 30,
+      "defended": 1,
+      "attacks": [
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 14,
+        "defender": "#GQ2JJYYGP"
+       }
+      ],
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#R29QQR8QJ"
+      }
+     },
+     {
+      "tag": "#GCPUPGP8G",
+      "name": "Sudi Yampit 第二",
+      "th": 15,
+      "pos": 31,
+      "defended": 1,
+      "attacks": [
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 43,
+        "defender": "#R2QU9LLG8"
+       },
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 44,
+        "defender": "#GVPV98RU9"
+       }
+      ],
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#GYY2JQ2Y0"
+      }
+     },
+     {
+      "tag": "#QPVQR2JVP",
+      "name": "kepin",
+      "th": 13,
+      "pos": 32,
+      "defended": 1,
+      "attacks": [
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 63,
+        "defender": "#GVPY2CVQP"
+       }
+      ],
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#R0YJYUCVJ"
+      }
+     },
+     {
+      "tag": "#Y9GGYJ8U9",
+      "name": "R-2Az",
+      "th": 13,
+      "pos": 33,
+      "defended": 2,
+      "attacks": [
+       {
+        "stars": 1,
+        "pct": 5,
+        "order": 100,
+        "defender": "#G0VUYYL00"
+       },
+       {
+        "stars": 1,
+        "pct": 16,
+        "order": 101,
+        "defender": "#QU0U9P98V"
+       }
+      ],
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#2U2CVRLRJ"
+      }
+     },
+     {
+      "tag": "#GUPV8JJ02",
+      "name": "Setya",
+      "th": 13,
+      "pos": 34,
+      "defended": 1,
+      "attacks": [
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 39,
+        "defender": "#GUPJLGRQ0"
+       }
+      ],
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#GC0PVGC2V"
+      }
+     },
+     {
+      "tag": "#R8RGYVYG9",
+      "name": "IZAMLORD",
+      "th": 13,
+      "pos": 35,
+      "defended": 1,
+      "attacks": [],
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#GUPJLGRQ0"
+      }
+     },
+     {
+      "tag": "#R2C9CQ2V0",
+      "name": "miquella",
+      "th": 13,
+      "pos": 36,
+      "defended": 1,
+      "attacks": [
+       {
+        "stars": 1,
+        "pct": 57,
+        "order": 99,
+        "defender": "#R2G9VV9UU"
+       }
+      ],
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#GUPJLGRQ0"
+      }
+     },
+     {
+      "tag": "#99L829P0V",
+      "name": "Dandi DND",
+      "th": 12,
+      "pos": 37,
+      "defended": 1,
+      "attacks": [
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 96,
+        "defender": "#QV08R0VYY"
+       },
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 98,
+        "defender": "#QJ0CGJ9VG"
+       }
+      ],
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#2U2CVRLRJ"
+      }
+     },
+     {
+      "tag": "#QCYUP0Y0R",
+      "name": "NO PERMATUR COK",
+      "th": 12,
+      "pos": 38,
+      "defended": 1,
+      "attacks": [
+       {
+        "stars": 1,
+        "pct": 75,
+        "order": 97,
+        "defender": "#QJ0CGJ9VG"
+       },
+       {
+        "stars": 1,
+        "pct": 12,
+        "order": 105,
+        "defender": "#G0VUYYL00"
+       }
+      ],
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#GVY0GRGLR"
+      }
+     },
+     {
+      "tag": "#R2QRY2UVR",
+      "name": "IZAMLORD.354",
+      "th": 12,
+      "pos": 39,
+      "defended": 1,
+      "attacks": [],
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#R89Q09G8P"
+      }
+     },
+     {
+      "tag": "#R2G89P8PY",
+      "name": "Z E R O",
+      "th": 11,
+      "pos": 40,
+      "defended": 1,
+      "attacks": [
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 32,
+        "defender": "#R89Q09G8P"
+       }
+      ],
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#R89Q09G8P"
+      }
+     }
+    ]
+   },
+   "them": {
+    "tag": "#2RQPLLCQU",
+    "name": "Союз СССР",
+    "level": 18,
+    "stars": 120,
+    "pct": 100.0,
+    "attacks": 56,
+    "badge": "https://api-assets.clashofclans.com/badges/200/QtZgekLYUCrFjnJO7NFVd0kRgIb-RKyQYG7xMTxdr5o.png",
+    "members": [
+     {
+      "tag": "#G0VUYYL00",
+      "name": "АМАРОК",
+      "th": 19,
+      "pos": 1,
+      "defended": 7,
+      "attacks": [
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 25,
+        "defender": "#LYP2VCU28"
+       },
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 26,
+        "defender": "#8L8U0RVU2"
+       }
+      ],
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#LYP2VCU28"
+      }
+     },
+     {
+      "tag": "#QU0U9P98V",
+      "name": "Разведка",
+      "th": 19,
+      "pos": 2,
+      "defended": 4,
+      "attacks": [
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 11,
+        "defender": "#G9U8GCGYG"
+       },
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 13,
+        "defender": "#L0PYL0VCL"
+       }
+      ],
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#G9U8GCGYG"
+      }
+     },
+     {
+      "tag": "#2U2CVRLRJ",
+      "name": "лялёк",
+      "th": 19,
+      "pos": 3,
+      "defended": 1,
+      "attacks": [
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 79,
+        "defender": "#Y9GGYJ8U9"
+       },
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 80,
+        "defender": "#99L829P0V"
+       }
+      ],
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#L0PYL0VCL"
+      }
+     },
+     {
+      "tag": "#GLP0CG0JG",
+      "name": "Коломна",
+      "th": 18,
+      "pos": 4,
+      "defended": 3,
+      "attacks": [
+       {
+        "stars": 2,
+        "pct": 75,
+        "order": 3,
+        "defender": "#9UCPCYGR2"
+       },
+       {
+        "stars": 2,
+        "pct": 95,
+        "order": 112,
+        "defender": "#LYP2VCU28"
+       }
+      ],
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#99VR88UU2"
+      }
+     },
+     {
+      "tag": "#G9JRP9URC",
+      "name": "Шрам Up",
+      "th": 18,
+      "pos": 5,
+      "defended": 3,
+      "attacks": [
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 24,
+        "defender": "#LPQV2UJ"
+       },
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 27,
+        "defender": "#Q90RPUQV9"
+       }
+      ],
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#LPQV2UJ"
+      }
+     },
+     {
+      "tag": "#GUG8LGJCQ",
+      "name": "Мелкий",
+      "th": 18,
+      "pos": 6,
+      "defended": 1,
+      "attacks": [
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 6,
+        "defender": "#9UCPCYGR2"
+       },
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 10,
+        "defender": "#99VR88UU2"
+       }
+      ],
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#8GQRCY0G0"
+      }
+     },
+     {
+      "tag": "#QC92CCC0G",
+      "name": "СТАРИК",
+      "th": 18,
+      "pos": 7,
+      "defended": 1,
+      "attacks": [
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 40,
+        "defender": "#L8UJC808U"
+       },
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 41,
+        "defender": "#LJLPV89UJ"
+       }
+      ],
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#L8UJC808U"
+      }
+     },
+     {
+      "tag": "#QJJRYR02Q",
+      "name": "FyLiKaS",
+      "th": 18,
+      "pos": 8,
+      "defended": 1,
+      "attacks": [
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 69,
+        "defender": "#P20YU2PCL"
+       },
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 70,
+        "defender": "#2JC8LL2YG"
+       }
+      ],
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#Q90RPUQV9"
+      }
+     },
+     {
+      "tag": "#QC0LLRPUC",
+      "name": "AMAROK57",
+      "th": 18,
+      "pos": 9,
+      "defended": 1,
+      "attacks": [],
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#L8UJC808U"
+      }
+     },
+     {
+      "tag": "#GUCJVV82Y",
+      "name": "Сумрак",
+      "th": 17,
+      "pos": 10,
+      "defended": 1,
+      "attacks": [
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 72,
+        "defender": "#GQLYQ90L0"
+       },
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 75,
+        "defender": "#2RJ98J2QP"
+       }
+      ],
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#P20YU2PCL"
+      }
+     },
+     {
+      "tag": "#GUGV9VVYJ",
+      "name": "Пётр",
+      "th": 17,
+      "pos": 11,
+      "defended": 1,
+      "attacks": [
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 8,
+        "defender": "#GLGG8YJVV"
+       },
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 9,
+        "defender": "#GQGY8RUC8"
+       }
+      ],
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#GLGG8YJVV"
+      }
+     },
+     {
+      "tag": "#GGQJGCP22",
+      "name": "Страх Up",
+      "th": 17,
+      "pos": 12,
+      "defended": 1,
+      "attacks": [
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 17,
+        "defender": "#GG0P929GL"
+       },
+       {
+        "stars": 2,
+        "pct": 79,
+        "order": 20,
+        "defender": "#LPQV2UJ"
+       }
+      ],
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#GG0P929GL"
+      }
+     },
+     {
+      "tag": "#GV0GL829Y",
+      "name": "Адмирал",
+      "th": 17,
+      "pos": 13,
+      "defended": 1,
+      "attacks": [
+       {
+        "stars": 1,
+        "pct": 93,
+        "order": 73,
+        "defender": "#8GQRCY0G0"
+       },
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 76,
+        "defender": "#2G9Q88CY0"
+       }
+      ],
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#LJLPV89UJ"
+      }
+     },
+     {
+      "tag": "#GGUQ2VJ2V",
+      "name": "ГРОМОЗЕКА",
+      "th": 16,
+      "pos": 14,
+      "defended": 2,
+      "attacks": [
+       {
+        "stars": 2,
+        "pct": 75,
+        "order": 33,
+        "defender": "#P20YU2PCL"
+       },
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 35,
+        "defender": "#92VCR9LU0"
+       }
+      ],
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#GG0P929GL"
+      }
+     },
+     {
+      "tag": "#GYY2JQ2Y0",
+      "name": "Мишаня",
+      "th": 16,
+      "pos": 15,
+      "defended": 1,
+      "attacks": [
+       {
+        "stars": 2,
+        "pct": 97,
+        "order": 51,
+        "defender": "#2JC8LL2YG"
+       },
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 54,
+        "defender": "#GCPUPGP8G"
+       }
+      ],
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#2JC8LL2YG"
+      }
+     },
+     {
+      "tag": "#GUJQ2PQYJ",
+      "name": "ДЕЙЛ",
+      "th": 16,
+      "pos": 16,
+      "defended": 2,
+      "attacks": [
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 28,
+        "defender": "#L0V9QVRR0"
+       },
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 29,
+        "defender": "#82R2229RU"
+       }
+      ],
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#P20YU2PCL"
+      }
+     },
+     {
+      "tag": "#R0YJYUCVJ",
+      "name": "ХАЛИ ГАЛИ",
+      "th": 16,
+      "pos": 17,
+      "defended": 1,
+      "attacks": [
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 74,
+        "defender": "#8GQRCY0G0"
+       },
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 77,
+        "defender": "#QPVQR2JVP"
+       }
+      ],
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#92VCR9LU0"
+      }
+     },
+     {
+      "tag": "#GVL99PUPQ",
+      "name": "BEAR",
+      "th": 15,
+      "pos": 18,
+      "defended": 1,
+      "attacks": [
+       {
+        "stars": 2,
+        "pct": 86,
+        "order": 37,
+        "defender": "#GQLYQ90L0"
+       },
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 38,
+        "defender": "#Y22RVPUC8"
+       }
+      ],
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#99VR88UU2"
+      }
+     },
+     {
+      "tag": "#GJC0ULQ8G",
+      "name": "13 РЕГИОН",
+      "th": 15,
+      "pos": 19,
+      "defended": 1,
+      "attacks": [
+       {
+        "stars": 2,
+        "pct": 53,
+        "order": 83,
+        "defender": "#LYP2VCU28"
+       },
+       {
+        "stars": 2,
+        "pct": 56,
+        "order": 84,
+        "defender": "#L0PYL0VCL"
+       }
+      ],
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#L0PYL0VCL"
+      }
+     },
+     {
+      "tag": "#R2QU9LLG8",
+      "name": "ЧИП",
+      "th": 15,
+      "pos": 20,
+      "defended": 2,
+      "attacks": [
+       {
+        "stars": 2,
+        "pct": 93,
+        "order": 15,
+        "defender": "#82R2229RU"
+       },
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 16,
+        "defender": "#8JC0808UQ"
+       }
+      ],
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#GCPUPGP8G"
+      }
+     },
+     {
+      "tag": "#R2G9VV9UU",
+      "name": "ДОЖДЬ",
+      "th": 15,
+      "pos": 21,
+      "defended": 2,
+      "attacks": [
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 4,
+        "defender": "#QQPGPL02P"
+       },
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 5,
+        "defender": "#9YY2GCU28"
+       }
+      ],
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#QQPGPL02P"
+      }
+     },
+     {
+      "tag": "#G9Q8R0L2V",
+      "name": "ЮРИЙ RRRRR",
+      "th": 15,
+      "pos": 22,
+      "defended": 1,
+      "attacks": [],
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#9YY2GCU28"
+      }
+     },
+     {
+      "tag": "#GVY0GRGLR",
+      "name": "DIMA",
+      "th": 14,
+      "pos": 23,
+      "defended": 1,
+      "attacks": [
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 95,
+        "defender": "#QCYUP0Y0R"
+       },
+       {
+        "stars": 1,
+        "pct": 21,
+        "order": 102,
+        "defender": "#LYP2VCU28"
+       }
+      ],
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#8JC0808UQ"
+      }
+     },
+     {
+      "tag": "#GU8UYJC9Y",
+      "name": "Касс",
+      "th": 14,
+      "pos": 24,
+      "defended": 1,
+      "attacks": [],
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#LPQV2UJ"
+      }
+     },
+     {
+      "tag": "#GVPV98RU9",
+      "name": "N E M E S I S",
+      "th": 14,
+      "pos": 25,
+      "defended": 2,
+      "attacks": [
+       {
+        "stars": 1,
+        "pct": 27,
+        "order": 113,
+        "defender": "#G9U8GCGYG"
+       },
+       {
+        "stars": 1,
+        "pct": 31,
+        "order": 114,
+        "defender": "#L0PYL0VCL"
+       }
+      ],
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#GCPUPGP8G"
+      }
+     },
+     {
+      "tag": "#R29QQR8QJ",
+      "name": "Фарт",
+      "th": 14,
+      "pos": 26,
+      "defended": 1,
+      "attacks": [
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 66,
+        "defender": "#92Q0RJ0PC"
+       },
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 67,
+        "defender": "#8PUP0Q0JU"
+       }
+      ],
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#PGGUUULU2"
+      }
+     },
+     {
+      "tag": "#GCVGY9P0Y",
+      "name": "Русич",
+      "th": 14,
+      "pos": 27,
+      "defended": 1,
+      "attacks": [],
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#8JC0808UQ"
+      }
+     },
+     {
+      "tag": "#GQY89J2V8",
+      "name": "RR",
+      "th": 14,
+      "pos": 28,
+      "defended": 1,
+      "attacks": [
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 65,
+        "defender": "#QR9VQ0P88"
+       },
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 68,
+        "defender": "#PGGUUULU2"
+       }
+      ],
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#QR9VQ0P88"
+      }
+     },
+     {
+      "tag": "#QC9JP8PPR",
+      "name": "Орел2023",
+      "th": 14,
+      "pos": 29,
+      "defended": 1,
+      "attacks": [],
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#QR9VQ0P88"
+      }
+     },
+     {
+      "tag": "#GQ2JJYYGP",
+      "name": "АРМЕНИЯ",
+      "th": 13,
+      "pos": 30,
+      "defended": 1,
+      "attacks": [
+       {
+        "stars": 0,
+        "pct": 21,
+        "order": 110,
+        "defender": "#LYP2VCU28"
+       },
+       {
+        "stars": 1,
+        "pct": 41,
+        "order": 111,
+        "defender": "#G9U8GCGYG"
+       }
+      ],
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#8PUP0Q0JU"
+      }
+     },
+     {
+      "tag": "#GC0PVGC2V",
+      "name": "МИШАНЯ 67",
+      "th": 13,
+      "pos": 31,
+      "defended": 1,
+      "attacks": [
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 59,
+        "defender": "#GUPV8JJ02"
+       },
+       {
+        "stars": 2,
+        "pct": 94,
+        "order": 60,
+        "defender": "#Y9GGYJ8U9"
+       }
+      ],
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#9YY2GCU28"
+      }
+     },
+     {
+      "tag": "#GVPY2CVQP",
+      "name": "Ramzan__95",
+      "th": 13,
+      "pos": 32,
+      "defended": 1,
+      "attacks": [],
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#QPVQR2JVP"
+      }
+     },
+     {
+      "tag": "#G9GUVYLYJ",
+      "name": "rizza",
+      "th": 14,
+      "pos": 33,
+      "defended": 1,
+      "attacks": [],
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#PGGUUULU2"
+      }
+     },
+     {
+      "tag": "#GUPJLGRQ0",
+      "name": "МИШАНЯ 79",
+      "th": 13,
+      "pos": 34,
+      "defended": 1,
+      "attacks": [
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 56,
+        "defender": "#R8RGYVYG9"
+       },
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 58,
+        "defender": "#R2C9CQ2V0"
+       }
+      ],
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#GUPV8JJ02"
+      }
+     },
+     {
+      "tag": "#GLUL8QLLR",
+      "name": "TIKO",
+      "th": 13,
+      "pos": 35,
+      "defended": 1,
+      "attacks": [],
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#92VCR9LU0"
+      }
+     },
+     {
+      "tag": "#PL8RG298G",
+      "name": "Telo",
+      "th": 13,
+      "pos": 36,
+      "defended": 1,
+      "attacks": [],
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#GQLYQ90L0"
+      }
+     },
+     {
+      "tag": "#GJUYYQRGV",
+      "name": "Xasan",
+      "th": 13,
+      "pos": 37,
+      "defended": 1,
+      "attacks": [],
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#GQLYQ90L0"
+      }
+     },
+     {
+      "tag": "#QV08R0VYY",
+      "name": "khaki",
+      "th": 13,
+      "pos": 38,
+      "defended": 1,
+      "attacks": [],
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#99L829P0V"
+      }
+     },
+     {
+      "tag": "#QJ0CGJ9VG",
+      "name": "Спидран 15 тх",
+      "th": 13,
+      "pos": 39,
+      "defended": 2,
+      "attacks": [],
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#99L829P0V"
+      }
+     },
+     {
+      "tag": "#R89Q09G8P",
+      "name": "== F i L ==",
+      "th": 12,
+      "pos": 40,
+      "defended": 1,
+      "attacks": [
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 45,
+        "defender": "#R2G89P8PY"
+       },
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 46,
+        "defender": "#R2QRY2UVR"
+       }
+      ],
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#R2G89P8PY"
+      }
+     }
+    ]
+   }
+  }
+ },
  "raids": {
   "#LJVCL2R2": {
    "state": "ended",
@@ -803,7 +2628,1702 @@
   "#LJVCL2R2": {}
  },
  "warlog": {
-  "#LJVCL2R2": []
+  "#LJVCL2R2": [
+   {
+    "id": "20161116T130805.000Z",
+    "end": "20161116T130805.000Z",
+    "opponent": "\"ANSTIENK\"",
+    "size": 15,
+    "perMember": null,
+    "usStars": 34,
+    "usPct": 75.6,
+    "themStars": 5,
+    "themPct": 13.133333,
+    "result": "menang",
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20180923T081117.000Z",
+    "end": "20180923T081117.000Z",
+    "opponent": "لمت شباب وصبايا",
+    "size": 5,
+    "perMember": 2,
+    "usStars": 0,
+    "usPct": 0.0,
+    "themStars": 7,
+    "themPct": 53.2,
+    "result": "kalah",
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20180930T075656.000Z",
+    "end": "20180930T075656.000Z",
+    "opponent": "09356060872",
+    "size": 25,
+    "perMember": 2,
+    "usStars": 59,
+    "usPct": 83.6,
+    "themStars": 62,
+    "themPct": 87.08,
+    "result": "kalah",
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20181002T082902.000Z",
+    "end": "20181002T082902.000Z",
+    "opponent": "ISTRA SEKUAT #2",
+    "size": 40,
+    "perMember": 2,
+    "usStars": 102,
+    "usPct": 89.425,
+    "themStars": 107,
+    "themPct": 92.05,
+    "result": "kalah",
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20181004T093302.000Z",
+    "end": "20181004T093302.000Z",
+    "opponent": "SHADOW EMPIRE..",
+    "size": 30,
+    "perMember": 2,
+    "usStars": 57,
+    "usPct": 69.4,
+    "themStars": 81,
+    "themPct": 92.4,
+    "result": "kalah",
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20181006T123924.000Z",
+    "end": "20181006T123924.000Z",
+    "opponent": "贤者庇护",
+    "size": 20,
+    "perMember": 2,
+    "usStars": 54,
+    "usPct": 94.0,
+    "themStars": 56,
+    "themPct": 97.2,
+    "result": "kalah",
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20181008T125954.000Z",
+    "end": "20181008T125954.000Z",
+    "opponent": "یا ضامن اهو",
+    "size": 15,
+    "perMember": 2,
+    "usStars": 40,
+    "usPct": 92.933334,
+    "themStars": 43,
+    "themPct": 97.0,
+    "result": "kalah",
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20181011T120126.000Z",
+    "end": "20181011T120126.000Z",
+    "opponent": "EL LADO OSCURO",
+    "size": 15,
+    "perMember": 2,
+    "usStars": 41,
+    "usPct": 96.0,
+    "themStars": 40,
+    "themPct": 95.2,
+    "result": "menang",
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20181013T123917.000Z",
+    "end": "20181013T123917.000Z",
+    "opponent": "المدينة",
+    "size": 20,
+    "perMember": 2,
+    "usStars": 51,
+    "usPct": 91.45,
+    "themStars": 6,
+    "themPct": 11.7,
+    "result": "menang",
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20181017T080331.000Z",
+    "end": "20181017T080331.000Z",
+    "opponent": "DRASTIC CLASHER",
+    "size": 25,
+    "perMember": 2,
+    "usStars": 63,
+    "usPct": 87.96,
+    "themStars": 71,
+    "themPct": 95.92,
+    "result": "kalah",
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20181019T080411.000Z",
+    "end": "20181019T080411.000Z",
+    "opponent": "GASTOR BALAP",
+    "size": 20,
+    "perMember": 2,
+    "usStars": 56,
+    "usPct": 95.05,
+    "themStars": 57,
+    "themPct": 96.65,
+    "result": "kalah",
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20181021T090818.000Z",
+    "end": "20181021T090818.000Z",
+    "opponent": "THE JHARCHOK FC",
+    "size": 20,
+    "perMember": 2,
+    "usStars": 51,
+    "usPct": 94.6,
+    "themStars": 57,
+    "themPct": 98.2,
+    "result": "kalah",
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20181023T131443.000Z",
+    "end": "20181023T131443.000Z",
+    "opponent": "doli2 batak",
+    "size": 15,
+    "perMember": 2,
+    "usStars": 45,
+    "usPct": 100.0,
+    "themStars": 36,
+    "themPct": 91.066666,
+    "result": "menang",
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20181025T145619.000Z",
+    "end": "20181025T145619.000Z",
+    "opponent": "ONE.CN",
+    "size": 15,
+    "perMember": 2,
+    "usStars": 43,
+    "usPct": 97.2,
+    "themStars": 33,
+    "themPct": 78.26667,
+    "result": "menang",
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20181105T093823.000Z",
+    "end": "20181105T093823.000Z",
+    "opponent": "الطير",
+    "size": 20,
+    "perMember": 2,
+    "usStars": 57,
+    "usPct": 97.65,
+    "themStars": 56,
+    "themPct": 93.1,
+    "result": "menang",
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20181109T010837.000Z",
+    "end": "20181109T010837.000Z",
+    "opponent": "FeRoX",
+    "size": 20,
+    "perMember": 2,
+    "usStars": 52,
+    "usPct": 92.75,
+    "themStars": 51,
+    "themPct": 89.5,
+    "result": "menang",
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20181111T081051.000Z",
+    "end": "20181111T081051.000Z",
+    "opponent": "the khur khur",
+    "size": 15,
+    "perMember": 2,
+    "usStars": 44,
+    "usPct": 99.46667,
+    "themStars": 27,
+    "themPct": 64.73333,
+    "result": "menang",
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20181123T222915.000Z",
+    "end": "20181123T222915.000Z",
+    "opponent": "清渊一方",
+    "size": 25,
+    "perMember": 2,
+    "usStars": 69,
+    "usPct": 94.6,
+    "themStars": 58,
+    "themPct": 79.12,
+    "result": "menang",
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20181129T000012.000Z",
+    "end": "20181129T000012.000Z",
+    "opponent": "Resurrection",
+    "size": 20,
+    "perMember": 2,
+    "usStars": 59,
+    "usPct": 98.5,
+    "themStars": 48,
+    "themPct": 87.5,
+    "result": "menang",
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20181201T040534.000Z",
+    "end": "20181201T040534.000Z",
+    "opponent": "DumPlatE Shhss!",
+    "size": 20,
+    "perMember": 2,
+    "usStars": 56,
+    "usPct": 97.45,
+    "themStars": 47,
+    "themPct": 86.5,
+    "result": "menang",
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20181206T041121.000Z",
+    "end": "20181206T041121.000Z",
+    "opponent": "KAMOTE CLAN",
+    "size": 20,
+    "perMember": 2,
+    "usStars": 56,
+    "usPct": 96.25,
+    "themStars": 51,
+    "themPct": 89.4,
+    "result": "menang",
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20181212T110914.000Z",
+    "end": "20181212T110914.000Z",
+    "opponent": "desa kalena 73",
+    "size": 20,
+    "perMember": 2,
+    "usStars": 55,
+    "usPct": 95.6,
+    "themStars": 55,
+    "themPct": 95.0,
+    "result": "menang",
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20181228T222327.000Z",
+    "end": "20181228T222327.000Z",
+    "opponent": "valencia bohol",
+    "size": 20,
+    "perMember": 2,
+    "usStars": 51,
+    "usPct": 90.15,
+    "themStars": 59,
+    "themPct": 98.1,
+    "result": "kalah",
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20181231T005424.000Z",
+    "end": "20181231T005424.000Z",
+    "opponent": "HEAVEN'S BID!",
+    "size": 15,
+    "perMember": 2,
+    "usStars": 42,
+    "usPct": 94.4,
+    "themStars": 44,
+    "themPct": 98.0,
+    "result": "kalah",
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20190102T003724.000Z",
+    "end": "20190102T003724.000Z",
+    "opponent": "DosRohatta",
+    "size": 15,
+    "perMember": 2,
+    "usStars": 34,
+    "usPct": 80.666664,
+    "themStars": 42,
+    "themPct": 97.4,
+    "result": "kalah",
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20190706T155723.000Z",
+    "end": "20190706T155723.000Z",
+    "opponent": "Babay",
+    "size": 15,
+    "perMember": 2,
+    "usStars": 32,
+    "usPct": 84.86667,
+    "themStars": 35,
+    "themPct": 86.53333,
+    "result": "kalah",
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20190721T142554.000Z",
+    "end": "20190721T142554.000Z",
+    "opponent": "==%MaStErs%==",
+    "size": 15,
+    "perMember": 2,
+    "usStars": 39,
+    "usPct": 93.333336,
+    "themStars": 30,
+    "themPct": 80.8,
+    "result": "menang",
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20190726T144454.000Z",
+    "end": "20190726T144454.000Z",
+    "opponent": "bud heavys",
+    "size": 15,
+    "perMember": 2,
+    "usStars": 45,
+    "usPct": 100.0,
+    "themStars": 25,
+    "themPct": 64.933334,
+    "result": "menang",
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20190906T053829.000Z",
+    "end": "20190906T053829.000Z",
+    "opponent": "AE MIỀN TÂY",
+    "size": 15,
+    "perMember": 2,
+    "usStars": 8,
+    "usPct": 19.4,
+    "themStars": 37,
+    "themPct": 86.13333,
+    "result": "kalah",
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20190913T132048.000Z",
+    "end": "20190913T132048.000Z",
+    "opponent": "Galoer Bandoeng",
+    "size": 15,
+    "perMember": 2,
+    "usStars": 3,
+    "usPct": 6.6666665,
+    "themStars": 38,
+    "themPct": 87.73333,
+    "result": "kalah",
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20201109T111803.000Z",
+    "end": "20201109T111803.000Z",
+    "opponent": null,
+    "size": 15,
+    "perMember": 1,
+    "usStars": 166,
+    "usPct": 334.4,
+    "themStars": 170,
+    "themPct": 0.0,
+    "result": null,
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20201211T025939.000Z",
+    "end": "20201211T025939.000Z",
+    "opponent": null,
+    "size": 15,
+    "perMember": 1,
+    "usStars": 203,
+    "usPct": 396.2,
+    "themStars": 156,
+    "themPct": 0.0,
+    "result": null,
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20210109T105609.000Z",
+    "end": "20210109T105609.000Z",
+    "opponent": null,
+    "size": 15,
+    "perMember": 1,
+    "usStars": 191,
+    "usPct": 363.26666,
+    "themStars": 174,
+    "themPct": 0.0,
+    "result": null,
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20210210T000425.000Z",
+    "end": "20210210T000425.000Z",
+    "opponent": null,
+    "size": 15,
+    "perMember": 1,
+    "usStars": 90,
+    "usPct": 207.4,
+    "themStars": 192,
+    "themPct": 0.0,
+    "result": "seri",
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20210309T161847.000Z",
+    "end": "20210309T161847.000Z",
+    "opponent": null,
+    "size": 15,
+    "perMember": 1,
+    "usStars": 166,
+    "usPct": 305.26666,
+    "themStars": 146,
+    "themPct": 0.0,
+    "result": null,
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20210411T015509.000Z",
+    "end": "20210411T015509.000Z",
+    "opponent": null,
+    "size": 15,
+    "perMember": 1,
+    "usStars": 226,
+    "usPct": 394.66666,
+    "themStars": 111,
+    "themPct": 0.0,
+    "result": null,
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20210511T163625.000Z",
+    "end": "20210511T163625.000Z",
+    "opponent": null,
+    "size": 15,
+    "perMember": 1,
+    "usStars": 205,
+    "usPct": 346.06668,
+    "themStars": 125,
+    "themPct": 0.0,
+    "result": null,
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20210609T194454.000Z",
+    "end": "20210609T194454.000Z",
+    "opponent": null,
+    "size": 15,
+    "perMember": 1,
+    "usStars": 180,
+    "usPct": 310.46667,
+    "themStars": 126,
+    "themPct": 0.0,
+    "result": null,
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20210710T033050.000Z",
+    "end": "20210710T033050.000Z",
+    "opponent": "UP Diliman©",
+    "size": 30,
+    "perMember": 2,
+    "usStars": 60,
+    "usPct": 74.23333,
+    "themStars": 81,
+    "themPct": 91.8,
+    "result": "kalah",
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20210716T160113.000Z",
+    "end": "20210716T160113.000Z",
+    "opponent": "Đại Chiến",
+    "size": 30,
+    "perMember": 2,
+    "usStars": 86,
+    "usPct": 95.666664,
+    "themStars": 59,
+    "themPct": 76.86667,
+    "result": "menang",
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20210718T170813.000Z",
+    "end": "20210718T170813.000Z",
+    "opponent": "dugong bughaw",
+    "size": 30,
+    "perMember": 2,
+    "usStars": 85,
+    "usPct": 95.4,
+    "themStars": 14,
+    "themPct": 21.7,
+    "result": "menang",
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20210720T175202.000Z",
+    "end": "20210720T175202.000Z",
+    "opponent": "كلاش_18",
+    "size": 30,
+    "perMember": 2,
+    "usStars": 84,
+    "usPct": 96.03333,
+    "themStars": 85,
+    "themPct": 98.53333,
+    "result": "kalah",
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20210723T133316.000Z",
+    "end": "20210723T133316.000Z",
+    "opponent": "Savage Warlock",
+    "size": 30,
+    "perMember": 2,
+    "usStars": 81,
+    "usPct": 93.96667,
+    "themStars": 88,
+    "themPct": 98.166664,
+    "result": "kalah",
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20210725T142415.000Z",
+    "end": "20210725T142415.000Z",
+    "opponent": "CHANCHOMEN",
+    "size": 30,
+    "perMember": 2,
+    "usStars": 83,
+    "usPct": 97.53333,
+    "themStars": 76,
+    "themPct": 88.13333,
+    "result": "menang",
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20210727T142146.000Z",
+    "end": "20210727T142146.000Z",
+    "opponent": "旧情人，我是你的新欢",
+    "size": 30,
+    "perMember": 2,
+    "usStars": 77,
+    "usPct": 88.73333,
+    "themStars": 65,
+    "themPct": 85.066666,
+    "result": "menang",
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20210809T120522.000Z",
+    "end": "20210809T120522.000Z",
+    "opponent": null,
+    "size": 30,
+    "perMember": 1,
+    "usStars": 590,
+    "usPct": 600.36664,
+    "themStars": 246,
+    "themPct": 0.0,
+    "result": "menang",
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20210812T075304.000Z",
+    "end": "20210812T075304.000Z",
+    "opponent": "EATHAMOZHI DONs",
+    "size": 20,
+    "perMember": 2,
+    "usStars": 57,
+    "usPct": 94.55,
+    "themStars": 16,
+    "themPct": 30.7,
+    "result": "menang",
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20210814T114330.000Z",
+    "end": "20210814T114330.000Z",
+    "opponent": "MY FRIENDS",
+    "size": 30,
+    "perMember": 2,
+    "usStars": 84,
+    "usPct": 96.73333,
+    "themStars": 86,
+    "themPct": 97.76667,
+    "result": "kalah",
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20210816T163448.000Z",
+    "end": "20210816T163448.000Z",
+    "opponent": "ZORRO",
+    "size": 30,
+    "perMember": 2,
+    "usStars": 86,
+    "usPct": 97.76667,
+    "themStars": 29,
+    "themPct": 37.033333,
+    "result": "menang",
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20210818T174716.000Z",
+    "end": "20210818T174716.000Z",
+    "opponent": "大明王朝 分部",
+    "size": 30,
+    "perMember": 2,
+    "usStars": 82,
+    "usPct": 94.833336,
+    "themStars": 57,
+    "themPct": 74.36667,
+    "result": "menang",
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20210822T140438.000Z",
+    "end": "20210822T140438.000Z",
+    "opponent": "墟鼎",
+    "size": 25,
+    "perMember": 2,
+    "usStars": 68,
+    "usPct": 96.84,
+    "themStars": 67,
+    "themPct": 95.88,
+    "result": "menang",
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20210824T140302.000Z",
+    "end": "20210824T140302.000Z",
+    "opponent": "★Tứ PHươNG HộI★",
+    "size": 30,
+    "perMember": 2,
+    "usStars": 84,
+    "usPct": 95.1,
+    "themStars": 79,
+    "themPct": 94.4,
+    "result": "menang",
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20210827T144411.000Z",
+    "end": "20210827T144411.000Z",
+    "opponent": "Quân Sư Việt",
+    "size": 40,
+    "perMember": 2,
+    "usStars": 113,
+    "usPct": 95.85,
+    "themStars": 109,
+    "themPct": 95.275,
+    "result": "menang",
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20210909T123647.000Z",
+    "end": "20210909T123647.000Z",
+    "opponent": null,
+    "size": 30,
+    "perMember": 1,
+    "usStars": 471,
+    "usPct": 538.06665,
+    "themStars": 367,
+    "themPct": 0.0,
+    "result": null,
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20210912T035624.000Z",
+    "end": "20210912T035624.000Z",
+    "opponent": "THINK/FEEL/ACT",
+    "size": 40,
+    "perMember": 2,
+    "usStars": 112,
+    "usPct": 95.925,
+    "themStars": 105,
+    "themPct": 90.675,
+    "result": "menang",
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20210914T083945.000Z",
+    "end": "20210914T083945.000Z",
+    "opponent": "TÜRK TİTANS",
+    "size": 40,
+    "perMember": 2,
+    "usStars": 103,
+    "usPct": 89.1,
+    "themStars": 72,
+    "themPct": 68.85,
+    "result": "menang",
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20210916T102726.000Z",
+    "end": "20210916T102726.000Z",
+    "opponent": "warrior brother",
+    "size": 40,
+    "perMember": 2,
+    "usStars": 111,
+    "usPct": 95.85,
+    "themStars": 84,
+    "themPct": 80.95,
+    "result": "menang",
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20210918T162224.000Z",
+    "end": "20210918T162224.000Z",
+    "opponent": "coc天庭™－新堂",
+    "size": 50,
+    "perMember": 2,
+    "usStars": 139,
+    "usPct": 95.84,
+    "themStars": 99,
+    "themPct": 75.08,
+    "result": "menang",
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20210921T154816.000Z",
+    "end": "20210921T154816.000Z",
+    "opponent": "V.O.A. \"rigger\"",
+    "size": 30,
+    "perMember": 2,
+    "usStars": 84,
+    "usPct": 95.333336,
+    "themStars": 89,
+    "themPct": 99.7,
+    "result": "kalah",
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20210923T162146.000Z",
+    "end": "20210923T162146.000Z",
+    "opponent": "DARK LORD'S",
+    "size": 40,
+    "perMember": 2,
+    "usStars": 114,
+    "usPct": 96.575,
+    "themStars": 62,
+    "themPct": 59.425,
+    "result": "menang",
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20210926T020955.000Z",
+    "end": "20210926T020955.000Z",
+    "opponent": "RJB CLAN",
+    "size": 40,
+    "perMember": 2,
+    "usStars": 110,
+    "usPct": 94.3,
+    "themStars": 109,
+    "themPct": 93.575,
+    "result": "menang",
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20220331T222313.000Z",
+    "end": "20220331T222313.000Z",
+    "opponent": "CrAzY ArMy",
+    "size": 30,
+    "perMember": 2,
+    "usStars": 87,
+    "usPct": 98.46667,
+    "themStars": 26,
+    "themPct": 35.833332,
+    "result": "menang",
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20220905T150614.000Z",
+    "end": "20220905T150614.000Z",
+    "opponent": "DragonRedRide",
+    "size": 20,
+    "perMember": 2,
+    "usStars": 50,
+    "usPct": 87.3,
+    "themStars": 24,
+    "themPct": 46.35,
+    "result": "menang",
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20230410T234526.000Z",
+    "end": "20230410T234526.000Z",
+    "opponent": null,
+    "size": 15,
+    "perMember": 1,
+    "usStars": 125,
+    "usPct": 217.6,
+    "themStars": 85,
+    "themPct": 0.0,
+    "result": null,
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20230509T132111.000Z",
+    "end": "20230509T132111.000Z",
+    "opponent": null,
+    "size": 15,
+    "perMember": 1,
+    "usStars": 58,
+    "usPct": 109.86667,
+    "themStars": 143,
+    "themPct": 0.0,
+    "result": "seri",
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20230710T092033.000Z",
+    "end": "20230710T092033.000Z",
+    "opponent": null,
+    "size": 15,
+    "perMember": 1,
+    "usStars": 190,
+    "usPct": 330.93332,
+    "themStars": 96,
+    "themPct": 0.0,
+    "result": null,
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20230810T120912.000Z",
+    "end": "20230810T120912.000Z",
+    "opponent": null,
+    "size": 15,
+    "perMember": 1,
+    "usStars": 220,
+    "usPct": 368.13333,
+    "themStars": 72,
+    "themPct": 0.0,
+    "result": "menang",
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20230909T161347.000Z",
+    "end": "20230909T161347.000Z",
+    "opponent": null,
+    "size": 15,
+    "perMember": 1,
+    "usStars": 266,
+    "usPct": 477.6,
+    "themStars": 109,
+    "themPct": 0.0,
+    "result": "menang",
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20231007T135454.000Z",
+    "end": "20231007T135454.000Z",
+    "opponent": "Bagong Templo",
+    "size": 10,
+    "perMember": 2,
+    "usStars": 8,
+    "usPct": 32.6,
+    "themStars": 18,
+    "themPct": 63.4,
+    "result": "kalah",
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20251116T045613.000Z",
+    "end": "20251116T045613.000Z",
+    "opponent": "هخامنشیان",
+    "size": 5,
+    "perMember": 2,
+    "usStars": 10,
+    "usPct": 78.8,
+    "themStars": 14,
+    "themPct": 99.0,
+    "result": "kalah",
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20251118T105922.000Z",
+    "end": "20251118T105922.000Z",
+    "opponent": "SlowlyMoon",
+    "size": 5,
+    "perMember": 2,
+    "usStars": 15,
+    "usPct": 100.0,
+    "themStars": 5,
+    "themPct": 45.2,
+    "result": "menang",
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20251120T151412.000Z",
+    "end": "20251120T151412.000Z",
+    "opponent": "C-Money Clan",
+    "size": 5,
+    "perMember": 2,
+    "usStars": 15,
+    "usPct": 100.0,
+    "themStars": 14,
+    "themPct": 94.6,
+    "result": "menang",
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20251122T165035.000Z",
+    "end": "20251122T165035.000Z",
+    "opponent": "الملوك",
+    "size": 5,
+    "perMember": 2,
+    "usStars": 15,
+    "usPct": 100.0,
+    "themStars": 15,
+    "themPct": 100.0,
+    "result": "seri",
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20251124T194945.000Z",
+    "end": "20251124T194945.000Z",
+    "opponent": "Persian Kings",
+    "size": 5,
+    "perMember": 2,
+    "usStars": 15,
+    "usPct": 100.0,
+    "themStars": 15,
+    "themPct": 100.0,
+    "result": "seri",
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20251128T145243.000Z",
+    "end": "20251128T145243.000Z",
+    "opponent": "Kishan",
+    "size": 5,
+    "perMember": 2,
+    "usStars": 15,
+    "usPct": 100.0,
+    "themStars": 11,
+    "themPct": 89.8,
+    "result": "menang",
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20251130T143618.000Z",
+    "end": "20251130T143618.000Z",
+    "opponent": "Wu Tang Clan",
+    "size": 5,
+    "perMember": 2,
+    "usStars": 15,
+    "usPct": 100.0,
+    "themStars": 8,
+    "themPct": 61.2,
+    "result": "menang",
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20251202T191746.000Z",
+    "end": "20251202T191746.000Z",
+    "opponent": "The No$wag Clan",
+    "size": 5,
+    "perMember": 2,
+    "usStars": 15,
+    "usPct": 100.0,
+    "themStars": 14,
+    "themPct": 96.0,
+    "result": "menang",
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20251205T081535.000Z",
+    "end": "20251205T081535.000Z",
+    "opponent": "pito clan",
+    "size": 5,
+    "perMember": 2,
+    "usStars": 15,
+    "usPct": 100.0,
+    "themStars": 15,
+    "themPct": 100.0,
+    "result": "seri",
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20251209T210826.000Z",
+    "end": "20251209T210826.000Z",
+    "opponent": "ون بيس",
+    "size": 5,
+    "perMember": 2,
+    "usStars": 15,
+    "usPct": 100.0,
+    "themStars": 11,
+    "themPct": 94.6,
+    "result": "menang",
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20260309T123852.000Z",
+    "end": "20260309T123852.000Z",
+    "opponent": null,
+    "size": 5,
+    "perMember": 1,
+    "usStars": 10,
+    "usPct": 71.6,
+    "themStars": 92,
+    "themPct": 0.0,
+    "result": "seri",
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20260807T040107.000Z",
+    "end": "20260807T040107.000Z",
+    "opponent": "BANGLADESH TH-1",
+    "size": 5,
+    "perMember": 2,
+    "usStars": 15,
+    "usPct": 100.0,
+    "themStars": 15,
+    "themPct": 100.0,
+    "result": "seri",
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20260809T064223.000Z",
+    "end": "20260809T064223.000Z",
+    "opponent": "Stars Farmer",
+    "size": 5,
+    "perMember": 2,
+    "usStars": 15,
+    "usPct": 100.0,
+    "themStars": 15,
+    "themPct": 100.0,
+    "result": "seri",
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20260812T071951.000Z",
+    "end": "20260812T071951.000Z",
+    "opponent": "DEMONS",
+    "size": 5,
+    "perMember": 2,
+    "usStars": 15,
+    "usPct": 100.0,
+    "themStars": 12,
+    "themPct": 94.2,
+    "result": "menang",
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20260815T035743.000Z",
+    "end": "20260815T035743.000Z",
+    "opponent": "Crabbo Company",
+    "size": 5,
+    "perMember": 2,
+    "usStars": 15,
+    "usPct": 100.0,
+    "themStars": 15,
+    "themPct": 100.0,
+    "result": "seri",
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20260819T035103.000Z",
+    "end": "20260819T035103.000Z",
+    "opponent": "Magical Water✨",
+    "size": 5,
+    "perMember": 2,
+    "usStars": 15,
+    "usPct": 100.0,
+    "themStars": 15,
+    "themPct": 100.0,
+    "result": "seri",
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20260821T163723.000Z",
+    "end": "20260821T163723.000Z",
+    "opponent": "MallTheGooat",
+    "size": 5,
+    "perMember": 2,
+    "usStars": 15,
+    "usPct": 100.0,
+    "themStars": 6,
+    "themPct": 40.0,
+    "result": "menang",
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20260825T080500.000Z",
+    "end": "20260825T080500.000Z",
+    "opponent": "Biji",
+    "size": 5,
+    "perMember": 2,
+    "usStars": 15,
+    "usPct": 100.0,
+    "themStars": 15,
+    "themPct": 100.0,
+    "result": "seri",
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20260827T115045.000Z",
+    "end": "20260827T115045.000Z",
+    "opponent": "GARUDA TWO",
+    "size": 5,
+    "perMember": 2,
+    "usStars": 15,
+    "usPct": 100.0,
+    "themStars": 15,
+    "themPct": 100.0,
+    "result": "seri",
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20260830T045957.000Z",
+    "end": "20260830T045957.000Z",
+    "opponent": "escapysm",
+    "size": 5,
+    "perMember": 2,
+    "usStars": 15,
+    "usPct": 100.0,
+    "themStars": 15,
+    "themPct": 100.0,
+    "result": "seri",
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20260901T223319.000Z",
+    "end": "20260901T223319.000Z",
+    "opponent": "Purworejo⛱️",
+    "size": 5,
+    "perMember": 2,
+    "usStars": 15,
+    "usPct": 100.0,
+    "themStars": 6,
+    "themPct": 40.0,
+    "result": "menang",
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20260910T094321.000Z",
+    "end": "20260910T094321.000Z",
+    "opponent": null,
+    "size": 30,
+    "perMember": 1,
+    "usStars": 90,
+    "usPct": 116.76667,
+    "themStars": 516,
+    "themPct": 0.0,
+    "result": "seri",
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20260913T021839.000Z",
+    "end": "20260913T021839.000Z",
+    "opponent": "Champions",
+    "size": 15,
+    "perMember": 2,
+    "usStars": 45,
+    "usPct": 100.0,
+    "themStars": 45,
+    "themPct": 100.0,
+    "result": "seri",
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20260917T213612.000Z",
+    "end": "20260917T213612.000Z",
+    "opponent": "تهران‌بزرگ",
+    "size": 15,
+    "perMember": 2,
+    "usStars": 45,
+    "usPct": 100.0,
+    "themStars": 44,
+    "themPct": 99.8,
+    "result": "menang",
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20260920T123549.000Z",
+    "end": "20260920T123549.000Z",
+    "opponent": "تبریز اشاخ لاری",
+    "size": 15,
+    "perMember": 2,
+    "usStars": 45,
+    "usPct": 100.0,
+    "themStars": 45,
+    "themPct": 100.0,
+    "result": "seri",
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20260923T220132.000Z",
+    "end": "20260923T220132.000Z",
+    "opponent": "قهرمانان وار",
+    "size": 15,
+    "perMember": 2,
+    "usStars": 45,
+    "usPct": 100.0,
+    "themStars": 45,
+    "themPct": 100.0,
+    "result": "seri",
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20260926T230052.000Z",
+    "end": "20260926T230052.000Z",
+    "opponent": "dorheyren",
+    "size": 10,
+    "perMember": 2,
+    "usStars": 30,
+    "usPct": 100.0,
+    "themStars": 6,
+    "themPct": 20.0,
+    "result": "menang",
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20260929T090707.000Z",
+    "end": "20260929T090707.000Z",
+    "opponent": "KKR BOY",
+    "size": 15,
+    "perMember": 2,
+    "usStars": 45,
+    "usPct": 100.0,
+    "themStars": 33,
+    "themPct": 77.4,
+    "result": "menang",
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20261001T115848.000Z",
+    "end": "20261001T115848.000Z",
+    "opponent": "pake ko",
+    "size": 15,
+    "perMember": 2,
+    "usStars": 45,
+    "usPct": 100.0,
+    "themStars": 41,
+    "themPct": 93.4,
+    "result": "menang",
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20261010T015213.000Z",
+    "end": "20261010T015213.000Z",
+    "opponent": null,
+    "size": 30,
+    "perMember": 1,
+    "usStars": 285,
+    "usPct": 345.53333,
+    "themStars": 487,
+    "themPct": 0.0,
+    "result": "seri",
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20261012T113131.000Z",
+    "end": "20261012T113131.000Z",
+    "opponent": "PT.CintaSejati",
+    "size": 20,
+    "perMember": 2,
+    "usStars": 60,
+    "usPct": 100.0,
+    "themStars": 60,
+    "themPct": 100.0,
+    "result": "seri",
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20261014T161230.000Z",
+    "end": "20261014T161230.000Z",
+    "opponent": "Chief of Armie",
+    "size": 20,
+    "perMember": 2,
+    "usStars": 60,
+    "usPct": 100.0,
+    "themStars": 56,
+    "themPct": 94.05,
+    "result": "menang",
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20261017T044905.000Z",
+    "end": "20261017T044905.000Z",
+    "opponent": "K O M A R kEcE",
+    "size": 20,
+    "perMember": 2,
+    "usStars": 60,
+    "usPct": 100.0,
+    "themStars": 59,
+    "themPct": 99.65,
+    "result": "menang",
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20261019T082556.000Z",
+    "end": "20261019T082556.000Z",
+    "opponent": "مردان پدگی",
+    "size": 20,
+    "perMember": 2,
+    "usStars": 60,
+    "usPct": 100.0,
+    "themStars": 57,
+    "themPct": 95.0,
+    "result": "menang",
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20261021T131710.000Z",
+    "end": "20261021T131710.000Z",
+    "opponent": "tara yakult",
+    "size": 20,
+    "perMember": 2,
+    "usStars": 60,
+    "usPct": 100.0,
+    "themStars": 60,
+    "themPct": 100.0,
+    "result": "seri",
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20261023T132326.000Z",
+    "end": "20261023T132326.000Z",
+    "opponent": "Fennecs d'acier",
+    "size": 20,
+    "perMember": 2,
+    "usStars": 60,
+    "usPct": 100.0,
+    "themStars": 55,
+    "themPct": 94.0,
+    "result": "menang",
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20261025T143553.000Z",
+    "end": "20261025T143553.000Z",
+    "opponent": "plengerr",
+    "size": 30,
+    "perMember": 2,
+    "usStars": 90,
+    "usPct": 100.0,
+    "themStars": 90,
+    "themPct": 100.0,
+    "result": "seri",
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20261109T094849.000Z",
+    "end": "20261109T094849.000Z",
+    "opponent": null,
+    "size": 30,
+    "perMember": 1,
+    "usStars": 604,
+    "usPct": 622.8333,
+    "themStars": 295,
+    "themPct": 0.0,
+    "result": "menang",
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20261112T062646.000Z",
+    "end": "20261112T062646.000Z",
+    "opponent": "Bhorhatmow",
+    "size": 25,
+    "perMember": 2,
+    "usStars": 75,
+    "usPct": 100.0,
+    "themStars": 75,
+    "themPct": 100.0,
+    "result": "seri",
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20261114T080842.000Z",
+    "end": "20261114T080842.000Z",
+    "opponent": "WONOSRI CLAN",
+    "size": 25,
+    "perMember": 2,
+    "usStars": 75,
+    "usPct": 100.0,
+    "themStars": 34,
+    "themPct": 48.84,
+    "result": "menang",
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20261116T095220.000Z",
+    "end": "20261116T095220.000Z",
+    "opponent": "فلاورجان",
+    "size": 25,
+    "perMember": 2,
+    "usStars": 75,
+    "usPct": 100.0,
+    "themStars": 66,
+    "themPct": 94.56,
+    "result": "menang",
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20261118T102327.000Z",
+    "end": "20261118T102327.000Z",
+    "opponent": "Team W",
+    "size": 25,
+    "perMember": 2,
+    "usStars": 75,
+    "usPct": 100.0,
+    "themStars": 75,
+    "themPct": 100.0,
+    "result": "seri",
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20261120T120034.000Z",
+    "end": "20261120T120034.000Z",
+    "opponent": "⭐INDIAN ARMY⭐",
+    "size": 25,
+    "perMember": 2,
+    "usStars": 75,
+    "usPct": 100.0,
+    "themStars": 64,
+    "themPct": 86.96,
+    "result": "menang",
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20261122T113927.000Z",
+    "end": "20261122T113927.000Z",
+    "opponent": "MAVALA",
+    "size": 30,
+    "perMember": 2,
+    "usStars": 90,
+    "usPct": 100.0,
+    "themStars": 61,
+    "themPct": 70.26667,
+    "result": "menang",
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20261124T112246.000Z",
+    "end": "20261124T112246.000Z",
+    "opponent": "ABAGATAN clash™",
+    "size": 30,
+    "perMember": 2,
+    "usStars": 90,
+    "usPct": 100.0,
+    "themStars": 90,
+    "themPct": 100.0,
+    "result": "seri",
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20261126T151425.000Z",
+    "end": "20261126T151425.000Z",
+    "opponent": "EL PERLA NEGRA",
+    "size": 30,
+    "perMember": 2,
+    "usStars": 90,
+    "usPct": 100.0,
+    "themStars": 86,
+    "themPct": 98.2,
+    "result": "menang",
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20261129T085846.000Z",
+    "end": "20261129T085846.000Z",
+    "opponent": "EMPIRE KNIGHTS",
+    "size": 35,
+    "perMember": 2,
+    "usStars": 105,
+    "usPct": 100.0,
+    "themStars": 104,
+    "themPct": 99.85714,
+    "result": "menang",
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20261201T090854.000Z",
+    "end": "20261201T090854.000Z",
+    "opponent": "L'éclair Jaune",
+    "size": 30,
+    "perMember": 2,
+    "usStars": 90,
+    "usPct": 100.0,
+    "themStars": 89,
+    "themPct": 99.833336,
+    "result": "menang",
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20261209T105941.000Z",
+    "end": "20261209T105941.000Z",
+    "opponent": null,
+    "size": 30,
+    "perMember": 1,
+    "usStars": 666,
+    "usPct": 669.8333,
+    "themStars": 293,
+    "themPct": 0.0,
+    "result": "menang",
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20261211T114354.000Z",
+    "end": "20261211T114354.000Z",
+    "opponent": "الاسود",
+    "size": 40,
+    "perMember": 2,
+    "usStars": 120,
+    "usPct": 100.0,
+    "themStars": 102,
+    "themPct": 89.625,
+    "result": "menang",
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20261213T112729.000Z",
+    "end": "20261213T112729.000Z",
+    "opponent": "Persian Golf",
+    "size": 45,
+    "perMember": 2,
+    "usStars": 135,
+    "usPct": 100.0,
+    "themStars": 135,
+    "themPct": 100.0,
+    "result": "seri",
+    "members": [],
+    "source": "warlog"
+   },
+   {
+    "id": "20261215T104939.000Z",
+    "end": "20261215T104939.000Z",
+    "opponent": "KSA POWER",
+    "size": 40,
+    "perMember": 2,
+    "usStars": 120,
+    "usPct": 100.0,
+    "themStars": 116,
+    "themPct": 99.2,
+    "result": "menang",
+    "members": [],
+    "source": "warlog"
+   }
+  ]
  },
  "raidlog": {
   "#LJVCL2R2": [
