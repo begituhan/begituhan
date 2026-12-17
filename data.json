@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T23:31:37.441938+00:00",
+ "generated": "2026-12-17T00:06:44.386475+00:00",
  "clans": {
   "#LJVCL2R2": {
    "tag": "#LJVCL2R2",
@@ -42,7 +42,7 @@
      "role": "leader",
      "th": 19,
      "trophies": 310,
-     "donations": 8933,
+     "donations": 9108,
      "received": 4886,
      "rank": 2,
      "capitalContributions": 0,
@@ -58,7 +58,7 @@
      "th": 19,
      "trophies": 304,
      "donations": 3983,
-     "received": 2452,
+     "received": 2516,
      "rank": 3,
      "capitalContributions": 0,
      "league": "Titan League I",
@@ -132,7 +132,7 @@
      "role": "admin",
      "th": 17,
      "trophies": 0,
-     "donations": 957,
+     "donations": 1016,
      "received": 222,
      "rank": 8,
      "capitalContributions": 0,
@@ -176,9 +176,9 @@
      "name": "M R A",
      "role": "member",
      "th": 17,
-     "trophies": 134,
+     "trophies": 174,
      "donations": 0,
-     "received": 55,
+     "received": 142,
      "rank": 11,
      "capitalContributions": 0,
      "league": "Unranked",
@@ -341,7 +341,7 @@
      "name": "Bayanganmu",
      "role": "admin",
      "th": 17,
-     "trophies": 98,
+     "trophies": 113,
      "donations": 735,
      "received": 613,
      "rank": 22,
@@ -401,9 +401,9 @@
      "name": "M R A",
      "role": "member",
      "th": 16,
-     "trophies": 58,
+     "trophies": 98,
      "donations": 0,
-     "received": 82,
+     "received": 165,
      "rank": 26,
      "capitalContributions": 0,
      "league": "Unranked",
@@ -717,7 +717,7 @@
  "wars": {
   "#LJVCL2R2": {
    "state": "inWar",
-   "fetched": "2026-12-16T23:31:37.441938+00:00",
+   "fetched": "2026-12-17T00:06:44.386475+00:00",
    "size": 40,
    "perMember": 2,
    "prepStart": "20261215T112854.000Z",
@@ -4473,7 +4473,7 @@
    "weekly_top": [
     [
      "M R A",
-     8933
+     9108
     ],
     [
      "Lemon",
@@ -4513,14 +4513,6 @@
     ]
    ],
    "changes": [
-    {
-     "ts": "2026-12-12T11:41:35.554673+00:00",
-     "text": "DON: Lemon 2723 -> 2768 (+45)"
-    },
-    {
-     "ts": "2026-12-12T12:41:23.818295+00:00",
-     "text": "DON: ★Warrior Empire 363 -> 469 (+106)"
-    },
     {
      "ts": "2026-12-12T12:41:23.818295+00:00",
      "text": "DON: Sudi Yampit 劉家揚 2746 -> 2834 (+88)"
@@ -5712,6 +5704,14 @@
     {
      "ts": "2026-12-16T23:31:37.441938+00:00",
      "text": "DON: IZAMLORD.354 109 -> 115 (+6)"
+    },
+    {
+     "ts": "2026-12-17T00:06:44.386475+00:00",
+     "text": "DON: M R A 8933 -> 9108 (+175)"
+    },
+    {
+     "ts": "2026-12-17T00:06:44.386475+00:00",
+     "text": "DON: LYRAAA 957 -> 1016 (+59)"
     }
    ],
    "warlogTried": true
@@ -81487,7 +81487,7 @@
      "warAttacks": 2,
      "wars": 1,
      "cwlStars": 0,
-     "donations": 8933,
+     "donations": 9108,
      "received": 4886,
      "inClan": true
     },
@@ -81499,7 +81499,7 @@
      "wars": 1,
      "cwlStars": 0,
      "donations": 3983,
-     "received": 2452,
+     "received": 2516,
      "inClan": true
     },
     "#9UCPCYGR2": {
@@ -81564,7 +81564,7 @@
      "warAttacks": 2,
      "wars": 1,
      "cwlStars": 0,
-     "donations": 957,
+     "donations": 1016,
      "received": 222,
      "inClan": true
     },
@@ -81598,7 +81598,7 @@
      "wars": 1,
      "cwlStars": 0,
      "donations": 0,
-     "received": 55,
+     "received": 142,
      "inClan": true
     },
     "#LJLPV89UJ": {
@@ -81730,7 +81730,7 @@
      "wars": 1,
      "cwlStars": 0,
      "donations": 0,
-     "received": 82,
+     "received": 165,
      "inClan": true
     },
     "#8JC0808UQ": {
