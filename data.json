@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T01:05:10.556475+00:00",
+ "generated": "2026-12-17T01:56:45.372144+00:00",
  "clans": {
   "#LJVCL2R2": {
    "tag": "#LJVCL2R2",
@@ -117,8 +117,8 @@
      "role": "admin",
      "th": 19,
      "trophies": 780,
-     "donations": 602,
-     "received": 1562,
+     "donations": 662,
+     "received": 1626,
      "rank": 7,
      "capitalContributions": 0,
      "league": "Unranked",
@@ -238,7 +238,7 @@
      "th": 19,
      "trophies": 0,
      "donations": 0,
-     "received": 0,
+     "received": 60,
      "rank": 15,
      "capitalContributions": 0,
      "league": "Master League III",
@@ -252,7 +252,7 @@
      "role": "admin",
      "th": 15,
      "trophies": 550,
-     "donations": 3664,
+     "donations": 3788,
      "received": 214,
      "rank": 16,
      "capitalContributions": 0,
@@ -297,7 +297,7 @@
      "role": "member",
      "th": 16,
      "trophies": 235,
-     "donations": 1156,
+     "donations": 1201,
      "received": 433,
      "rank": 19,
      "capitalContributions": 0,
@@ -417,7 +417,7 @@
      "role": "admin",
      "th": 14,
      "trophies": 285,
-     "donations": 4230,
+     "donations": 4300,
      "received": 1292,
      "rank": 27,
      "capitalContributions": 0,
@@ -462,7 +462,7 @@
      "role": "admin",
      "th": 14,
      "trophies": 369,
-     "donations": 1347,
+     "donations": 1411,
      "received": 1731,
      "rank": 30,
      "capitalContributions": 0,
@@ -538,7 +538,7 @@
      "th": 13,
      "trophies": 47,
      "donations": 140,
-     "received": 3465,
+     "received": 3540,
      "rank": 35,
      "capitalContributions": 0,
      "league": "Unranked",
@@ -568,7 +568,7 @@
      "th": 13,
      "trophies": 26,
      "donations": 610,
-     "received": 1920,
+     "received": 2014,
      "rank": 37,
      "capitalContributions": 0,
      "league": "Unranked",
@@ -613,7 +613,7 @@
      "th": 12,
      "trophies": 279,
      "donations": 145,
-     "received": 1482,
+     "received": 1552,
      "rank": 40,
      "capitalContributions": 0,
      "league": "Unranked",
@@ -717,7 +717,7 @@
  "wars": {
   "#LJVCL2R2": {
    "state": "inWar",
-   "fetched": "2026-12-17T01:05:10.556475+00:00",
+   "fetched": "2026-12-17T01:56:45.372144+00:00",
    "size": 40,
    "perMember": 2,
    "prepStart": "20261215T112854.000Z",
@@ -727,9 +727,9 @@
     "tag": "#LJVCL2R2",
     "name": "BIG COMBAT",
     "level": 18,
-    "stars": 108,
-    "pct": 90.0,
-    "attacks": 43,
+    "stars": 120,
+    "pct": 100.0,
+    "attacks": 50,
     "badge": "https://api-assets.clashofclans.com/badges/200/CPOBwdCpXBgjvYC5Q315l4LRCIuW-qBjSIFHrLPIikQ.png",
     "members": [
      {
@@ -1118,7 +1118,20 @@
       "th": 15,
       "pos": 18,
       "defended": 2,
-      "attacks": [],
+      "attacks": [
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 93,
+        "defender": "#PL8RG298G"
+       },
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 94,
+        "defender": "#GJUYYQRGV"
+       }
+      ],
       "best": {
        "stars": 3,
        "pct": 100,
@@ -1426,7 +1439,14 @@
       "th": 13,
       "pos": 33,
       "defended": 2,
-      "attacks": [],
+      "attacks": [
+       {
+        "stars": 1,
+        "pct": 5,
+        "order": 100,
+        "defender": "#G0VUYYL00"
+       }
+      ],
       "best": {
        "stars": 3,
        "pct": 100,
@@ -1472,7 +1492,14 @@
       "th": 13,
       "pos": 36,
       "defended": 1,
-      "attacks": [],
+      "attacks": [
+       {
+        "stars": 1,
+        "pct": 57,
+        "order": 99,
+        "defender": "#R2G9VV9UU"
+       }
+      ],
       "best": {
        "stars": 3,
        "pct": 100,
@@ -1485,7 +1512,20 @@
       "th": 12,
       "pos": 37,
       "defended": 1,
-      "attacks": [],
+      "attacks": [
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 96,
+        "defender": "#QV08R0VYY"
+       },
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 98,
+        "defender": "#QJ0CGJ9VG"
+       }
+      ],
       "best": {
        "stars": 3,
        "pct": 100,
@@ -1497,9 +1537,20 @@
       "name": "NO PERMATUR COK",
       "th": 12,
       "pos": 38,
-      "defended": 0,
-      "attacks": [],
-      "best": null
+      "defended": 1,
+      "attacks": [
+       {
+        "stars": 1,
+        "pct": 75,
+        "order": 97,
+        "defender": "#QJ0CGJ9VG"
+       }
+      ],
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#GVY0GRGLR"
+      }
      },
      {
       "tag": "#R2QRY2UVR",
@@ -1540,9 +1591,9 @@
     "tag": "#2RQPLLCQU",
     "name": "Союз СССР",
     "level": 18,
-    "stars": 117,
-    "pct": 97.5,
-    "attacks": 49,
+    "stars": 120,
+    "pct": 100.0,
+    "attacks": 50,
     "badge": "https://api-assets.clashofclans.com/badges/200/QtZgekLYUCrFjnJO7NFVd0kRgIb-RKyQYG7xMTxdr5o.png",
     "members": [
      {
@@ -1550,7 +1601,7 @@
       "name": "АМАРОК",
       "th": 19,
       "pos": 1,
-      "defended": 1,
+      "defended": 2,
       "attacks": [
        {
         "stars": 3,
@@ -2051,7 +2102,7 @@
       "name": "ДОЖДЬ",
       "th": 15,
       "pos": 21,
-      "defended": 1,
+      "defended": 2,
       "attacks": [
        {
         "stars": 3,
@@ -2091,7 +2142,14 @@
       "th": 14,
       "pos": 23,
       "defended": 1,
-      "attacks": [],
+      "attacks": [
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 95,
+        "defender": "#QCYUP0Y0R"
+       }
+      ],
       "best": {
        "stars": 3,
        "pct": 100,
@@ -2311,36 +2369,52 @@
       "name": "Telo",
       "th": 13,
       "pos": 36,
-      "defended": 0,
+      "defended": 1,
       "attacks": [],
-      "best": null
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#GQLYQ90L0"
+      }
      },
      {
       "tag": "#GJUYYQRGV",
       "name": "Xasan",
       "th": 13,
       "pos": 37,
-      "defended": 0,
+      "defended": 1,
       "attacks": [],
-      "best": null
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#GQLYQ90L0"
+      }
      },
      {
       "tag": "#QV08R0VYY",
       "name": "khaki",
       "th": 13,
       "pos": 38,
-      "defended": 0,
+      "defended": 1,
       "attacks": [],
-      "best": null
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#99L829P0V"
+      }
      },
      {
       "tag": "#QJ0CGJ9VG",
       "name": "Спидран 15 тх",
       "th": 13,
       "pos": 39,
-      "defended": 0,
+      "defended": 2,
       "attacks": [],
-      "best": null
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#99L829P0V"
+      }
      },
      {
       "tag": "#R89Q09G8P",
@@ -4477,7 +4551,7 @@
     ],
     [
      "Lemon",
-     4230
+     4300
     ],
     [
      "Sudi Yampit 劉家揚",
@@ -4485,7 +4559,7 @@
     ],
     [
      "R-1Az",
-     3664
+     3788
     ],
     [
      "Mr. Shadow",
@@ -4513,26 +4587,6 @@
     ]
    ],
    "changes": [
-    {
-     "ts": "2026-12-12T12:41:23.818295+00:00",
-     "text": "DON: M R A 559 -> 637 (+78)"
-    },
-    {
-     "ts": "2026-12-12T12:41:23.818295+00:00",
-     "text": "DON: R-1Az 616 -> 646 (+30)"
-    },
-    {
-     "ts": "2026-12-12T12:41:23.818295+00:00",
-     "text": "DON: Lemon 2768 -> 2838 (+70)"
-    },
-    {
-     "ts": "2026-12-12T14:08:23.256669+00:00",
-     "text": "DON: M R A 6589 -> 6728 (+139)"
-    },
-    {
-     "ts": "2026-12-12T14:08:23.256669+00:00",
-     "text": "DON: LYRAAA 380 -> 411 (+31)"
-    },
     {
      "ts": "2026-12-12T14:08:23.256669+00:00",
      "text": "DON: iDraxo 1545 -> 1628 (+83)"
@@ -5712,6 +5766,26 @@
     {
      "ts": "2026-12-17T01:05:10.556475+00:00",
      "text": "DON: MR ABEY 51 -> 81 (+30)"
+    },
+    {
+     "ts": "2026-12-17T01:56:45.372144+00:00",
+     "text": "DON: Wan. 602 -> 662 (+60)"
+    },
+    {
+     "ts": "2026-12-17T01:56:45.372144+00:00",
+     "text": "DON: R-1Az 3664 -> 3788 (+124)"
+    },
+    {
+     "ts": "2026-12-17T01:56:45.372144+00:00",
+     "text": "DON: Noob Baru 1156 -> 1201 (+45)"
+    },
+    {
+     "ts": "2026-12-17T01:56:45.372144+00:00",
+     "text": "DON: Lemon 4230 -> 4300 (+70)"
+    },
+    {
+     "ts": "2026-12-17T01:56:45.372144+00:00",
+     "text": "DON: Andy Af 1347 -> 1411 (+64)"
     }
    ],
    "warlogTried": true
@@ -81308,8 +81382,8 @@
        "tag": "#GQLYQ90L0",
        "name": "iya",
        "th": 15,
-       "stars": 0,
-       "attacks": 0
+       "stars": 6,
+       "attacks": 2
       },
       {
        "tag": "#8GQRCY0G0",
@@ -81413,8 +81487,8 @@
        "tag": "#Y9GGYJ8U9",
        "name": "R-2Az",
        "th": 13,
-       "stars": 0,
-       "attacks": 0
+       "stars": 1,
+       "attacks": 1
       },
       {
        "tag": "#GUPV8JJ02",
@@ -81434,22 +81508,22 @@
        "tag": "#R2C9CQ2V0",
        "name": "miquella",
        "th": 13,
-       "stars": 0,
-       "attacks": 0
+       "stars": 1,
+       "attacks": 1
       },
       {
        "tag": "#99L829P0V",
        "name": "Dandi DND",
        "th": 12,
-       "stars": 0,
-       "attacks": 0
+       "stars": 6,
+       "attacks": 2
       },
       {
        "tag": "#QCYUP0Y0R",
        "name": "NO PERMATUR COK",
        "th": 12,
-       "stars": 0,
-       "attacks": 0
+       "stars": 1,
+       "attacks": 1
       },
       {
        "tag": "#R2QRY2UVR",
@@ -81531,8 +81605,8 @@
      "warAttacks": 1,
      "wars": 1,
      "cwlStars": 0,
-     "donations": 602,
-     "received": 1562,
+     "donations": 662,
+     "received": 1626,
      "inClan": true
     },
     "#8L8U0RVU2": {
@@ -81630,7 +81704,7 @@
      "warAttacks": 2,
      "wars": 1,
      "cwlStars": 0,
-     "donations": 3664,
+     "donations": 3788,
      "received": 214,
      "inClan": true
     },
@@ -81652,7 +81726,7 @@
      "warAttacks": 1,
      "wars": 1,
      "cwlStars": 0,
-     "donations": 1156,
+     "donations": 1201,
      "received": 433,
      "inClan": true
     },
@@ -81762,7 +81836,7 @@
      "warAttacks": 2,
      "wars": 1,
      "cwlStars": 0,
-     "donations": 4230,
+     "donations": 4300,
      "received": 1292,
      "inClan": true
     },
@@ -81773,7 +81847,7 @@
      "warAttacks": 2,
      "wars": 1,
      "cwlStars": 0,
-     "donations": 1347,
+     "donations": 1411,
      "received": 1731,
      "inClan": true
     },
@@ -81851,7 +81925,7 @@
      "wars": 1,
      "cwlStars": 0,
      "donations": 140,
-     "received": 3465,
+     "received": 3540,
      "inClan": true
     },
     "#R2C9CQ2V0": {
@@ -81862,7 +81936,7 @@
      "wars": 1,
      "cwlStars": 0,
      "donations": 610,
-     "received": 1920,
+     "received": 2014,
      "inClan": true
     },
     "#92Q0RJ0PC": {
@@ -81895,7 +81969,7 @@
      "wars": 1,
      "cwlStars": 0,
      "donations": 145,
-     "received": 1482,
+     "received": 1552,
      "inClan": true
     },
     "#V9U29VQR": {
@@ -82005,7 +82079,7 @@
      "wars": 0,
      "cwlStars": 0,
      "donations": 0,
-     "received": 0,
+     "received": 60,
      "inClan": true
     },
     "#Y20YG2R0Y": {
@@ -82186,8 +82260,8 @@
     "kind": "war",
     "end": "20261217T102854.000Z",
     "opponent": "Союз СССР",
-    "usStars": 108,
-    "themStars": 117,
+    "usStars": 120,
+    "themStars": 120,
     "size": 40,
     "perMember": 2,
     "zero": [
@@ -82202,12 +82276,6 @@
       "name": "Do'a Ibu",
       "th": 16,
       "pos": 16
-     },
-     {
-      "tag": "#GQLYQ90L0",
-      "name": "iya",
-      "th": 15,
-      "pos": 18
      },
      {
       "tag": "#Y22RVPUC8",
@@ -82228,34 +82296,10 @@
       "pos": 29
      },
      {
-      "tag": "#Y9GGYJ8U9",
-      "name": "R-2Az",
-      "th": 13,
-      "pos": 33
-     },
-     {
       "tag": "#R8RGYVYG9",
       "name": "IZAMLORD",
       "th": 13,
       "pos": 35
-     },
-     {
-      "tag": "#R2C9CQ2V0",
-      "name": "miquella",
-      "th": 13,
-      "pos": 36
-     },
-     {
-      "tag": "#99L829P0V",
-      "name": "Dandi DND",
-      "th": 12,
-      "pos": 37
-     },
-     {
-      "tag": "#QCYUP0Y0R",
-      "name": "NO PERMATUR COK",
-      "th": 12,
-      "pos": 38
      },
      {
       "tag": "#R2QRY2UVR",
@@ -82332,10 +82376,28 @@
       "pos": 32
      },
      {
+      "tag": "#Y9GGYJ8U9",
+      "name": "R-2Az",
+      "th": 13,
+      "pos": 33
+     },
+     {
       "tag": "#GUPV8JJ02",
       "name": "Setya",
       "th": 13,
       "pos": 34
+     },
+     {
+      "tag": "#R2C9CQ2V0",
+      "name": "miquella",
+      "th": 13,
+      "pos": 36
+     },
+     {
+      "tag": "#QCYUP0Y0R",
+      "name": "NO PERMATUR COK",
+      "th": 12,
+      "pos": 38
      },
      {
       "tag": "#R2G89P8PY",
