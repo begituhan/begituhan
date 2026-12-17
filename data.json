@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T13:27:10.847027+00:00",
+ "generated": "2026-12-17T14:21:45.846378+00:00",
  "clans": {
   "#LJVCL2R2": {
    "tag": "#LJVCL2R2",
@@ -43,7 +43,7 @@
      "th": 19,
      "trophies": 363,
      "donations": 4048,
-     "received": 2601,
+     "received": 2640,
      "rank": 2,
      "capitalContributions": 0,
      "league": "Titan League I",
@@ -117,7 +117,7 @@
      "role": "admin",
      "th": 17,
      "trophies": 0,
-     "donations": 1083,
+     "donations": 1087,
      "received": 222,
      "rank": 7,
      "capitalContributions": 0,
@@ -176,7 +176,7 @@
      "name": "seint sizuqa",
      "role": "admin",
      "th": 18,
-     "trophies": 112,
+     "trophies": 122,
      "donations": 272,
      "received": 584,
      "rank": 11,
@@ -193,7 +193,7 @@
      "th": 16,
      "trophies": 490,
      "donations": 706,
-     "received": 1248,
+     "received": 1298,
      "rank": 12,
      "capitalContributions": 0,
      "league": "Unranked",
@@ -222,7 +222,7 @@
      "role": "member",
      "th": 19,
      "trophies": 0,
-     "donations": 0,
+     "donations": 85,
      "received": 60,
      "rank": 14,
      "capitalContributions": 0,
@@ -237,7 +237,7 @@
      "role": "member",
      "th": 15,
      "trophies": 570,
-     "donations": 132,
+     "donations": 199,
      "received": 0,
      "rank": 15,
      "capitalContributions": 0,
@@ -386,7 +386,7 @@
      "name": "Mrc",
      "role": "member",
      "th": 13,
-     "trophies": 134,
+     "trophies": 338,
      "donations": 249,
      "received": 158,
      "rank": 25,
@@ -596,9 +596,9 @@
      "name": "Z E R O",
      "role": "admin",
      "th": 11,
-     "trophies": 254,
+     "trophies": 318,
      "donations": 74,
-     "received": 1074,
+     "received": 1141,
      "rank": 39,
      "capitalContributions": 0,
      "league": "Unranked",
@@ -687,7 +687,7 @@
  "wars": {
   "#LJVCL2R2": {
    "state": "preparation",
-   "fetched": "2026-12-17T13:27:10.847027+00:00",
+   "fetched": "2026-12-17T14:21:45.846378+00:00",
    "size": 40,
    "perMember": 2,
    "prepStart": "20261217T112253.000Z",
@@ -3579,18 +3579,6 @@
    ],
    "changes": [
     {
-     "ts": "2026-12-13T11:24:25.681991+00:00",
-     "text": "DON: 天堂YMIR 1440 -> 1495 (+55)"
-    },
-    {
-     "ts": "2026-12-13T11:24:25.681991+00:00",
-     "text": "DON: R-1Az 1503 -> 1655 (+152)"
-    },
-    {
-     "ts": "2026-12-13T11:24:25.681991+00:00",
-     "text": "DON: Noob Baru 878 -> 880 (+2)"
-    },
-    {
      "ts": "2026-12-13T14:00:37.354329+00:00",
      "text": "DON: 天堂YMIR 1495 -> 1573 (+78)"
     },
@@ -4777,6 +4765,18 @@
     {
      "ts": "2026-12-17T13:27:10.847027+00:00",
      "text": "DON: Bayanganmu 799 -> 854 (+55)"
+    },
+    {
+     "ts": "2026-12-17T14:21:45.846378+00:00",
+     "text": "DON: LYRAAA 1083 -> 1087 (+4)"
+    },
+    {
+     "ts": "2026-12-17T14:21:45.846378+00:00",
+     "text": "DON: Azkar Bakugan™ 0 -> 85 (+85)"
+    },
+    {
+     "ts": "2026-12-17T14:21:45.846378+00:00",
+     "text": "DON: R-1Az 132 -> 199 (+67)"
     }
    ],
    "warlogTried": true
@@ -80020,7 +80020,7 @@
      "wars": 2,
      "cwlStars": 0,
      "donations": 4048,
-     "received": 2601,
+     "received": 2640,
      "inClan": true
     },
     "#9UCPCYGR2": {
@@ -80085,7 +80085,7 @@
      "warAttacks": 4,
      "wars": 2,
      "cwlStars": 0,
-     "donations": 1083,
+     "donations": 1087,
      "received": 222,
      "inClan": true
     },
@@ -80130,7 +80130,7 @@
      "wars": 2,
      "cwlStars": 0,
      "donations": 706,
-     "received": 1248,
+     "received": 1298,
      "inClan": true
     },
     "#GQLYQ90L0": {
@@ -80151,7 +80151,7 @@
      "warAttacks": 4,
      "wars": 2,
      "cwlStars": 0,
-     "donations": 132,
+     "donations": 199,
      "received": 0,
      "inClan": true
     },
@@ -80460,7 +80460,7 @@
      "wars": 2,
      "cwlStars": 0,
      "donations": 74,
-     "received": 1074,
+     "received": 1141,
      "inClan": true
     },
     "#QCYUP0Y0R": {
@@ -80525,7 +80525,7 @@
      "warAttacks": 0,
      "wars": 0,
      "cwlStars": 0,
-     "donations": 0,
+     "donations": 85,
      "received": 60,
      "inClan": true
     },
