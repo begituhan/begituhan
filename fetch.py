@@ -92,6 +92,42 @@ def conv_war(w, fetched):
             "end": w.get("endTime"), "us": conv_war_side(w.get("clan")),
             "them": conv_war_side(w.get("opponent"))}
 
+def resolve_war(raw, old, now_dt, fetched):
+    """War dari API, atau war lama bila fetch currentwar gagal sesaat.
+
+    api() mengembalikan None saat HTTP error/timeout. Itu BUKAN berarti
+    klan tidak war: 17 Des 2026 endpoint currentwar+warlog gagal sesaat
+    dan wars={} menimpa war yang sedang berjalan (120-120 vs Союз СССР),
+    jadi tab War kosong di aplikasi. Bila fetch gagal (atau respons tidak
+    dikenal) dan data lama masih punya war preparation/inWar yang belum
+    lewat waktu tutupnya, war lama dipertahankan apa adanya; fetch
+    berikutnya yang berhasil akan memperbaruinya. Respons sah
+    state=notInWar tetap berarti tidak ada war."""
+    if raw and raw.get("state") in ("preparation", "inWar", "warEnded", "notInWar"):
+        return conv_war(raw, fetched)
+    old_war = ((old.get("wars") or {}).get(TAG)) if isinstance(old, dict) else None
+    if old_war and old_war.get("state") in ("preparation", "inWar"):
+        end = parse_api_dt(old_war.get("end"))
+        if not end or end > now_dt:
+            print("WARN currentwar gagal diambil — war lama dipertahankan: "
+                  f"vs {(old_war.get('them') or {}).get('name')} "
+                  f"state={old_war.get('state')} end={old_war.get('end')}",
+                  file=sys.stderr)
+            return old_war
+    return None
+
+def resolve_warlog(raw, old):
+    """Warlog dari API, atau warlog lama bila fetch gagal sesaat
+    (kegagalan yang sama pernah mengosongkan warlog jadi [])."""
+    if raw:
+        return conv_warlog(raw)
+    old_log = ((old.get("warlog") or {}).get(TAG)) if isinstance(old, dict) else None
+    if old_log:
+        print("WARN warlog gagal diambil — warlog lama dipertahankan.",
+              file=sys.stderr)
+        return old_log
+    return []
+
 def conv_warlog(wl):
     # API memberi warlog terbaru->terlama, tapi aplikasi mengharapkan urutan
     # kronologis (terlama->terbaru) seperti data asli pembuat: renderWarLog
@@ -482,8 +518,9 @@ def main():
         try: old = json.load(open("data.json"))
         except Exception: old = {}
 
-    war = conv_war(api(f"/clans/{enc(TAG)}/currentwar"), now)
-    warlog = conv_warlog(api(f"/clans/{enc(TAG)}/warlog"))
+    now_dt = datetime.now(timezone.utc)
+    war = resolve_war(api(f"/clans/{enc(TAG)}/currentwar"), old, now_dt, now)
+    warlog = resolve_warlog(api(f"/clans/{enc(TAG)}/warlog"), old)
     raid, raidlog = conv_raids(api(f"/clans/{enc(TAG)}/capitalraidseasons?limit=4"))
 
     # CWL (awal bulan): grup liga + war tiap ronde
@@ -511,7 +548,6 @@ def main():
     # Sengaja SEBELUM cek "tidak ada perubahan material" di bawah: pengingat
     # ini tergantung waktu berjalan, bukan perubahan data, dan commit-nya
     # ditangani langkah git di workflow walau data.json tidak berubah.
-    now_dt = datetime.now(timezone.utc)
     calon = [war_reminder(war, False, now_dt)]
     for cw in (cwl.get("wars") or {}).values():
         calon.append(war_reminder(cw, True, now_dt))
