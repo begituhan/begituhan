@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T04:39:31.008345+00:00",
+ "generated": "2026-12-18T05:24:30.401451+00:00",
  "clans": {
   "#LJVCL2R2": {
    "tag": "#LJVCL2R2",
@@ -28,7 +28,7 @@
      "th": 19,
      "trophies": 592,
      "donations": 2186,
-     "received": 2828,
+     "received": 2887,
      "rank": 1,
      "capitalContributions": 0,
      "league": "Unranked",
@@ -87,7 +87,7 @@
      "role": "admin",
      "th": 18,
      "trophies": 0,
-     "donations": 1996,
+     "donations": 1999,
      "received": 1604,
      "rank": 5,
      "capitalContributions": 0,
@@ -237,7 +237,7 @@
      "role": "member",
      "th": 15,
      "trophies": 579,
-     "donations": 345,
+     "donations": 401,
      "received": 0,
      "rank": 15,
      "capitalContributions": 0,
@@ -702,7 +702,7 @@
  "wars": {
   "#LJVCL2R2": {
    "state": "preparation",
-   "fetched": "2026-12-18T04:39:31.008345+00:00",
+   "fetched": "2026-12-18T05:24:30.401451+00:00",
    "size": 40,
    "perMember": 2,
    "prepStart": "20261217T112253.000Z",
@@ -3573,7 +3573,7 @@
     ],
     [
      "天堂YMIR",
-     1996
+     1999
     ],
     [
      "Crownoside",
@@ -3593,14 +3593,6 @@
     ]
    ],
    "changes": [
-    {
-     "ts": "2026-12-14T04:54:50.780295+00:00",
-     "text": "DON: R-1Az 111 -> 166 (+55)"
-    },
-    {
-     "ts": "2026-12-14T04:54:50.780295+00:00",
-     "text": "DON: Setya 390 -> 427 (+37)"
-    },
     {
      "ts": "2026-12-14T07:01:54.839273+00:00",
      "text": "DON: LYRAAA 469 -> 471 (+2)"
@@ -4792,6 +4784,14 @@
     {
      "ts": "2026-12-18T04:39:31.008345+00:00",
      "text": "DON: Wan. 961 -> 1207 (+246)"
+    },
+    {
+     "ts": "2026-12-18T05:24:30.401451+00:00",
+     "text": "DON: 天堂YMIR 1996 -> 1999 (+3)"
+    },
+    {
+     "ts": "2026-12-18T05:24:30.401451+00:00",
+     "text": "DON: R-1Az 345 -> 401 (+56)"
     }
    ],
    "warlogTried": true
@@ -79989,7 +79989,7 @@
      "wars": 2,
      "cwlStars": 0,
      "donations": 2186,
-     "received": 2828,
+     "received": 2887,
      "inClan": true
     },
     "#99VR88UU2": {
@@ -80054,7 +80054,7 @@
      "warAttacks": 4,
      "wars": 2,
      "cwlStars": 0,
-     "donations": 1996,
+     "donations": 1999,
      "received": 1604,
      "inClan": true
     },
@@ -80142,7 +80142,7 @@
      "warAttacks": 4,
      "wars": 2,
      "cwlStars": 0,
-     "donations": 345,
+     "donations": 401,
      "received": 0,
      "inClan": true
     },
