@@ -70,9 +70,9 @@
           <h3 class="sub-h">Komposisi Town Hall</h3><div id="compBox"></div>
         </div></details>
         <details class="card fold"><summary>Donasi dan tren</summary><div class="fold-body">
-          <h3 class="sub-h" id="donTitle" style="margin-top:0">Donatur teratas 7 hari</h3>
+          <h3 class="sub-h" id="donTitle" style="margin-top:0">Donatur teratas minggu ini</h3>
           <div class="chart-wrap" id="donationWrap"><canvas id="donationChart"></canvas></div>
-          <div class="empty-note" id="donationEmpty">Belum ada donasi baru dalam 7 hari terakhir. Total donasi musim ini ada di tab Anggota.</div>
+          <div class="empty-note" id="donationEmpty">Belum ada donasi baru minggu ini (Senin–Minggu). Total donasi musim ini ada di tab Anggota.</div>
           <h3 class="sub-h">Tren anggota</h3>
           <div class="chart-wrap"><canvas id="memChart"></canvas></div><div class="empty-note" id="memEmpty"></div>
           <h3 class="sub-h">Tren poin klan</h3>
@@ -125,10 +125,10 @@
           <button id="memberLogMore" type="button" hidden></button>
           <p class="small" style="margin:10px 0 0">Ketuk baris untuk membuka profil player di game. Jam = waktu pertama terdeteksi server (refresh ±30-60 menit).</p>
         </div></details>
-        <details class="card fold" id="donasiCard"><summary>Donasi Mingguan (7 hari terakhir)</summary><div class="fold-body">
+        <details class="card fold" id="donasiCard"><summary>Donasi Mingguan (Senin–Minggu, reset Senin)</summary><div class="fold-body">
           <div id="donasiBox"></div>
           <button id="donasiMore" type="button" hidden></button>
-          <p class="small" style="margin:10px 0 0">Dihitung dari data server 7 hari terakhir; member baru dihitung sejak masuk. Ketuk baris untuk membuka profil player di game.</p>
+          <p class="small" style="margin:10px 0 0">Akumulasi sejak Senin 00.00 WIB, reset tiap Senin pagi; member baru dihitung sejak masuk. Ketuk baris untuk membuka profil player di game.</p>
         </div></details>
         <details class="card fold" id="seasonCard"><summary>Statistik Season (bintang war + donasi)</summary><div class="fold-body">
           <div id="seasonBox"></div>
@@ -209,7 +209,7 @@
   <script>window.DASH = {};</script>
   <script>try{var _p=localStorage.getItem("cow_lang"),_l=String((navigator.languages&&navigator.languages[0])||navigator.language||"id").toLowerCase();if(_p==="en"||((_p!=="id")&&!/^(id|in)(-|_|$)/.test(_l)))document.write('<script src="assets/i18n-en.js?v=20261213r3"><\/script>');}catch(e){}</script>
   <script src="assets/i18n.js?v=20261213r3" defer></script>
-  <script src="assets/app.js?v=20261215r1" defer></script>
+  <script src="assets/app.js?v=20261218r1" defer></script>
   <script src="assets/progress.js?v=20261213r3" defer></script>
   <script src="assets/mobile-tidy.js?v=20261213r3" defer></script>
   <script src="assets/music.js?v=20261213r3" defer></script>

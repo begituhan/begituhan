@@ -311,11 +311,11 @@ function renderDonationChart(clanTag) {
   const weekly = (DATA.meta && DATA.meta[key] && DATA.meta[key].weekly_top) || [];
   let labels = weekly.slice(0, 3).map(x => x[0]), vals = weekly.slice(0, 3).map(x => x[1]), season = false;   // Ringkasan cukup 3 teratas
   if (!labels.length) {
-    // Cadangan: top donor musim ini bila riwayat 7 hari belum tersedia
+    // Cadangan: top donor musim ini bila riwayat minggu ini belum tersedia
     const top = ((getClanObj(key).clan || {}).memberList || []).filter(m => (m.donations || 0) > 0).sort((a, b) => b.donations - a.donations).slice(0, 3);
     labels = top.map(m => m.name); vals = top.map(m => m.donations); season = top.length > 0;
   }
-  const dt = $('donTitle'); if (dt) dt.textContent = season ? 'Donatur teratas musim ini' : 'Donatur teratas 7 hari';
+  const dt = $('donTitle'); if (dt) dt.textContent = season ? 'Donatur teratas musim ini' : 'Donatur teratas minggu ini';
 
   const wrap = $('donationWrap'), note = $('donationEmpty');
   if (wrap && !document.getElementById('donMoreLink')) wrap.insertAdjacentHTML('afterend', '<button type="button" class="see-all" data-open-card="donasiCard">Lihat semua donatur</button>');
@@ -325,13 +325,13 @@ function renderDonationChart(clanTag) {
     note.style.display = 'block';
     const sp = (DATA.historySpanHours || {})[key];
     note.textContent = (sp != null && sp < 24)
-      ? `Riwayat donasi baru terkumpul ${Math.round(sp)} jam, jadi donatur teratas 7 hari belum bisa dihitung. Total donasi musim ini ada di tabel anggota.`
-      : 'Belum ada donasi baru dalam 7 hari terakhir. Total donasi musim ini ada di tabel anggota.';
+      ? `Riwayat donasi baru terkumpul ${Math.round(sp)} jam, jadi donatur teratas minggu ini belum bisa dihitung. Total donasi musim ini ada di tabel anggota.`
+      : 'Belum ada donasi baru minggu ini (Senin–Minggu). Total donasi musim ini ada di tabel anggota.';
     return;
   }
   wrap.style.display = '';
   note.style.display = season ? 'block' : 'none';
-  if (season) note.textContent = 'Donatur teratas 7 hari belum bisa dihitung, jadi grafik ini menampilkan total donasi musim ini.';
+  if (season) note.textContent = 'Donatur teratas minggu ini belum bisa dihitung, jadi grafik ini menampilkan total donasi musim ini.';
   if (typeof Chart === 'undefined') return;   // CDN gagal dimuat: lewati chart, bagian lain tetap tampil
   const ctx = $('donationChart').getContext('2d');
 
@@ -344,7 +344,7 @@ function renderDonationChart(clanTag) {
     data: {
       labels: labels,
       datasets: [{
-        label: season ? 'Donasi musim ini' : 'Donasi 7 hari',
+        label: season ? 'Donasi musim ini' : 'Donasi minggu ini',
         data: vals,
         backgroundColor: cv('--accent'),
         maxBarThickness: 28, borderRadius: 8
@@ -522,6 +522,38 @@ function renderMemberLog(clanTag) {
   }
 }
 
+
+// Awal minggu berjalan: Senin 00.00 WIB (UTC+7, tanpa DST).
+function weekStartWIB(ts) {
+  const wib = new Date(ts + 7 * 3600e3);
+  const dow = (wib.getUTCDay() + 6) % 7; // Senin=0 ... Minggu=6
+  return Date.UTC(wib.getUTCFullYear(), wib.getUTCMonth(), wib.getUTCDate() - dow) - 7 * 3600e3;
+}
+// Akumulasi donasi/terima sejak Senin 00.00 WIB minggu berjalan.
+// Kenaikan antar-snapshot dijumlahkan, jadi reset season di tengah minggu
+// (nilai turun) tetap terhitung: sesudah reset, nilai berjalan ditambahkan.
+// Member baru dihitung sejak pertama terlihat; member keluar tidak ditampilkan.
+function weeklyDonationRows(H) {
+  const latest = H[H.length - 1], start = weekStartWIB(parseT(latest.ts));
+  let baseIdx = 0;
+  H.forEach((e, i) => { if (parseT(e.ts) <= start) baseIdx = i; });
+  const acc = new Map(); // tag -> {don, rec, prevDon, prevRec, isNew}
+  for (let i = baseIdx; i < H.length; i++) {
+    snapMembers(H[i]).forEach(m => {
+      const tag = normTagKey(m.tag), don = m.donations || 0, rec = m.received || 0;
+      let a = acc.get(tag);
+      if (!a) { acc.set(tag, { don: 0, rec: 0, prevDon: don, prevRec: rec, isNew: i > baseIdx }); return; }
+      a.don += don >= a.prevDon ? don - a.prevDon : don;
+      a.rec += rec >= a.prevRec ? rec - a.prevRec : rec;
+      a.prevDon = don; a.prevRec = rec;
+    });
+  }
+  return snapMembers(latest).map(m => {
+    const tag = normTagKey(m.tag), a = acc.get(tag) || { don: 0, rec: 0, isNew: true };
+    return { m, tag, don: a.don, rec: a.rec, isNew: !!a.isNew };
+  }).sort((x, y) => y.don - x.don || y.rec - x.rec || String(x.m.name || '').localeCompare(String(y.m.name || '')));
+}
+
 let DON_ALL = false;
 function renderDonasiMingguan(clanTag) {
   const box = $('donasiBox'); if (!box) return;
@@ -534,28 +566,7 @@ function renderDonasiMingguan(clanTag) {
     if (more) more.hidden = true;
     return;
   }
-  const latest = H[H.length - 1], lt = parseT(latest.ts), target = lt - 7 * 864e5;
-  let base = H[0];
-  H.slice(0, -1).forEach(e => { if (Math.abs(parseT(e.ts) - target) < Math.abs(parseT(base.ts) - target)) base = e; });
-  const baseMap = new Map(snapMembers(base).map(m => [normTagKey(m.tag), m]));
-  const rows = snapMembers(latest).map(m => {
-    const tag = normTagKey(m.tag);
-    let b = baseMap.get(tag), isNew = false;
-    if (!b) {
-      isNew = true;
-      for (const e of H) {
-        if (parseT(e.ts) < parseT(base.ts)) continue;
-        const f = snapMembers(e).find(x => normTagKey(x.tag) === tag);
-        if (f) { b = f; break; }
-      }
-      if (!b) b = m;
-    }
-    let don = (m.donations || 0) - (b.donations || 0);
-    let rec = (m.received || 0) - (b.received || 0);
-    if (don < 0) don = m.donations || 0; // musim berganti di tengah jendela
-    if (rec < 0) rec = m.received || 0;
-    return { m, tag, don, rec, isNew };
-  }).sort((a, b) => b.don - a.don || b.rec - a.rec || String(a.m.name || '').localeCompare(String(b.m.name || '')));
+  const rows = weeklyDonationRows(H);
   if (!rows.length) {
     box.innerHTML = '<div class="small">Belum ada data member.</div>';
     if (more) more.hidden = true;
@@ -1892,9 +1903,8 @@ function memberWeekly(tag) {
   let b = snapMembers(base).find(m => normTagKey(m.tag) === normTagKey(tag));
   if (!b) { for (const e of H) { b = snapMembers(e).find(m => normTagKey(m.tag) === normTagKey(tag)); if (b) break; } }
   if (!cur || !b) return {};
-  const delta = (a, c) => (a - c >= 0 ? a - c : a);   // reset season: pakai nilai berjalan
-  return { don: delta(cur.donations || 0, b.donations || 0), rec: delta(cur.received || 0, b.received || 0),
-           troDelta: (cur.trophies || 0) - (b.trophies || 0) };
+  const wk = weeklyDonationRows(H).find(r => r.tag === normTagKey(tag)) || { don: 0, rec: 0 };
+  return { don: wk.don, rec: wk.rec, troDelta: (cur.trophies || 0) - (b.trophies || 0) };
 }
 function memberLogEvents(tag) {
   const key = resolveClanKey($('clanSelect').value);
@@ -1933,7 +1943,7 @@ function openMemberProfile(tag) {
     <div class="small">${esc(tag)} · TH${esc(th)} · ${esc(ROLE[m.role] || m.role || '-')}</div>
     <div class="mp-liga">${ligaIcon ? `<img class="lg" alt="" src="${esc(ligaIcon)}">` : ''}${esc(liga)} · ${fmt(m.trophies)} trofi</div></div>
     ${row('Donasi season ini', fmt(sp.donations != null ? sp.donations : m.donations) + ' · terima ' + fmt(sp.received != null ? sp.received : m.received))}
-    ${row('Donasi 7 hari', wk.don != null ? fmt(wk.don) + ' · terima ' + fmt(wk.rec) : '-')}
+    ${row('Donasi minggu ini', wk.don != null ? fmt(wk.don) + ' · terima ' + fmt(wk.rec) : '-')}
     ${row('Bintang war season ini', fmt(warStars) + ' ★ · ' + fmt(sp.warAttacks || 0) + ' serangan')}
     ${row('Skor MVP', mvp.toFixed(1).replace('.', ','))}
     ${row('Tren trofi 7 hari', wk.troDelta != null ? (wk.troDelta > 0 ? '+' : '') + fmt(wk.troDelta) : '-')}

@@ -239,6 +239,48 @@ def update_notifications(new_items, now_dt):
                   open(path, "w"), ensure_ascii=False, indent=1)
     return added
 
+
+def weekly_top_donors(history, members, now_dt):
+    """Donatur teratas minggu berjalan (Senin 00.00 WIB s/d sekarang).
+
+    Kenaikan donasi antar-snapshot dijumlahkan, jadi reset season di tengah
+    minggu tetap terhitung. Member baru dihitung sejak pertama terlihat;
+    yang sudah keluar tidak ditampilkan."""
+    wib = timezone(timedelta(hours=7))
+    now_wib = now_dt.astimezone(wib)
+    monday = (now_wib - timedelta(days=now_wib.weekday())).replace(
+        hour=0, minute=0, second=0, microsecond=0)
+    snaps = []
+    for e in history or []:
+        try:
+            ts = datetime.fromisoformat(str(e.get("ts")).replace("Z", "+00:00"))
+        except Exception:
+            continue
+        if ts.tzinfo is None:
+            ts = ts.replace(tzinfo=timezone.utc)
+        snaps.append((ts, e.get("members_snapshot") or []))
+    snaps.sort(key=lambda x: x[0])
+    if not snaps:
+        return []
+    base_idx = 0
+    for i, (ts, _) in enumerate(snaps):
+        if ts <= monday:
+            base_idx = i
+    acc = {}  # tag -> [total, prev]
+    for _, ms in snaps[base_idx:]:
+        for m in ms:
+            if isinstance(m, dict):
+                tag, don = m.get("tag"), m.get("donations") or 0
+            else:
+                tag, don = m[0], m[3] or 0
+            if tag not in acc:
+                acc[tag] = [0, don]
+            else:
+                acc[tag][0] += don - acc[tag][1] if don >= acc[tag][1] else don
+                acc[tag][1] = don
+    rows = [[m["name"], acc.get(m["tag"], [0])[0]] for m in members]
+    return sorted([r for r in rows if r[1] > 0], key=lambda r: -r[1])[:10]
+
 # ===== Statistik season + Hall of Fame -> key "season" di data.json =====
 # Per member per season: bintang war (reguler + CWL) dan donasi.
 # Arsip disimpan DI DALAM data.json supaya workflow yang ada (commit
@@ -597,8 +639,7 @@ def main():
                         "memberCount": clan["memberCount"], "points": clan["points"],
                         "members_snapshot": snap})
     history = history[-200:]
-    weekly_top = [[m["name"], m["donations"]] for m in
-                  sorted(clan["memberList"], key=lambda x: -x["donations"]) if m["donations"] > 0][:10]
+    weekly_top = weekly_top_donors(history, clan["memberList"], now_dt)
 
     season = update_season(old, clan, war, cwl, now_dt)
     hangus = update_hangus(old, war, cwl, now_dt)
