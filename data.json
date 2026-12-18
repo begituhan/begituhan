@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T08:19:33.092127+00:00",
+ "generated": "2026-12-18T09:11:21.343443+00:00",
  "clans": {
   "#LJVCL2R2": {
    "tag": "#LJVCL2R2",
@@ -57,7 +57,7 @@
      "role": "leader",
      "th": 19,
      "trophies": 463,
-     "donations": 9355,
+     "donations": 9410,
      "received": 5076,
      "rank": 3,
      "capitalContributions": 0,
@@ -116,9 +116,9 @@
      "name": "LYRAAA",
      "role": "admin",
      "th": 17,
-     "trophies": 192,
-     "donations": 1371,
-     "received": 654,
+     "trophies": 232,
+     "donations": 1467,
+     "received": 709,
      "rank": 7,
      "capitalContributions": 0,
      "league": "Unranked",
@@ -373,7 +373,7 @@
      "th": 14,
      "trophies": 475,
      "donations": 4697,
-     "received": 1703,
+     "received": 1732,
      "rank": 24,
      "capitalContributions": 0,
      "league": "Unranked",
@@ -613,7 +613,7 @@
      "th": 11,
      "trophies": 318,
      "donations": 74,
-     "received": 1141,
+     "received": 1208,
      "rank": 40,
      "capitalContributions": 0,
      "league": "Unranked",
@@ -702,7 +702,7 @@
  "wars": {
   "#LJVCL2R2": {
    "state": "preparation",
-   "fetched": "2026-12-18T08:19:33.092127+00:00",
+   "fetched": "2026-12-18T09:11:21.343443+00:00",
    "size": 40,
    "perMember": 2,
    "prepStart": "20261217T112253.000Z",
@@ -1459,9 +1459,31 @@
    "end": "20261221T070000.000Z",
    "totalLoot": null,
    "raidsCompleted": 0,
-   "totalAttacks": 0,
-   "districtsDestroyed": 0,
-   "members": []
+   "totalAttacks": 13,
+   "districtsDestroyed": 5,
+   "members": [
+    {
+     "tag": "#99VR88UU2",
+     "name": "M R A",
+     "attacks": 6,
+     "limit": 6,
+     "looted": 23363
+    },
+    {
+     "tag": "#PGGUUULU2",
+     "name": "M R A",
+     "attacks": 1,
+     "limit": 6,
+     "looted": 1013
+    },
+    {
+     "tag": "#92VCR9LU0",
+     "name": "M R A",
+     "attacks": 6,
+     "limit": 6,
+     "looted": 27054
+    }
+   ]
   }
  },
  "cwl": {},
@@ -3184,189 +3206,35 @@
     "id": "20261211T070000.000Z",
     "end": "20261214T070000.000Z",
     "totalLoot": null,
+    "members": []
+   },
+   {
+    "id": "20261218T070000.000Z",
+    "end": "20261221T070000.000Z",
+    "totalLoot": null,
     "members": [
-     {
-      "tag": "#GRJ2R2CQJ",
-      "name": "-iCangzz",
-      "attacks": 6,
-      "limit": 6,
-      "looted": 12385
-     },
-     {
-      "tag": "#P20YU2PCL",
-      "name": "Shogun125",
-      "attacks": 2,
-      "limit": 6,
-      "looted": 4003
-     },
      {
       "tag": "#99VR88UU2",
       "name": "M R A",
       "attacks": 6,
       "limit": 6,
-      "looted": 12640
-     },
-     {
-      "tag": "#QPVQR2JVP",
-      "name": "kepin",
-      "attacks": 6,
-      "limit": 6,
-      "looted": 13940
-     },
-     {
-      "tag": "#8L8U0RVU2",
-      "name": "天堂YMIR",
-      "attacks": 6,
-      "limit": 6,
-      "looted": 13125
-     },
-     {
-      "tag": "#99L829P0V",
-      "name": "Dandi DND",
-      "attacks": 6,
-      "limit": 6,
-      "looted": 15798
-     },
-     {
-      "tag": "#8JC0808UQ",
-      "name": "balon",
-      "attacks": 6,
-      "limit": 6,
-      "looted": 11117
-     },
-     {
-      "tag": "#R2QRY2UVR",
-      "name": "IZAMLORD.354",
-      "attacks": 6,
-      "limit": 6,
-      "looted": 12740
-     },
-     {
-      "tag": "#2RJ98J2QP",
-      "name": "Andy Af",
-      "attacks": 6,
-      "limit": 6,
-      "looted": 9310
-     },
-     {
-      "tag": "#Y22RVPUC8",
-      "name": "Lemon",
-      "attacks": 6,
-      "limit": 6,
-      "looted": 9793
-     },
-     {
-      "tag": "#8PUP0Q0JU",
-      "name": "Mrc",
-      "attacks": 6,
-      "limit": 6,
-      "looted": 16582
+      "looted": 23363
      },
      {
       "tag": "#PGGUUULU2",
       "name": "M R A",
-      "attacks": 6,
+      "attacks": 1,
       "limit": 6,
-      "looted": 10543
-     },
-     {
-      "tag": "#9UCPCYGR2",
-      "name": "DamSatoru",
-      "attacks": 5,
-      "limit": 5,
-      "looted": 9645
-     },
-     {
-      "tag": "#R8RGYVYG9",
-      "name": "IZAMLORD",
-      "attacks": 6,
-      "limit": 6,
-      "looted": 11396
-     },
-     {
-      "tag": "#GCPUPGP8G",
-      "name": "Sudi Yampit 第二",
-      "attacks": 6,
-      "limit": 6,
-      "looted": 14440
-     },
-     {
-      "tag": "#LPQV2UJ",
-      "name": "Sudi Yampit 劉家揚",
-      "attacks": 6,
-      "limit": 6,
-      "looted": 14242
-     },
-     {
-      "tag": "#RY20UPUUL",
-      "name": "IZAMLORD.23",
-      "attacks": 6,
-      "limit": 6,
-      "looted": 13587
-     },
-     {
-      "tag": "#2JC8LL2YG",
-      "name": "Noob Baru",
-      "attacks": 6,
-      "limit": 6,
-      "looted": 14119
-     },
-     {
-      "tag": "#9YY2GCU28",
-      "name": "M R A",
-      "attacks": 6,
-      "limit": 6,
-      "looted": 15635
-     },
-     {
-      "tag": "#GQLYQ90L0",
-      "name": "iya",
-      "attacks": 6,
-      "limit": 6,
-      "looted": 16121
+      "looted": 1013
      },
      {
       "tag": "#92VCR9LU0",
       "name": "M R A",
       "attacks": 6,
       "limit": 6,
-      "looted": 12034
-     },
-     {
-      "tag": "#LYP2VCU28",
-      "name": "Mr. Shadow",
-      "attacks": 6,
-      "limit": 6,
-      "looted": 17642
-     },
-     {
-      "tag": "#GUPV8JJ02",
-      "name": "Setya",
-      "attacks": 6,
-      "limit": 6,
-      "looted": 13127
-     },
-     {
-      "tag": "#G8LU9UGQG",
-      "name": "Yandex",
-      "attacks": 6,
-      "limit": 6,
-      "looted": 11360
-     },
-     {
-      "tag": "#QCYUP0Y0R",
-      "name": "NO PERMATUR COK",
-      "attacks": 6,
-      "limit": 6,
-      "looted": 10214
+      "looted": 27054
      }
     ]
-   },
-   {
-    "id": "20261218T070000.000Z",
-    "end": "20261221T070000.000Z",
-    "totalLoot": null,
-    "members": []
    }
   ]
  },
@@ -3377,7 +3245,7 @@
    "weekly_top": [
     [
      "M R A",
-     9355
+     9410
     ],
     [
      "Lemon",
@@ -3413,18 +3281,10 @@
     ],
     [
      "LYRAAA",
-     1371
+     1467
     ]
    ],
    "changes": [
-    {
-     "ts": "2026-12-14T11:40:16.636925+00:00",
-     "text": "DON: R-1Az 196 -> 245 (+49)"
-    },
-    {
-     "ts": "2026-12-14T11:40:16.636925+00:00",
-     "text": "DON: Lemon 3457 -> 3512 (+55)"
-    },
     {
      "ts": "2026-12-14T13:25:22.365392+00:00",
      "text": "DON: M R A 7449 -> 7477 (+28)"
@@ -4616,6 +4476,14 @@
     {
      "ts": "2026-12-18T08:19:33.092127+00:00",
      "text": "DON: Andy Af 1526 -> 1575 (+49)"
+    },
+    {
+     "ts": "2026-12-18T09:11:21.343443+00:00",
+     "text": "DON: M R A 9355 -> 9410 (+55)"
+    },
+    {
+     "ts": "2026-12-18T09:11:21.343443+00:00",
+     "text": "DON: LYRAAA 1371 -> 1467 (+96)"
     }
    ],
    "warlogTried": true
@@ -79823,7 +79691,7 @@
      "warAttacks": 4,
      "wars": 2,
      "cwlStars": 0,
-     "donations": 9355,
+     "donations": 9410,
      "received": 5076,
      "inClan": true
     },
@@ -79900,8 +79768,8 @@
      "warAttacks": 4,
      "wars": 2,
      "cwlStars": 0,
-     "donations": 1371,
-     "received": 654,
+     "donations": 1467,
+     "received": 709,
      "inClan": true
     },
     "#GQGY8RUC8": {
@@ -80099,7 +79967,7 @@
      "wars": 2,
      "cwlStars": 0,
      "donations": 4697,
-     "received": 1703,
+     "received": 1732,
      "inClan": true
     },
     "#2RJ98J2QP": {
@@ -80275,7 +80143,7 @@
      "wars": 2,
      "cwlStars": 0,
      "donations": 74,
-     "received": 1141,
+     "received": 1208,
      "inClan": true
     },
     "#QCYUP0Y0R": {
