@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T23:10:57.285741+00:00",
+ "generated": "2026-12-18T23:44:22.939625+00:00",
  "clans": {
   "#LJVCL2R2": {
    "tag": "#LJVCL2R2",
@@ -27,7 +27,7 @@
      "role": "admin",
      "th": 19,
      "trophies": 646,
-     "donations": 2511,
+     "donations": 2605,
      "received": 3002,
      "rank": 1,
      "capitalContributions": 0,
@@ -43,7 +43,7 @@
      "th": 19,
      "trophies": 549,
      "donations": 4180,
-     "received": 3172,
+     "received": 3266,
      "rank": 2,
      "capitalContributions": 0,
      "league": "Titan League I",
@@ -777,7 +777,7 @@
  "wars": {
   "#LJVCL2R2": {
    "state": "inWar",
-   "fetched": "2026-12-18T23:10:57.285741+00:00",
+   "fetched": "2026-12-18T23:44:22.939625+00:00",
    "size": 40,
    "perMember": 2,
    "prepStart": "20261217T112253.000Z",
@@ -789,7 +789,7 @@
     "level": 18,
     "stars": 120,
     "pct": 100.0,
-    "attacks": 50,
+    "attacks": 51,
     "badge": "https://api-assets.clashofclans.com/badges/200/CPOBwdCpXBgjvYC5Q315l4LRCIuW-qBjSIFHrLPIikQ.png",
     "members": [
      {
@@ -804,6 +804,12 @@
         "pct": 100,
         "order": 58,
         "defender": "#8R8J9LV0J"
+       },
+       {
+        "stars": 1,
+        "pct": 8,
+        "order": 98,
+        "defender": "#PUV90LYPJ"
        }
       ],
       "best": {
@@ -1686,7 +1692,7 @@
       "name": "Son Chaeyoung",
       "th": 19,
       "pos": 2,
-      "defended": 2,
+      "defended": 3,
       "attacks": [
        {
         "stars": 3,
@@ -4564,12 +4570,12 @@
      1172
     ],
     [
-     "Wan.",
-     985
+     "Sudi Yampit 劉家揚",
+     1061
     ],
     [
-     "Sudi Yampit 劉家揚",
-     983
+     "Wan.",
+     985
     ],
     [
      "LYRAAA",
@@ -4577,7 +4583,7 @@
     ],
     [
      "Mr. Shadow",
-     801
+     895
     ],
     [
      "iDraxo",
@@ -4585,10 +4591,6 @@
     ]
    ],
    "changes": [
-    {
-     "ts": "2026-12-16T04:06:12.758908+00:00",
-     "text": "DON: Setya 477 -> 513 (+36)"
-    },
     {
      "ts": "2026-12-16T04:51:32.044609+00:00",
      "text": "DON: Sudi Yampit 劉家揚 3379 -> 3520 (+141)"
@@ -5784,380 +5786,16 @@
     {
      "ts": "2026-12-18T23:10:57.285741+00:00",
      "text": "JOIN: DF • DOMZ 3 (QL9R98L9G)"
+    },
+    {
+     "ts": "2026-12-18T23:44:22.939625+00:00",
+     "text": "DON: Mr. Shadow 2511 -> 2605 (+94)"
     }
    ],
    "warlogTried": true
   }
  },
  "history": [
-  {
-   "ts": "2026-12-07T02:33:30.906416+00:00",
-   "clanTag": "#LJVCL2R2",
-   "memberCount": 45,
-   "points": 84350,
-   "members_snapshot": [
-    [
-     "#LYP2VCU28",
-     "Mr. Shadow",
-     19,
-     1020,
-     1144,
-     1150
-    ],
-    [
-     "#99VR88UU2",
-     "M R A",
-     19,
-     1951,
-     1070,
-     803
-    ],
-    [
-     "#LPQV2UJ",
-     "Sudi Yampit 劉家揚",
-     19,
-     1284,
-     712,
-     749
-    ],
-    [
-     "#L0PYL0VCL",
-     "Wan.",
-     19,
-     153,
-     474,
-     589
-    ],
-    [
-     "#9UCPCYGR2",
-     "DamSatoru",
-     19,
-     738,
-     744,
-     900
-    ],
-    [
-     "#8L8U0RVU2",
-     "天堂YMIR",
-     18,
-     1269,
-     743,
-     934
-    ],
-    [
-     "#RUYQ0PUR",
-     "bilion man 19",
-     19,
-     64,
-     0,
-     353
-    ],
-    [
-     "#GQGY8RUC8",
-     "iDraxo",
-     17,
-     754,
-     130,
-     648
-    ],
-    [
-     "#92VCR9LU0",
-     "M R A",
-     17,
-     113,
-     670,
-     413
-    ],
-    [
-     "#GQLYQ90L0",
-     "iya",
-     15,
-     473,
-     0,
-     483
-    ],
-    [
-     "#P20YU2PCL",
-     "Shogun125",
-     16,
-     30,
-     0,
-     43
-    ],
-    [
-     "#8GQRCY0G0",
-     "R-1Az",
-     15,
-     116,
-     0,
-     495
-    ],
-    [
-     "#P9VV082VV",
-     "•°Serizawa°•",
-     16,
-     170,
-     0,
-     391
-    ],
-    [
-     "#99RJVYPLG",
-     "Putra JR",
-     15,
-     0,
-     0,
-     316
-    ],
-    [
-     "#L0V9QVRR0",
-     "Do'a Ibu",
-     16,
-     0,
-     0,
-     0
-    ],
-    [
-     "#2JC8LL2YG",
-     "Noob Baru",
-     16,
-     145,
-     331,
-     476
-    ],
-    [
-     "#9YY2GCU28",
-     "M R A",
-     15,
-     284,
-     415,
-     412
-    ],
-    [
-     "#QQPGPL02P",
-     "Feit4N-QC",
-     15,
-     343,
-     214,
-     587
-    ],
-    [
-     "#GG0P929GL",
-     "Bayanganmu",
-     17,
-     239,
-     170,
-     310
-    ],
-    [
-     "#82R2229RU",
-     "WhyNot#07",
-     15,
-     179,
-     51,
-     590
-    ],
-    [
-     "#PGGUUULU2",
-     "M R A",
-     16,
-     0,
-     313,
-     96
-    ],
-    [
-     "#8PUP0Q0JU",
-     "Mrc",
-     13,
-     72,
-     81,
-     289
-    ],
-    [
-     "#8JC0808UQ",
-     "balon",
-     15,
-     0,
-     0,
-     356
-    ],
-    [
-     "#Y22RVPUC8",
-     "Lemon",
-     14,
-     929,
-     124,
-     490
-    ],
-    [
-     "#GCPUPGP8G",
-     "Sudi Yampit 第二",
-     15,
-     57,
-     162,
-     114
-    ],
-    [
-     "#GG0GQV8VG",
-     "Bull forger 303",
-     15,
-     0,
-     0,
-     0
-    ],
-    [
-     "#QR9VQ0P88",
-     "L O T U S",
-     15,
-     0,
-     81,
-     0
-    ],
-    [
-     "#2RJ98J2QP",
-     "Andy Af",
-     14,
-     419,
-     525,
-     554
-    ],
-    [
-     "#GUPV8JJ02",
-     "Setya",
-     13,
-     235,
-     792,
-     376
-    ],
-    [
-     "#2G9Q88CY0",
-     "Dirfa Herrera",
-     14,
-     0,
-     310,
-     0
-    ],
-    [
-     "#QPVQR2JVP",
-     "kepin",
-     13,
-     60,
-     847,
-     236
-    ],
-    [
-     "#Y9GGYJ8U9",
-     "R-2Az",
-     13,
-     0,
-     227,
-     463
-    ],
-    [
-     "#R2C9CQ2V0",
-     "miquella",
-     13,
-     169,
-     699,
-     437
-    ],
-    [
-     "#R8RGYVYG9",
-     "IZAMLORD",
-     13,
-     6,
-     626,
-     243
-    ],
-    [
-     "#V9U29VQR",
-     "AZKA BM",
-     12,
-     6,
-     0,
-     91
-    ],
-    [
-     "#92Q0RJ0PC",
-     "Guitar man Amir",
-     13,
-     37,
-     0,
-     0
-    ],
-    [
-     "#QVUL2GJ0J",
-     "Slytherin02",
-     12,
-     0,
-     72,
-     41
-    ],
-    [
-     "#Q8QGYCQUR",
-     "S∆PUTR∆",
-     13,
-     5,
-     0,
-     0
-    ],
-    [
-     "#99L829P0V",
-     "Dandi DND",
-     12,
-     127,
-     0,
-     368
-    ],
-    [
-     "#R2QRY2UVR",
-     "IZAMLORD.ID",
-     12,
-     82,
-     347,
-     0
-    ],
-    [
-     "#G8LU9UGQG",
-     "Yandex",
-     12,
-     0,
-     70,
-     218
-    ],
-    [
-     "#R2G89P8PY",
-     "Z E R O",
-     11,
-     37,
-     270,
-     432
-    ],
-    [
-     "#QCYUP0Y0R",
-     "NO PERMATUR COK",
-     11,
-     42,
-     132,
-     426
-    ],
-    [
-     "#GRJ2R2CQJ",
-     "-iCangzz",
-     9,
-     0,
-     0,
-     130
-    ],
-    [
-     "#RY20UPUUL",
-     "IZAMLORD354",
-     11,
-     14,
-     337,
-     0
-    ]
-   ]
-  },
   {
    "ts": "2026-12-07T03:42:01.550928+00:00",
    "clanTag": "#LJVCL2R2",
@@ -81189,6 +80827,414 @@
      0
     ]
    ]
+  },
+  {
+   "ts": "2026-12-18T23:44:22.939625+00:00",
+   "clanTag": "#LJVCL2R2",
+   "memberCount": 50,
+   "points": 97050,
+   "members_snapshot": [
+    [
+     "#LYP2VCU28",
+     "Mr. Shadow",
+     19,
+     2605,
+     3002,
+     646
+    ],
+    [
+     "#LPQV2UJ",
+     "Sudi Yampit 劉家揚",
+     19,
+     4180,
+     3266,
+     549
+    ],
+    [
+     "#99VR88UU2",
+     "M R A",
+     19,
+     10713,
+     5542,
+     543
+    ],
+    [
+     "#G9U8GCGYG",
+     "Crownoside",
+     19,
+     2135,
+     2268,
+     330
+    ],
+    [
+     "#8L8U0RVU2",
+     "天堂YMIR",
+     18,
+     2126,
+     1604,
+     0
+    ],
+    [
+     "#L0PYL0VCL",
+     "Wan.",
+     19,
+     1326,
+     1882,
+     794
+    ],
+    [
+     "#L8UJC808U",
+     "LYRAAA",
+     17,
+     53,
+     752,
+     504
+    ],
+    [
+     "#R2PYU2QJL",
+     "DEAN®PRO",
+     19,
+     124,
+     0,
+     0
+    ],
+    [
+     "#GQGY8RUC8",
+     "iDraxo",
+     17,
+     2547,
+     363,
+     540
+    ],
+    [
+     "#92VCR9LU0",
+     "M R A",
+     17,
+     92,
+     261,
+     214
+    ],
+    [
+     "#Q90RPUQV9",
+     "seint sizuqa",
+     18,
+     422,
+     851,
+     175
+    ],
+    [
+     "#LJLPV89UJ",
+     "GRIM REAPER--",
+     16,
+     735,
+     1457,
+     516
+    ],
+    [
+     "#GQLYQ90L0",
+     "iya",
+     15,
+     847,
+     0,
+     34
+    ],
+    [
+     "#2GJ89Y080",
+     "Azkar Bakugan™",
+     19,
+     207,
+     244,
+     0
+    ],
+    [
+     "#8GQRCY0G0",
+     "R-1Az",
+     15,
+     64,
+     0,
+     579
+    ],
+    [
+     "#LYGGQQ2G2",
+     "Domz",
+     15,
+     0,
+     83,
+     502
+    ],
+    [
+     "#P20YU2PCL",
+     "Shogun125",
+     16,
+     198,
+     259,
+     89
+    ],
+    [
+     "#2JC8LL2YG",
+     "Noob Baru",
+     16,
+     1337,
+     543,
+     316
+    ],
+    [
+     "#GLGG8YJVV",
+     "CrownDisini",
+     17,
+     1839,
+     1314,
+     0
+    ],
+    [
+     "#GG0P929GL",
+     "Bayanganmu",
+     17,
+     854,
+     613,
+     263
+    ],
+    [
+     "#9YY2GCU28",
+     "M R A",
+     15,
+     0,
+     116,
+     148
+    ],
+    [
+     "#QQPGPL02P",
+     "Feit4N-QC",
+     15,
+     707,
+     761,
+     517
+    ],
+    [
+     "#Q9QYR99GU",
+     "DF • DOMZ 2",
+     15,
+     65,
+     160,
+     572
+    ],
+    [
+     "#82R2229RU",
+     "WhyNot#07",
+     15,
+     703,
+     421,
+     259
+    ],
+    [
+     "#PGGUUULU2",
+     "M R A",
+     16,
+     3,
+     83,
+     150
+    ],
+    [
+     "#Y22RVPUC8",
+     "Lemon",
+     14,
+     4752,
+     1859,
+     555
+    ],
+    [
+     "#8PUP0Q0JU",
+     "Mrc",
+     13,
+     249,
+     158,
+     338
+    ],
+    [
+     "#8JC0808UQ",
+     "balon",
+     15,
+     0,
+     0,
+     41
+    ],
+    [
+     "#2RJ98J2QP",
+     "Andy Af",
+     14,
+     1659,
+     1806,
+     511
+    ],
+    [
+     "#QGL0V9C8Y",
+     "~¥ouNoob~",
+     15,
+     0,
+     0,
+     366
+    ],
+    [
+     "#GUPV8JJ02",
+     "Setya",
+     13,
+     558,
+     1145,
+     127
+    ],
+    [
+     "#GCPUPGP8G",
+     "Sudi Yampit 第二",
+     15,
+     97,
+     162,
+     120
+    ],
+    [
+     "#GG0GQV8VG",
+     "Bull forger 303",
+     15,
+     0,
+     0,
+     0
+    ],
+    [
+     "#QR9VQ0P88",
+     "L O T U S",
+     15,
+     0,
+     0,
+     0
+    ],
+    [
+     "#QPVQR2JVP",
+     "kepin",
+     13,
+     288,
+     2512,
+     380
+    ],
+    [
+     "#Y9GGYJ8U9",
+     "R-2Az",
+     13,
+     0,
+     0,
+     97
+    ],
+    [
+     "#2G9Q88CY0",
+     "Dirfa Herrera",
+     14,
+     199,
+     880,
+     0
+    ],
+    [
+     "#R2C9CQ2V0",
+     "miquella",
+     13,
+     610,
+     2119,
+     201
+    ],
+    [
+     "#G8LVGRRC9",
+     "SonOfEast13",
+     14,
+     0,
+     77,
+     105
+    ],
+    [
+     "#R8RGYVYG9",
+     "IZAMLORD",
+     13,
+     407,
+     1925,
+     203
+    ],
+    [
+     "#92Q0RJ0PC",
+     "Guitar man Amir",
+     13,
+     39,
+     139,
+     0
+    ],
+    [
+     "#99L829P0V",
+     "Dandi DND",
+     12,
+     145,
+     1768,
+     426
+    ],
+    [
+     "#V9U29VQR",
+     "AZKA BM",
+     13,
+     214,
+     0,
+     114
+    ],
+    [
+     "#QL9R98L9G",
+     "DF • DOMZ 3",
+     12,
+     0,
+     0,
+     185
+    ],
+    [
+     "#R2G89P8PY",
+     "Z E R O",
+     11,
+     74,
+     1208,
+     342
+    ],
+    [
+     "#G8LU9UGQG",
+     "Yandex",
+     12,
+     18,
+     140,
+     139
+    ],
+    [
+     "#R2QRY2UVR",
+     "IZAMLORD.354",
+     12,
+     0,
+     0,
+     55
+    ],
+    [
+     "#QCYUP0Y0R",
+     "NO PERMATUR COK",
+     12,
+     79,
+     911,
+     75
+    ],
+    [
+     "#RY20UPUUL",
+     "IZAMLORD.23",
+     11,
+     0,
+     134,
+     25
+    ],
+    [
+     "#GRJ2R2CQJ",
+     "-iCangzz",
+     10,
+     7,
+     0,
+     0
+    ]
+   ]
   }
  ],
  "historySpanHours": {
@@ -81214,8 +81260,8 @@
        "tag": "#LYP2VCU28",
        "name": "Mr. Shadow",
        "th": 19,
-       "stars": 3,
-       "attacks": 1
+       "stars": 4,
+       "attacks": 2
       },
       {
        "tag": "#G9U8GCGYG",
@@ -81501,7 +81547,7 @@
      "warAttacks": 4,
      "wars": 2,
      "cwlStars": 0,
-     "donations": 2511,
+     "donations": 2605,
      "received": 3002,
      "inClan": true
     },
@@ -81524,7 +81570,7 @@
      "wars": 2,
      "cwlStars": 0,
      "donations": 4180,
-     "received": 3172,
+     "received": 3266,
      "inClan": true
     },
     "#9UCPCYGR2": {
@@ -82582,12 +82628,6 @@
      }
     ],
     "one": [
-     {
-      "tag": "#LYP2VCU28",
-      "name": "Mr. Shadow",
-      "th": 19,
-      "pos": 1
-     },
      {
       "tag": "#GG0P929GL",
       "name": "Bayanganmu",
