@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T18:38:52.105282+00:00",
+ "generated": "2026-12-18T19:27:56.075882+00:00",
  "clans": {
   "#LJVCL2R2": {
    "tag": "#LJVCL2R2",
@@ -73,7 +73,7 @@
      "th": 19,
      "trophies": 330,
      "donations": 2135,
-     "received": 2080,
+     "received": 2268,
      "rank": 4,
      "capitalContributions": 0,
      "league": "Titan League I",
@@ -281,8 +281,8 @@
      "name": "Noob Baru",
      "role": "admin",
      "th": 16,
-     "trophies": 255,
-     "donations": 1332,
+     "trophies": 316,
+     "donations": 1337,
      "received": 543,
      "rank": 18,
      "capitalContributions": 0,
@@ -297,7 +297,7 @@
      "role": "admin",
      "th": 17,
      "trophies": 0,
-     "donations": 1656,
+     "donations": 1839,
      "received": 1314,
      "rank": 19,
      "capitalContributions": 0,
@@ -747,7 +747,7 @@
  "wars": {
   "#LJVCL2R2": {
    "state": "inWar",
-   "fetched": "2026-12-18T18:38:52.105282+00:00",
+   "fetched": "2026-12-18T19:27:56.075882+00:00",
    "size": 40,
    "perMember": 2,
    "prepStart": "20261217T112253.000Z",
@@ -1599,7 +1599,7 @@
       "name": "-iCangzz",
       "th": 10,
       "pos": 40,
-      "defended": 0,
+      "defended": 1,
       "attacks": [
        {
         "stars": 3,
@@ -1608,7 +1608,11 @@
         "defender": "#GVYLUYUU2"
        }
       ],
-      "best": null
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#92090UC8R"
+      }
      }
     ]
    },
@@ -1616,9 +1620,9 @@
     "tag": "#2P8822JR2",
     "name": "O'D o n n e l l",
     "level": 20,
-    "stars": 117,
-    "pct": 97.5,
-    "attacks": 44,
+    "stars": 120,
+    "pct": 100.0,
+    "attacks": 45,
     "badge": "https://api-assets.clashofclans.com/badges/200/K5vtumg6eZn16m11YyUAoOrz4qbP47KPMmAHDsEm4Po.png",
     "members": [
      {
@@ -1809,7 +1813,14 @@
       "th": 17,
       "pos": 9,
       "defended": 1,
-      "attacks": [],
+      "attacks": [
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 95,
+        "defender": "#GRJ2R2CQJ"
+       }
+      ],
       "best": {
        "stars": 3,
        "pct": 100,
@@ -4477,14 +4488,6 @@
    "changes": [
     {
      "ts": "2026-12-15T22:21:01.579611+00:00",
-     "text": "DON: DamSatoru 1196 -> 1226 (+30)"
-    },
-    {
-     "ts": "2026-12-15T22:21:01.579611+00:00",
-     "text": "DON: R-1Az 202 -> 574 (+372)"
-    },
-    {
-     "ts": "2026-12-15T22:21:01.579611+00:00",
      "text": "DON: R-2Az 0 -> 104 (+104)"
     },
     {
@@ -5674,6 +5677,14 @@
     {
      "ts": "2026-12-18T18:38:52.105282+00:00",
      "text": "DON: Feit4N-QC 643 -> 707 (+64)"
+    },
+    {
+     "ts": "2026-12-18T19:27:56.075882+00:00",
+     "text": "DON: Noob Baru 1332 -> 1337 (+5)"
+    },
+    {
+     "ts": "2026-12-18T19:27:56.075882+00:00",
+     "text": "DON: CrownDisini 1656 -> 1839 (+183)"
     }
    ],
    "warlogTried": true
@@ -81356,7 +81367,7 @@
      "wars": 2,
      "cwlStars": 0,
      "donations": 2135,
-     "received": 2080,
+     "received": 2268,
      "inClan": true
     },
     "#L0PYL0VCL": {
@@ -81487,7 +81498,7 @@
      "warAttacks": 3,
      "wars": 2,
      "cwlStars": 0,
-     "donations": 1332,
+     "donations": 1337,
      "received": 543,
      "inClan": true
     },
@@ -81509,7 +81520,7 @@
      "warAttacks": 4,
      "wars": 2,
      "cwlStars": 0,
-     "donations": 1656,
+     "donations": 1839,
      "received": 1314,
      "inClan": true
     },
@@ -82294,7 +82305,7 @@
     "end": "20261219T102253.000Z",
     "opponent": "O'D o n n e l l",
     "usStars": 120,
-    "themStars": 117,
+    "themStars": 120,
     "size": 40,
     "perMember": 2,
     "zero": [
