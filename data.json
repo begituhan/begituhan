@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T12:11:22.059348+00:00",
+ "generated": "2026-12-19T13:01:28.546394+00:00",
  "clans": {
   "#LJVCL2R2": {
    "tag": "#LJVCL2R2",
@@ -536,7 +536,7 @@
      "name": "R-2Az",
      "role": "member",
      "th": 13,
-     "trophies": 97,
+     "trophies": 126,
      "donations": 0,
      "received": 0,
      "rank": 35,
@@ -762,7 +762,7 @@
  "wars": {
   "#LJVCL2R2": {
    "state": "preparation",
-   "fetched": "2026-12-19T12:11:22.059348+00:00",
+   "fetched": "2026-12-19T13:01:28.546394+00:00",
    "size": 40,
    "perMember": 2,
    "prepStart": "20261219T115524.000Z",
@@ -1519,8 +1519,8 @@
    "end": "20261221T070000.000Z",
    "totalLoot": null,
    "raidsCompleted": 7,
-   "totalAttacks": 146,
-   "districtsDestroyed": 41,
+   "totalAttacks": 152,
+   "districtsDestroyed": 42,
    "members": [
     {
      "tag": "#GRJ2R2CQJ",
@@ -1591,6 +1591,13 @@
      "attacks": 6,
      "limit": 6,
      "looted": 16741
+    },
+    {
+     "tag": "#R9QRGVCV9",
+     "name": "Kalmyth",
+     "attacks": 6,
+     "limit": 6,
+     "looted": 22065
     },
     {
      "tag": "#8PUP0Q0JU",
@@ -3517,6 +3524,13 @@
       "attacks": 6,
       "limit": 6,
       "looted": 16741
+     },
+     {
+      "tag": "#R9QRGVCV9",
+      "name": "Kalmyth",
+      "attacks": 6,
+      "limit": 6,
+      "looted": 22065
      },
      {
       "tag": "#8PUP0Q0JU",
