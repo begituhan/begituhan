@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T22:48:50.543601+00:00",
+ "generated": "2026-12-19T23:13:45.583739+00:00",
  "clans": {
   "#LJVCL2R2": {
    "tag": "#LJVCL2R2",
@@ -41,8 +41,8 @@
      "name": "M R A",
      "role": "leader",
      "th": 19,
-     "trophies": 654,
-     "donations": 10884,
+     "trophies": 694,
+     "donations": 10956,
      "received": 5794,
      "rank": 2,
      "capitalContributions": 0,
@@ -266,7 +266,7 @@
      "name": "Shogun125",
      "role": "member",
      "th": 16,
-     "trophies": 106,
+     "trophies": 209,
      "donations": 198,
      "received": 259,
      "rank": 17,
@@ -688,7 +688,7 @@
      "th": 12,
      "trophies": 55,
      "donations": 0,
-     "received": 0,
+     "received": 72,
      "rank": 45,
      "capitalContributions": 0,
      "league": "Unranked",
@@ -747,7 +747,7 @@
  "wars": {
   "#LJVCL2R2": {
    "state": "preparation",
-   "fetched": "2026-12-19T22:48:50.543601+00:00",
+   "fetched": "2026-12-19T23:13:45.583739+00:00",
    "size": 40,
    "perMember": 2,
    "prepStart": "20261219T115524.000Z",
@@ -3780,10 +3780,6 @@
    "changes": [
     {
      "ts": "2026-12-16T16:12:24.034412+00:00",
-     "text": "DON: 天堂YMIR 1781 -> 1858 (+77)"
-    },
-    {
-     "ts": "2026-12-16T16:12:24.034412+00:00",
      "text": "DON: R-1Az 1616 -> 1760 (+144)"
     },
     {
@@ -4977,6 +4973,10 @@
     {
      "ts": "2026-12-19T20:39:39.060049+00:00",
      "text": "DON: IZAMLORD 457 -> 519 (+62)"
+    },
+    {
+     "ts": "2026-12-19T23:13:45.583739+00:00",
+     "text": "DON: M R A 10884 -> 10956 (+72)"
     }
    ],
    "warlogTried": true
@@ -81017,7 +81017,7 @@
      "warAttacks": 6,
      "wars": 3,
      "cwlStars": 0,
-     "donations": 10884,
+     "donations": 10956,
      "received": 5794,
      "inClan": true
     },
@@ -81447,7 +81447,7 @@
      "wars": 3,
      "cwlStars": 0,
      "donations": 0,
-     "received": 0,
+     "received": 72,
      "inClan": true
     },
     "#G8LU9UGQG": {
