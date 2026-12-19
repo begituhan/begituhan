@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T02:13:42.146464+00:00",
+ "generated": "2026-12-19T02:58:43.740334+00:00",
  "players": {
   "#LYP2VCU28": {
    "tag": "#LYP2VCU28",
@@ -8938,7 +8938,7 @@
    "th": 17,
    "thWeapon": 1,
    "xp": 193,
-   "trophies": 540,
+   "trophies": 556,
    "best": 5133,
    "warStars": 1419,
    "atkWins": 0,
@@ -15558,7 +15558,7 @@
     "level": 18
    },
    "bbHall": 10,
-   "bbTrophies": 5013,
+   "bbTrophies": 5054,
    "bbBest": 5133,
    "heroes": [
     {
@@ -16357,10 +16357,10 @@
     {
      "name": "Un-Build It",
      "stars": 3,
-     "value": 2941,
+     "value": 2942,
      "target": 2000,
      "info": "Destroy 2000 Builder Halls in Builder Battles",
-     "completionInfo": "Total Builder Halls destroyed: 2941",
+     "completionInfo": "Total Builder Halls destroyed: 2942",
      "village": "builderBase"
     },
     {
@@ -27925,10 +27925,10 @@
     {
      "name": "Heroic Heist",
      "stars": 3,
-     "value": 26131906,
+     "value": 26132158,
      "target": 1000000,
      "info": "Steal 1000000 Dark Elixir",
-     "completionInfo": "Total Dark Elixir looted: 26131906",
+     "completionInfo": "Total Dark Elixir looted: 26132158",
      "village": "home"
     },
     {
@@ -30324,13 +30324,13 @@
    "bbHeroes": [
     {
      "n": "Battle Machine",
-     "l": 20,
+     "l": 21,
      "m": 35,
      "eq": []
     },
     {
      "n": "Battle Copter",
-     "l": 19,
+     "l": 20,
      "m": 35,
      "eq": []
     }
@@ -30750,10 +30750,10 @@
     {
      "name": "Nice and Tidy",
      "stars": 3,
-     "value": 3105,
+     "value": 3106,
      "target": 500,
      "info": "Remove 500 obstacles (trees, rocks, bushes)",
-     "completionInfo": "Total obstacles removed: 3105",
+     "completionInfo": "Total obstacles removed: 3106",
      "village": "home"
     },
     {
@@ -30867,10 +30867,10 @@
     {
      "name": "Heroic Heist",
      "stars": 3,
-     "value": 26304365,
+     "value": 26304617,
      "target": 1000000,
      "info": "Steal 1000000 Dark Elixir",
-     "completionInfo": "Total Dark Elixir looted: 26304365",
+     "completionInfo": "Total Dark Elixir looted: 26304617",
      "village": "home"
     },
     {
@@ -31038,10 +31038,10 @@
     {
      "name": "Well Seasoned",
      "stars": 3,
-     "value": 96450,
+     "value": 96480,
      "target": 50000,
      "info": "Earn 50000 points in Season Challenges",
-     "completionInfo": "Total Season Challenges points: 96450",
+     "completionInfo": "Total Season Challenges points: 96480",
      "village": "home"
     },
     {
@@ -41831,9 +41831,9 @@
   "#99L829P0V": {
    "tag": "#99L829P0V",
    "name": "Dandi DND",
-   "th": 12,
+   "th": 13,
    "thWeapon": 1,
-   "xp": 118,
+   "xp": 119,
    "trophies": 426,
    "best": 1859,
    "warStars": 314,
@@ -41922,6 +41922,23 @@
        "Dark Orb",
        4,
        18
+      ]
+     ]
+    },
+    {
+     "n": "Royal Champion",
+     "l": 1,
+     "m": 60,
+     "eq": [
+      [
+       "Royal Gem",
+       1,
+       18
+      ],
+      [
+       "Electro Boots",
+       4,
+       27
       ]
      ]
     }
@@ -42273,19 +42290,19 @@
     {
      "name": "Bigger & Better",
      "stars": 3,
-     "value": 12,
+     "value": 13,
      "target": 8,
      "info": "Upgrade Town Hall to level 8",
-     "completionInfo": "Current Town Hall level: 12",
+     "completionInfo": "Current Town Hall level: 13",
      "village": "home"
     },
     {
      "name": "Nice and Tidy",
      "stars": 3,
-     "value": 1282,
+     "value": 1283,
      "target": 500,
      "info": "Remove 500 obstacles (trees, rocks, bushes)",
-     "completionInfo": "Total obstacles removed: 1282",
+     "completionInfo": "Total obstacles removed: 1283",
      "village": "home"
     },
     {
@@ -42300,19 +42317,19 @@
     {
      "name": "Gold Grab",
      "stars": 3,
-     "value": 953160136,
+     "value": 953200994,
      "target": 100000000,
      "info": "Steal 100000000 Gold",
-     "completionInfo": "Total Gold looted: 953160136",
+     "completionInfo": "Total Gold looted: 953200994",
      "village": "home"
     },
     {
      "name": "Elixir Escapade",
      "stars": 3,
-     "value": 971035580,
+     "value": 971072980,
      "target": 100000000,
      "info": "Steal 100000000 elixir",
-     "completionInfo": "Total Elixir looted: 971035580",
+     "completionInfo": "Total Elixir looted: 971072980",
      "village": "home"
     },
     {
@@ -42399,10 +42416,10 @@
     {
      "name": "Heroic Heist",
      "stars": 3,
-     "value": 8227343,
+     "value": 8227595,
      "target": 1000000,
      "info": "Steal 1000000 Dark Elixir",
-     "completionInfo": "Total Dark Elixir looted: 8227343",
+     "completionInfo": "Total Dark Elixir looted: 8227595",
      "village": "home"
     },
     {
@@ -42444,10 +42461,10 @@
     {
      "name": "Clan War Wealth",
      "stars": 3,
-     "value": 142026096,
+     "value": 142392959,
      "target": 100000000,
      "info": "Collect 100000000 Gold from the Clan Castle",
-     "completionInfo": "Total Gold collected in Clan War bonuses: 142026096",
+     "completionInfo": "Total Gold collected in Clan War bonuses: 142392959",
      "village": "home"
     },
     {
@@ -42570,10 +42587,10 @@
     {
      "name": "Well Seasoned",
      "stars": 3,
-     "value": 50580,
+     "value": 50660,
      "target": 50000,
      "info": "Earn 50000 points in Season Challenges",
-     "completionInfo": "Total Season Challenges points: 50580",
+     "completionInfo": "Total Season Challenges points: 50660",
      "village": "home"
     },
     {
@@ -47637,19 +47654,19 @@
     {
      "name": "Gold Grab",
      "stars": 3,
-     "value": 530391464,
+     "value": 530459391,
      "target": 100000000,
      "info": "Steal 100000000 Gold",
-     "completionInfo": "Total Gold looted: 530391464",
+     "completionInfo": "Total Gold looted: 530459391",
      "village": "home"
     },
     {
      "name": "Elixir Escapade",
      "stars": 3,
-     "value": 564578123,
+     "value": 564656264,
      "target": 100000000,
      "info": "Steal 100000000 elixir",
-     "completionInfo": "Total Elixir looted: 564578123",
+     "completionInfo": "Total Elixir looted: 564656264",
      "village": "home"
     },
     {
@@ -47736,10 +47753,10 @@
     {
      "name": "Heroic Heist",
      "stars": 3,
-     "value": 4910713,
+     "value": 4910965,
      "target": 1000000,
      "info": "Steal 1000000 Dark Elixir",
-     "completionInfo": "Total Dark Elixir looted: 4910713",
+     "completionInfo": "Total Dark Elixir looted: 4910965",
      "village": "home"
     },
     {
