@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T07:17:29.255533+00:00",
+ "generated": "2026-12-19T08:01:48.241247+00:00",
  "clans": {
   "#LJVCL2R2": {
    "tag": "#LJVCL2R2",
@@ -72,7 +72,7 @@
      "role": "admin",
      "th": 19,
      "trophies": 402,
-     "donations": 2308,
+     "donations": 2394,
      "received": 2548,
      "rank": 4,
      "capitalContributions": 0,
@@ -116,9 +116,9 @@
      "name": "LYRAAA",
      "role": "admin",
      "th": 17,
-     "trophies": 655,
+     "trophies": 683,
      "donations": 56,
-     "received": 1017,
+     "received": 1103,
      "rank": 7,
      "capitalContributions": 0,
      "league": "Unranked",
@@ -206,7 +206,7 @@
      "name": "iya",
      "role": "admin",
      "th": 15,
-     "trophies": 34,
+     "trophies": 50,
      "donations": 847,
      "received": 0,
      "rank": 13,
@@ -762,7 +762,7 @@
  "wars": {
   "#LJVCL2R2": {
    "state": "inWar",
-   "fetched": "2026-12-19T07:17:29.255533+00:00",
+   "fetched": "2026-12-19T08:01:48.241247+00:00",
    "size": 40,
    "perMember": 2,
    "prepStart": "20261217T112253.000Z",
@@ -774,7 +774,7 @@
     "level": 18,
     "stars": 120,
     "pct": 100.0,
-    "attacks": 60,
+    "attacks": 61,
     "badge": "https://api-assets.clashofclans.com/badges/200/CPOBwdCpXBgjvYC5Q315l4LRCIuW-qBjSIFHrLPIikQ.png",
     "members": [
      {
@@ -1049,6 +1049,12 @@
         "pct": 100,
         "order": 70,
         "defender": "#28G9P9CVR"
+       },
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 112,
+        "defender": "#Y002GRRYY"
        }
       ],
       "best": {
@@ -1863,7 +1869,7 @@
       "name": "Crale",
       "th": 18,
       "pos": 7,
-      "defended": 1,
+      "defended": 2,
       "attacks": [],
       "best": {
        "stars": 3,
@@ -4702,10 +4708,6 @@
    "changes": [
     {
      "ts": "2026-12-16T10:24:08.869209+00:00",
-     "text": "DON: Wan. 512 -> 549 (+37)"
-    },
-    {
-     "ts": "2026-12-16T10:24:08.869209+00:00",
      "text": "DON: LYRAAA 815 -> 879 (+64)"
     },
     {
@@ -5899,6 +5901,10 @@
     {
      "ts": "2026-12-19T07:17:29.255533+00:00",
      "text": "DON: Andy Af 1659 -> 1674 (+15)"
+    },
+    {
+     "ts": "2026-12-19T08:01:48.241247+00:00",
+     "text": "DON: Crownoside 2308 -> 2394 (+86)"
     }
    ],
    "warlogTried": true
@@ -81622,8 +81628,8 @@
        "tag": "#GG0P929GL",
        "name": "Bayanganmu",
        "th": 17,
-       "stars": 3,
-       "attacks": 1
+       "stars": 6,
+       "attacks": 2
       },
       {
        "tag": "#LJLPV89UJ",
@@ -81876,7 +81882,7 @@
      "warAttacks": 4,
      "wars": 2,
      "cwlStars": 0,
-     "donations": 2308,
+     "donations": 2394,
      "received": 2548,
      "inClan": true
     },
@@ -81921,7 +81927,7 @@
      "wars": 2,
      "cwlStars": 0,
      "donations": 56,
-     "received": 1017,
+     "received": 1103,
      "inClan": true
     },
     "#GQGY8RUC8": {
@@ -82901,12 +82907,6 @@
      }
     ],
     "one": [
-     {
-      "tag": "#GG0P929GL",
-      "name": "Bayanganmu",
-      "th": 17,
-      "pos": 12
-     },
      {
       "tag": "#QQPGPL02P",
       "name": "Feit4N-QC",
