@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T08:42:22.545610+00:00",
+ "generated": "2026-12-19T09:19:17.067238+00:00",
  "clans": {
   "#LJVCL2R2": {
    "tag": "#LJVCL2R2",
@@ -87,7 +87,7 @@
      "role": "admin",
      "th": 18,
      "trophies": 0,
-     "donations": 2214,
+     "donations": 2306,
      "received": 1604,
      "rank": 5,
      "capitalContributions": 0,
@@ -133,7 +133,7 @@
      "th": 19,
      "trophies": 0,
      "donations": 124,
-     "received": 0,
+     "received": 92,
      "rank": 8,
      "capitalContributions": 0,
      "league": "Unranked",
@@ -762,7 +762,7 @@
  "wars": {
   "#LJVCL2R2": {
    "state": "inWar",
-   "fetched": "2026-12-19T08:42:22.545610+00:00",
+   "fetched": "2026-12-19T09:19:17.067238+00:00",
    "size": 40,
    "perMember": 2,
    "prepStart": "20261217T112253.000Z",
@@ -774,7 +774,7 @@
     "level": 18,
     "stars": 120,
     "pct": 100.0,
-    "attacks": 61,
+    "attacks": 63,
     "badge": "https://api-assets.clashofclans.com/badges/200/CPOBwdCpXBgjvYC5Q315l4LRCIuW-qBjSIFHrLPIikQ.png",
     "members": [
      {
@@ -782,7 +782,7 @@
       "name": "Mr. Shadow",
       "th": 19,
       "pos": 1,
-      "defended": 4,
+      "defended": 6,
       "attacks": [
        {
         "stars": 3,
@@ -808,7 +808,7 @@
       "name": "Crownoside",
       "th": 19,
       "pos": 2,
-      "defended": 3,
+      "defended": 5,
       "attacks": [
        {
         "stars": 3,
@@ -913,7 +913,20 @@
       "th": 18,
       "pos": 6,
       "defended": 1,
-      "attacks": [],
+      "attacks": [
+       {
+        "stars": 1,
+        "pct": 3,
+        "order": 113,
+        "defender": "#8R8J9LV0J"
+       },
+       {
+        "stars": 1,
+        "pct": 7,
+        "order": 114,
+        "defender": "#YPQGL22L"
+       }
+      ],
       "best": {
        "stars": 3,
        "pct": 100,
@@ -1705,7 +1718,7 @@
     "level": 20,
     "stars": 120,
     "pct": 100.0,
-    "attacks": 51,
+    "attacks": 55,
     "badge": "https://api-assets.clashofclans.com/badges/200/K5vtumg6eZn16m11YyUAoOrz4qbP47KPMmAHDsEm4Po.png",
     "members": [
      {
@@ -1713,7 +1726,7 @@
       "name": "Platycorpse",
       "th": 19,
       "pos": 1,
-      "defended": 10,
+      "defended": 11,
       "attacks": [
        {
         "stars": 3,
@@ -1791,7 +1804,7 @@
       "name": "NatsuDragneel",
       "th": 18,
       "pos": 4,
-      "defended": 2,
+      "defended": 3,
       "attacks": [
        {
         "stars": 3,
@@ -2046,7 +2059,20 @@
       "th": 19,
       "pos": 16,
       "defended": 1,
-      "attacks": [],
+      "attacks": [
+       {
+        "stars": 1,
+        "pct": 24,
+        "order": 115,
+        "defender": "#LYP2VCU28"
+       },
+       {
+        "stars": 1,
+        "pct": 23,
+        "order": 116,
+        "defender": "#G9U8GCGYG"
+       }
+      ],
       "best": {
        "stars": 3,
        "pct": 100,
@@ -2059,7 +2085,20 @@
       "th": 17,
       "pos": 17,
       "defended": 1,
-      "attacks": [],
+      "attacks": [
+       {
+        "stars": 1,
+        "pct": 26,
+        "order": 117,
+        "defender": "#LYP2VCU28"
+       },
+       {
+        "stars": 1,
+        "pct": 27,
+        "order": 118,
+        "defender": "#G9U8GCGYG"
+       }
+      ],
       "best": {
        "stars": 3,
        "pct": 100,
@@ -2571,7 +2610,7 @@
    "start": "20261218T070000.000Z",
    "end": "20261221T070000.000Z",
    "totalLoot": null,
-   "raidsCompleted": 6,
+   "raidsCompleted": 7,
    "totalAttacks": 139,
    "districtsDestroyed": 40,
    "members": [
@@ -4722,10 +4761,6 @@
    "changes": [
     {
      "ts": "2026-12-16T10:24:08.869209+00:00",
-     "text": "DON: LYRAAA 815 -> 879 (+64)"
-    },
-    {
-     "ts": "2026-12-16T10:24:08.869209+00:00",
      "text": "DON: Bayanganmu 680 -> 735 (+55)"
     },
     {
@@ -5919,6 +5954,10 @@
     {
      "ts": "2026-12-19T08:01:48.241247+00:00",
      "text": "DON: Crownoside 2308 -> 2394 (+86)"
+    },
+    {
+     "ts": "2026-12-19T09:19:17.067238+00:00",
+     "text": "DON: 天堂YMIR 2214 -> 2306 (+92)"
     }
    ],
    "warlogTried": true
@@ -81640,8 +81679,8 @@
        "tag": "#8L8U0RVU2",
        "name": "天堂YMIR",
        "th": 18,
-       "stars": 0,
-       "attacks": 0
+       "stars": 2,
+       "attacks": 2
       },
       {
        "tag": "#R2PYU2QJL",
@@ -81958,7 +81997,7 @@
      "warAttacks": 4,
      "wars": 2,
      "cwlStars": 0,
-     "donations": 2214,
+     "donations": 2306,
      "received": 1604,
      "inClan": true
     },
@@ -82399,7 +82438,7 @@
      "wars": 0,
      "cwlStars": 0,
      "donations": 124,
-     "received": 0,
+     "received": 92,
      "inClan": true
     },
     "#8U2JCRQCR": {
@@ -82923,12 +82962,6 @@
     "size": 40,
     "perMember": 2,
     "zero": [
-     {
-      "tag": "#8L8U0RVU2",
-      "name": "天堂YMIR",
-      "th": 18,
-      "pos": 6
-     },
      {
       "tag": "#R2PYU2QJL",
       "name": "DEAN®PRO",
