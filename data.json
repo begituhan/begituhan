@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T14:51:35.634230+00:00",
+ "generated": "2026-12-19T15:23:09.751223+00:00",
  "clans": {
   "#LJVCL2R2": {
    "tag": "#LJVCL2R2",
@@ -193,7 +193,7 @@
      "th": 16,
      "trophies": 516,
      "donations": 812,
-     "received": 1557,
+     "received": 1607,
      "rank": 12,
      "capitalContributions": 0,
      "league": "Unranked",
@@ -415,7 +415,7 @@
      "tag": "#8PUP0Q0JU",
      "name": "Mrc",
      "role": "member",
-     "th": 13,
+     "th": 14,
      "trophies": 338,
      "donations": 249,
      "received": 158,
@@ -446,7 +446,7 @@
      "name": "Andy Af",
      "role": "admin",
      "th": 14,
-     "trophies": 511,
+     "trophies": 531,
      "donations": 1674,
      "received": 1806,
      "rank": 29,
@@ -537,7 +537,7 @@
      "role": "member",
      "th": 13,
      "trophies": 126,
-     "donations": 0,
+     "donations": 35,
      "received": 0,
      "rank": 35,
      "capitalContributions": 0,
@@ -672,7 +672,7 @@
      "role": "admin",
      "th": 11,
      "trophies": 342,
-     "donations": 74,
+     "donations": 89,
      "received": 1208,
      "rank": 44,
      "capitalContributions": 0,
@@ -762,7 +762,7 @@
  "wars": {
   "#LJVCL2R2": {
    "state": "preparation",
-   "fetched": "2026-12-19T14:51:35.634230+00:00",
+   "fetched": "2026-12-19T15:23:09.751223+00:00",
    "size": 40,
    "perMember": 2,
    "prepStart": "20261219T115524.000Z",
@@ -1518,9 +1518,9 @@
    "start": "20261218T070000.000Z",
    "end": "20261221T070000.000Z",
    "totalLoot": null,
-   "raidsCompleted": 7,
-   "totalAttacks": 159,
-   "districtsDestroyed": 44,
+   "raidsCompleted": 8,
+   "totalAttacks": 162,
+   "districtsDestroyed": 45,
    "members": [
     {
      "tag": "#GRJ2R2CQJ",
@@ -1647,6 +1647,13 @@
      "attacks": 1,
      "limit": 5,
      "looted": 795
+    },
+    {
+     "tag": "#GCPUPGP8G",
+     "name": "Sudi Yampit 第二",
+     "attacks": 3,
+     "limit": 6,
+     "looted": 10535
     },
     {
      "tag": "#LPQV2UJ",
@@ -3589,6 +3596,13 @@
       "looted": 795
      },
      {
+      "tag": "#GCPUPGP8G",
+      "name": "Sudi Yampit 第二",
+      "attacks": 3,
+      "limit": 6,
+      "looted": 10535
+     },
+     {
       "tag": "#LPQV2UJ",
       "name": "Sudi Yampit 劉家揚",
       "attacks": 6,
@@ -3723,14 +3737,6 @@
     ]
    ],
    "changes": [
-    {
-     "ts": "2026-12-16T12:57:57.191764+00:00",
-     "text": "DON: CrownDisini 1373 -> 1403 (+30)"
-    },
-    {
-     "ts": "2026-12-16T13:55:40.926995+00:00",
-     "text": "DON: Sudi Yampit 劉家揚 3520 -> 3654 (+134)"
-    },
     {
      "ts": "2026-12-16T13:55:40.926995+00:00",
      "text": "DON: 天堂YMIR 1665 -> 1695 (+30)"
@@ -4922,6 +4928,14 @@
     {
      "ts": "2026-12-19T14:51:35.634230+00:00",
      "text": "DON: M R A 92 -> 186 (+94)"
+    },
+    {
+     "ts": "2026-12-19T15:23:09.751223+00:00",
+     "text": "DON: R-2Az 0 -> 35 (+35)"
+    },
+    {
+     "ts": "2026-12-19T15:23:09.751223+00:00",
+     "text": "DON: Z E R O 74 -> 89 (+15)"
     }
    ],
    "warlogTried": true
@@ -80900,7 +80914,7 @@
      "wars": 3,
      "cwlStars": 0,
      "donations": 812,
-     "received": 1557,
+     "received": 1607,
      "inClan": true
     },
     "#GQLYQ90L0": {
@@ -81037,7 +81051,7 @@
     },
     "#8PUP0Q0JU": {
      "name": "Mrc",
-     "th": 13,
+     "th": 14,
      "warStars": 5,
      "warAttacks": 3,
      "wars": 2,
@@ -81141,7 +81155,7 @@
      "warAttacks": 6,
      "wars": 3,
      "cwlStars": 0,
-     "donations": 0,
+     "donations": 35,
      "received": 0,
      "inClan": true
     },
@@ -81229,7 +81243,7 @@
      "warAttacks": 2,
      "wars": 3,
      "cwlStars": 0,
-     "donations": 74,
+     "donations": 89,
      "received": 1208,
      "inClan": true
     },
