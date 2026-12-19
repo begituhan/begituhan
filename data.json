@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T15:58:11.166801+00:00",
+ "generated": "2026-12-19T16:36:24.720753+00:00",
  "clans": {
   "#LJVCL2R2": {
    "tag": "#LJVCL2R2",
@@ -27,9 +27,24 @@
      "role": "admin",
      "th": 19,
      "trophies": 685,
-     "donations": 2641,
+     "donations": 2721,
      "received": 3175,
      "rank": 1,
+     "capitalContributions": 0,
+     "league": "Unranked",
+     "leagueIcon": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
+     "leagueTier": "Legend League III",
+     "leagueTierIcon": "https://api-assets.clashofclans.com/leaguetiers/125/BvEu_UE53UzADvTRiU9AdyOrlvb1RqvBmMau_uX6xm0.png"
+    },
+    {
+     "tag": "#99VR88UU2",
+     "name": "M R A",
+     "role": "leader",
+     "th": 19,
+     "trophies": 639,
+     "donations": 10884,
+     "received": 5730,
+     "rank": 2,
      "capitalContributions": 0,
      "league": "Unranked",
      "leagueIcon": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
@@ -44,25 +59,10 @@
      "trophies": 603,
      "donations": 4257,
      "received": 3360,
-     "rank": 2,
+     "rank": 3,
      "capitalContributions": 0,
      "league": "Titan League I",
      "leagueIcon": "https://api-assets.clashofclans.com/leagues/72/qVCZmeYH0lS7Gaa6YoB7LrNly7bfw7fV_d4Vp2CU-gk.png",
-     "leagueTier": "Legend League III",
-     "leagueTierIcon": "https://api-assets.clashofclans.com/leaguetiers/125/BvEu_UE53UzADvTRiU9AdyOrlvb1RqvBmMau_uX6xm0.png"
-    },
-    {
-     "tag": "#99VR88UU2",
-     "name": "M R A",
-     "role": "leader",
-     "th": 19,
-     "trophies": 599,
-     "donations": 10883,
-     "received": 5636,
-     "rank": 3,
-     "capitalContributions": 0,
-     "league": "Unranked",
-     "leagueIcon": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
      "leagueTier": "Legend League III",
      "leagueTierIcon": "https://api-assets.clashofclans.com/leaguetiers/125/BvEu_UE53UzADvTRiU9AdyOrlvb1RqvBmMau_uX6xm0.png"
     },
@@ -117,7 +117,7 @@
      "role": "admin",
      "th": 17,
      "trophies": 683,
-     "donations": 106,
+     "donations": 183,
      "received": 1191,
      "rank": 7,
      "capitalContributions": 0,
@@ -192,8 +192,8 @@
      "role": "admin",
      "th": 16,
      "trophies": 516,
-     "donations": 812,
-     "received": 1607,
+     "donations": 906,
+     "received": 1608,
      "rank": 12,
      "capitalContributions": 0,
      "league": "Unranked",
@@ -223,7 +223,7 @@
      "th": 19,
      "trophies": 0,
      "donations": 207,
-     "received": 365,
+     "received": 368,
      "rank": 14,
      "capitalContributions": 0,
      "league": "Master League III",
@@ -341,7 +341,7 @@
      "name": "Feit4N-QC",
      "role": "admin",
      "th": 15,
-     "trophies": 517,
+     "trophies": 532,
      "donations": 707,
      "received": 761,
      "rank": 22,
@@ -446,9 +446,9 @@
      "name": "Setya",
      "role": "admin",
      "th": 13,
-     "trophies": 167,
+     "trophies": 224,
      "donations": 558,
-     "received": 1299,
+     "received": 1453,
      "rank": 29,
      "capitalContributions": 0,
      "league": "Unranked",
@@ -747,7 +747,7 @@
  "wars": {
   "#LJVCL2R2": {
    "state": "preparation",
-   "fetched": "2026-12-19T15:58:11.166801+00:00",
+   "fetched": "2026-12-19T16:36:24.720753+00:00",
    "size": 40,
    "perMember": 2,
    "prepStart": "20261219T115524.000Z",
@@ -1504,8 +1504,8 @@
    "end": "20261221T070000.000Z",
    "totalLoot": null,
    "raidsCompleted": 8,
-   "totalAttacks": 165,
-   "districtsDestroyed": 46,
+   "totalAttacks": 170,
+   "districtsDestroyed": 48,
    "members": [
     {
      "tag": "#GRJ2R2CQJ",
@@ -1702,6 +1702,13 @@
      "attacks": 6,
      "limit": 6,
      "looted": 27054
+    },
+    {
+     "tag": "#LYP2VCU28",
+     "name": "Mr. Shadow",
+     "attacks": 5,
+     "limit": 6,
+     "looted": 23621
     },
     {
      "tag": "#GUPV8JJ02",
@@ -3651,6 +3658,13 @@
       "looted": 27054
      },
      {
+      "tag": "#LYP2VCU28",
+      "name": "Mr. Shadow",
+      "attacks": 5,
+      "limit": 6,
+      "looted": 23621
+     },
+     {
       "tag": "#GUPV8JJ02",
       "name": "Setya",
       "attacks": 6,
@@ -3722,22 +3736,6 @@
     ]
    ],
    "changes": [
-    {
-     "ts": "2026-12-16T13:55:40.926995+00:00",
-     "text": "DON: Wan. 549 -> 602 (+53)"
-    },
-    {
-     "ts": "2026-12-16T13:55:40.926995+00:00",
-     "text": "DON: R-1Az 1288 -> 1442 (+154)"
-    },
-    {
-     "ts": "2026-12-16T13:55:40.926995+00:00",
-     "text": "DON: CrownDisini 1403 -> 1467 (+64)"
-    },
-    {
-     "ts": "2026-12-16T13:55:40.926995+00:00",
-     "text": "DON: Lemon 4200 -> 4230 (+30)"
-    },
     {
      "ts": "2026-12-16T14:47:40.897136+00:00",
      "text": "DON: 天堂YMIR 1695 -> 1781 (+86)"
@@ -4921,6 +4919,22 @@
     {
      "ts": "2026-12-19T15:58:11.166801+00:00",
      "text": "LEFT: WhyNot#07 (82R2229RU)"
+    },
+    {
+     "ts": "2026-12-19T16:36:24.720753+00:00",
+     "text": "DON: Mr. Shadow 2641 -> 2721 (+80)"
+    },
+    {
+     "ts": "2026-12-19T16:36:24.720753+00:00",
+     "text": "DON: M R A 10883 -> 10884 (+1)"
+    },
+    {
+     "ts": "2026-12-19T16:36:24.720753+00:00",
+     "text": "DON: LYRAAA 106 -> 183 (+77)"
+    },
+    {
+     "ts": "2026-12-19T16:36:24.720753+00:00",
+     "text": "DON: GRIM REAPER-- 812 -> 906 (+94)"
     }
    ],
    "warlogTried": true
@@ -80790,7 +80804,7 @@
      "warAttacks": 6,
      "wars": 3,
      "cwlStars": 0,
-     "donations": 2641,
+     "donations": 2721,
      "received": 3175,
      "inClan": true
     },
@@ -80801,8 +80815,8 @@
      "warAttacks": 6,
      "wars": 3,
      "cwlStars": 0,
-     "donations": 10883,
-     "received": 5636,
+     "donations": 10884,
+     "received": 5730,
      "inClan": true
     },
     "#LPQV2UJ": {
@@ -80878,7 +80892,7 @@
      "warAttacks": 6,
      "wars": 3,
      "cwlStars": 0,
-     "donations": 106,
+     "donations": 183,
      "received": 1191,
      "inClan": true
     },
@@ -80922,8 +80936,8 @@
      "warAttacks": 6,
      "wars": 3,
      "cwlStars": 0,
-     "donations": 812,
-     "received": 1607,
+     "donations": 906,
+     "received": 1608,
      "inClan": true
     },
     "#GQLYQ90L0": {
@@ -81132,7 +81146,7 @@
      "wars": 2,
      "cwlStars": 0,
      "donations": 558,
-     "received": 1299,
+     "received": 1453,
      "inClan": true
     },
     "#QPVQR2JVP": {
@@ -81319,7 +81333,7 @@
      "wars": 0,
      "cwlStars": 0,
      "donations": 207,
-     "received": 365,
+     "received": 368,
      "inClan": true
     },
     "#Y20YG2R0Y": {
