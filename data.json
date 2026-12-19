@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T05:42:01.203367+00:00",
+ "generated": "2026-12-19T06:18:24.195660+00:00",
  "clans": {
   "#LJVCL2R2": {
    "tag": "#LJVCL2R2",
@@ -28,7 +28,7 @@
      "th": 19,
      "trophies": 668,
      "donations": 2641,
-     "received": 3116,
+     "received": 3172,
      "rank": 1,
      "capitalContributions": 0,
      "league": "Unranked",
@@ -237,7 +237,7 @@
      "role": "member",
      "th": 15,
      "trophies": 579,
-     "donations": 265,
+     "donations": 340,
      "received": 0,
      "rank": 15,
      "capitalContributions": 0,
@@ -402,7 +402,7 @@
      "role": "admin",
      "th": 14,
      "trophies": 555,
-     "donations": 4808,
+     "donations": 4880,
      "received": 1859,
      "rank": 26,
      "capitalContributions": 0,
@@ -566,9 +566,9 @@
      "name": "miquella",
      "role": "coLeader",
      "th": 13,
-     "trophies": 201,
+     "trophies": 371,
      "donations": 610,
-     "received": 2119,
+     "received": 2138,
      "rank": 37,
      "capitalContributions": 0,
      "league": "Unranked",
@@ -628,7 +628,7 @@
      "th": 13,
      "trophies": 426,
      "donations": 145,
-     "received": 1768,
+     "received": 1840,
      "rank": 41,
      "capitalContributions": 0,
      "league": "Unranked",
@@ -686,7 +686,7 @@
      "name": "Yandex",
      "role": "admin",
      "th": 12,
-     "trophies": 139,
+     "trophies": 219,
      "donations": 18,
      "received": 140,
      "rank": 45,
@@ -762,7 +762,7 @@
  "wars": {
   "#LJVCL2R2": {
    "state": "inWar",
-   "fetched": "2026-12-19T05:42:01.203367+00:00",
+   "fetched": "2026-12-19T06:18:24.195660+00:00",
    "size": 40,
    "perMember": 2,
    "prepStart": "20261217T112253.000Z",
@@ -774,7 +774,7 @@
     "level": 18,
     "stars": 120,
     "pct": 100.0,
-    "attacks": 58,
+    "attacks": 60,
     "badge": "https://api-assets.clashofclans.com/badges/200/CPOBwdCpXBgjvYC5Q315l4LRCIuW-qBjSIFHrLPIikQ.png",
     "members": [
      {
@@ -1533,7 +1533,20 @@
       "th": 13,
       "pos": 34,
       "defended": 1,
-      "attacks": [],
+      "attacks": [
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 108,
+        "defender": "#R00CV0Y02"
+       },
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 109,
+        "defender": "#QL8920G08"
+       }
+      ],
       "best": {
        "stars": 3,
        "pct": 100,
@@ -2300,7 +2313,7 @@
       "name": "Crale",
       "th": 14,
       "pos": 29,
-      "defended": 1,
+      "defended": 2,
       "attacks": [],
       "best": {
        "stars": 3,
@@ -2339,7 +2352,7 @@
       "name": "Crisóstomo i.",
       "th": 13,
       "pos": 31,
-      "defended": 1,
+      "defended": 2,
       "attacks": [
        {
         "stars": 3,
@@ -4675,14 +4688,6 @@
    ],
    "changes": [
     {
-     "ts": "2026-12-16T07:27:52.583256+00:00",
-     "text": "DON: miquella 557 -> 610 (+53)"
-    },
-    {
-     "ts": "2026-12-16T08:27:25.174869+00:00",
-     "text": "DON: Crownoside 1167 -> 1342 (+175)"
-    },
-    {
      "ts": "2026-12-16T08:27:25.174869+00:00",
      "text": "DON: GRIM REAPER-- 505 -> 572 (+67)"
     },
@@ -5873,6 +5878,14 @@
     {
      "ts": "2026-12-19T05:04:33.429866+00:00",
      "text": "DON: R-1Az 122 -> 265 (+143)"
+    },
+    {
+     "ts": "2026-12-19T06:18:24.195660+00:00",
+     "text": "DON: R-1Az 265 -> 340 (+75)"
+    },
+    {
+     "ts": "2026-12-19T06:18:24.195660+00:00",
+     "text": "DON: Lemon 4808 -> 4880 (+72)"
     }
    ],
    "warlogTried": true
@@ -81710,8 +81723,8 @@
        "tag": "#R2C9CQ2V0",
        "name": "miquella",
        "th": 13,
-       "stars": 0,
-       "attacks": 0
+       "stars": 6,
+       "attacks": 2
       },
       {
        "tag": "#99L829P0V",
@@ -81767,7 +81780,7 @@
      "wars": 2,
      "cwlStars": 0,
      "donations": 2641,
-     "received": 3116,
+     "received": 3172,
      "inClan": true
     },
     "#99VR88UU2": {
@@ -81920,7 +81933,7 @@
      "warAttacks": 4,
      "wars": 2,
      "cwlStars": 0,
-     "donations": 265,
+     "donations": 340,
      "received": 0,
      "inClan": true
     },
@@ -82052,7 +82065,7 @@
      "warAttacks": 4,
      "wars": 2,
      "cwlStars": 0,
-     "donations": 4808,
+     "donations": 4880,
      "received": 1859,
      "inClan": true
     },
@@ -82152,7 +82165,7 @@
      "wars": 2,
      "cwlStars": 0,
      "donations": 610,
-     "received": 2119,
+     "received": 2138,
      "inClan": true
     },
     "#92Q0RJ0PC": {
@@ -82185,7 +82198,7 @@
      "wars": 2,
      "cwlStars": 0,
      "donations": 145,
-     "received": 1768,
+     "received": 1840,
      "inClan": true
     },
     "#V9U29VQR": {
@@ -82832,12 +82845,6 @@
       "name": "balon",
       "th": 15,
       "pos": 26
-     },
-     {
-      "tag": "#R2C9CQ2V0",
-      "name": "miquella",
-      "th": 13,
-      "pos": 34
      }
     ],
     "one": [
