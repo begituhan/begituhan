@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T18:30:19.744244+00:00",
+ "generated": "2026-12-20T19:19:55.506952+00:00",
  "clans": {
   "#LJVCL2R2": {
    "tag": "#LJVCL2R2",
@@ -72,8 +72,8 @@
      "role": "admin",
      "th": 19,
      "trophies": 579,
-     "donations": 2600,
-     "received": 3108,
+     "donations": 2667,
+     "received": 3202,
      "rank": 4,
      "capitalContributions": 0,
      "league": "Titan League I",
@@ -206,7 +206,7 @@
      "name": "iya",
      "role": "admin",
      "th": 15,
-     "trophies": 77,
+     "trophies": 117,
      "donations": 847,
      "received": 0,
      "rank": 13,
@@ -297,7 +297,7 @@
      "role": "admin",
      "th": 17,
      "trophies": 0,
-     "donations": 2446,
+     "donations": 2540,
      "received": 1314,
      "rank": 19,
      "capitalContributions": 0,
@@ -597,7 +597,7 @@
      "role": "coLeader",
      "th": 13,
      "trophies": 377,
-     "donations": 519,
+     "donations": 524,
      "received": 2079,
      "rank": 39,
      "capitalContributions": 0,
@@ -703,7 +703,7 @@
      "th": 12,
      "trophies": 55,
      "donations": 33,
-     "received": 112,
+     "received": 184,
      "rank": 46,
      "capitalContributions": 0,
      "league": "Unranked",
@@ -762,7 +762,7 @@
  "wars": {
   "#LJVCL2R2": {
    "state": "inWar",
-   "fetched": "2026-12-20T18:30:19.744244+00:00",
+   "fetched": "2026-12-20T19:19:55.506952+00:00",
    "size": 40,
    "perMember": 2,
    "prepStart": "20261219T115524.000Z",
@@ -4383,18 +4383,6 @@
    "changes": [
     {
      "ts": "2026-12-16T19:43:31.175780+00:00",
-     "text": "LEFT: 博文晓槐 (GJ098J08R)"
-    },
-    {
-     "ts": "2026-12-16T19:43:31.175780+00:00",
-     "text": "LEFT: 奕隆凌波 (GJVG2L9PQ)"
-    },
-    {
-     "ts": "2026-12-16T19:43:31.175780+00:00",
-     "text": "LEFT: 浩渺熙潆 (GV9RV20RG)"
-    },
-    {
-     "ts": "2026-12-16T19:43:31.175780+00:00",
      "text": "LEFT: Yolo (GCY0G2VYC)"
     },
     {
@@ -5580,6 +5568,18 @@
     {
      "ts": "2026-12-20T17:43:11.457557+00:00",
      "text": "DON: IZAMLORD.354 0 -> 33 (+33)"
+    },
+    {
+     "ts": "2026-12-20T19:19:55.506952+00:00",
+     "text": "DON: Crownoside 2600 -> 2667 (+67)"
+    },
+    {
+     "ts": "2026-12-20T19:19:55.506952+00:00",
+     "text": "DON: CrownDisini 2446 -> 2540 (+94)"
+    },
+    {
+     "ts": "2026-12-20T19:19:55.506952+00:00",
+     "text": "DON: IZAMLORD 519 -> 524 (+5)"
     }
    ],
    "warlogTried": true
@@ -82350,8 +82350,8 @@
      "warAttacks": 6,
      "wars": 3,
      "cwlStars": 0,
-     "donations": 2600,
-     "received": 3108,
+     "donations": 2667,
+     "received": 3202,
      "inClan": true
     },
     "#L0PYL0VCL": {
@@ -82504,7 +82504,7 @@
      "warAttacks": 6,
      "wars": 3,
      "cwlStars": 0,
-     "donations": 2446,
+     "donations": 2540,
      "received": 1314,
      "inClan": true
     },
@@ -82713,7 +82713,7 @@
      "warAttacks": 5,
      "wars": 3,
      "cwlStars": 0,
-     "donations": 519,
+     "donations": 524,
      "received": 2079,
      "inClan": true
     },
@@ -82747,7 +82747,7 @@
      "wars": 3,
      "cwlStars": 0,
      "donations": 33,
-     "received": 112,
+     "received": 184,
      "inClan": true
     },
     "#G8LU9UGQG": {
