@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T03:59:38.310138+00:00",
+ "generated": "2026-12-20T04:40:51.350692+00:00",
  "clans": {
   "#LJVCL2R2": {
    "tag": "#LJVCL2R2",
@@ -133,7 +133,7 @@
      "th": 19,
      "trophies": 0,
      "donations": 288,
-     "received": 152,
+     "received": 212,
      "rank": 8,
      "capitalContributions": 0,
      "league": "Unranked",
@@ -282,7 +282,7 @@
      "role": "admin",
      "th": 16,
      "trophies": 316,
-     "donations": 1338,
+     "donations": 1398,
      "received": 543,
      "rank": 18,
      "capitalContributions": 0,
@@ -716,7 +716,7 @@
      "name": "NO PERMATUR COK",
      "role": "admin",
      "th": 12,
-     "trophies": 75,
+     "trophies": 103,
      "donations": 79,
      "received": 911,
      "rank": 47,
@@ -762,7 +762,7 @@
  "wars": {
   "#LJVCL2R2": {
    "state": "preparation",
-   "fetched": "2026-12-20T03:59:38.310138+00:00",
+   "fetched": "2026-12-20T04:40:51.350692+00:00",
    "size": 40,
    "perMember": 2,
    "prepStart": "20261219T115524.000Z",
@@ -1518,9 +1518,9 @@
    "start": "20261218T070000.000Z",
    "end": "20261221T070000.000Z",
    "totalLoot": null,
-   "raidsCompleted": 9,
-   "totalAttacks": 200,
-   "districtsDestroyed": 58,
+   "raidsCompleted": 10,
+   "totalAttacks": 204,
+   "districtsDestroyed": 61,
    "members": [
     {
      "tag": "#GRJ2R2CQJ",
@@ -1693,9 +1693,9 @@
     {
      "tag": "#2JC8LL2YG",
      "name": "Noob Baru",
-     "attacks": 2,
+     "attacks": 6,
      "limit": 6,
-     "looted": 6005
+     "looted": 20424
     },
     {
      "tag": "#R2PYU2QJL",
@@ -3675,9 +3675,9 @@
      {
       "tag": "#2JC8LL2YG",
       "name": "Noob Baru",
-      "attacks": 2,
+      "attacks": 6,
       "limit": 6,
-      "looted": 6005
+      "looted": 20424
      },
      {
       "tag": "#R2PYU2QJL",
@@ -3807,10 +3807,6 @@
     ]
    ],
    "changes": [
-    {
-     "ts": "2026-12-16T17:35:43.669443+00:00",
-     "text": "ROLE: R-2Az member -> admin"
-    },
     {
      "ts": "2026-12-16T17:35:43.669443+00:00",
      "text": "JOIN: R-4Az (Y20YG2R0Y)"
@@ -5006,6 +5002,10 @@
     {
      "ts": "2026-12-20T03:59:38.310138+00:00",
      "text": "DON: Shanks 0 -> 60 (+60)"
+    },
+    {
+     "ts": "2026-12-20T04:40:51.350692+00:00",
+     "text": "DON: Noob Baru 1338 -> 1398 (+60)"
     }
    ],
    "warlogTried": true
@@ -81323,7 +81323,7 @@
      "warAttacks": 5,
      "wars": 3,
      "cwlStars": 0,
-     "donations": 1338,
+     "donations": 1398,
      "received": 543,
      "inClan": true
     },
@@ -81654,7 +81654,7 @@
      "wars": 1,
      "cwlStars": 0,
      "donations": 288,
-     "received": 152,
+     "received": 212,
      "inClan": true
     },
     "#8U2JCRQCR": {
