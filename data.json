@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T23:02:51.923616+00:00",
+ "generated": "2026-12-20T23:44:12.098560+00:00",
  "clans": {
   "#LJVCL2R2": {
    "tag": "#LJVCL2R2",
@@ -7,7 +7,7 @@
    "level": 18,
    "points": 99700,
    "type": "inviteOnly",
-   "memberCount": 50,
+   "memberCount": 49,
    "warWins": 310,
    "warTies": 24,
    "warLosses": 164,
@@ -26,7 +26,7 @@
      "name": "Mr. Shadow",
      "role": "admin",
      "th": 19,
-     "trophies": 852,
+     "trophies": 880,
      "donations": 2926,
      "received": 3234,
      "rank": 1,
@@ -297,7 +297,7 @@
      "role": "admin",
      "th": 16,
      "trophies": 324,
-     "donations": 1398,
+     "donations": 1465,
      "received": 543,
      "rank": 19,
      "capitalContributions": 0,
@@ -551,8 +551,8 @@
      "name": "R-2Az",
      "role": "member",
      "th": 13,
-     "trophies": 126,
-     "donations": 70,
+     "trophies": 166,
+     "donations": 80,
      "received": 77,
      "rank": 36,
      "capitalContributions": 0,
@@ -613,7 +613,7 @@
      "th": 13,
      "trophies": 377,
      "donations": 524,
-     "received": 2079,
+     "received": 2156,
      "rank": 40,
      "capitalContributions": 0,
      "league": "Unranked",
@@ -755,21 +755,6 @@
      "leagueIcon": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
      "leagueTier": "Archer League 8",
      "leagueTierIcon": "https://api-assets.clashofclans.com/leaguetiers/125/lzneKpnJ_ADL1Xb1rceH7-svqRN1UaLnI7ldd8BbyxI.png"
-    },
-    {
-     "tag": "#GRJ2R2CQJ",
-     "name": "-iCangzz",
-     "role": "admin",
-     "th": 10,
-     "trophies": 0,
-     "donations": 7,
-     "received": 0,
-     "rank": 50,
-     "capitalContributions": 0,
-     "league": "Unranked",
-     "leagueIcon": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
-     "leagueTier": "Archer League 7",
-     "leagueTierIcon": "https://api-assets.clashofclans.com/leaguetiers/125/x1c7byHQmOHQVKGxAn1sqOW2XOCzTYW-e6OKjq-FBco.png"
     }
    ]
   }
@@ -777,7 +762,7 @@
  "wars": {
   "#LJVCL2R2": {
    "state": "inWar",
-   "fetched": "2026-12-20T23:02:51.923616+00:00",
+   "fetched": "2026-12-20T23:44:12.098560+00:00",
    "size": 40,
    "perMember": 2,
    "prepStart": "20261219T115524.000Z",
@@ -830,7 +815,7 @@
       "name": "Wan.",
       "th": 19,
       "pos": 3,
-      "defended": 0,
+      "defended": 1,
       "attacks": [
        {
         "stars": 3,
@@ -845,14 +830,18 @@
         "defender": "#R29LY02CL"
        }
       ],
-      "best": null
+      "best": {
+       "stars": 2,
+       "pct": 86,
+       "attacker": "#G8GQVUGQ8"
+      }
      },
      {
       "tag": "#LPQV2UJ",
       "name": "Sudi Yampit 劉家揚",
       "th": 19,
       "pos": 4,
-      "defended": 0,
+      "defended": 1,
       "attacks": [
        {
         "stars": 3,
@@ -867,7 +856,11 @@
         "defender": "#8QVYJR2P2"
        }
       ],
-      "best": null
+      "best": {
+       "stars": 2,
+       "pct": 52,
+       "attacker": "#2QY2PUGCR"
+      }
      },
      {
       "tag": "#99VR88UU2",
@@ -1547,9 +1540,9 @@
     "tag": "#2R28G8Y0G",
     "name": "dark knight",
     "level": 11,
-    "stars": 49,
-    "pct": 45.3,
-    "attacks": 20,
+    "stars": 53,
+    "pct": 48.75,
+    "attacks": 22,
     "badge": "https://api-assets.clashofclans.com/badges/200/kIB6iYT0s4FQelXgAdWfUemRSWjdJVA6WyGI8MXKe-I.png",
     "members": [
      {
@@ -1617,7 +1610,14 @@
       "th": 18,
       "pos": 4,
       "defended": 1,
-      "attacks": [],
+      "attacks": [
+       {
+        "stars": 2,
+        "pct": 86,
+        "order": 69,
+        "defender": "#L0PYL0VCL"
+       }
+      ],
       "best": {
        "stars": 3,
        "pct": 100,
@@ -1747,7 +1747,14 @@
       "th": 19,
       "pos": 11,
       "defended": 2,
-      "attacks": [],
+      "attacks": [
+       {
+        "stars": 2,
+        "pct": 52,
+        "order": 68,
+        "defender": "#LPQV2UJ"
+       }
+      ],
       "best": {
        "stars": 3,
        "pct": 100,
@@ -4547,18 +4554,6 @@
    ],
    "changes": [
     {
-     "ts": "2026-12-16T21:04:05.957391+00:00",
-     "text": "LEFT: 国安念芹 (GGQ9LU29U)"
-    },
-    {
-     "ts": "2026-12-16T21:44:08.155997+00:00",
-     "text": "DON: M R A 8873 -> 8933 (+60)"
-    },
-    {
-     "ts": "2026-12-16T21:44:08.155997+00:00",
-     "text": "DON: R-1Az 3604 -> 3664 (+60)"
-    },
-    {
      "ts": "2026-12-16T21:44:08.155997+00:00",
      "text": "LEFT: 宏胜依萱 (GJCYVJR2Q)"
     },
@@ -5745,6 +5740,18 @@
     {
      "ts": "2026-12-20T23:02:51.923616+00:00",
      "text": "DON: balon 30 -> 60 (+30)"
+    },
+    {
+     "ts": "2026-12-20T23:44:12.098560+00:00",
+     "text": "DON: Noob Baru 1398 -> 1465 (+67)"
+    },
+    {
+     "ts": "2026-12-20T23:44:12.098560+00:00",
+     "text": "DON: R-2Az 70 -> 80 (+10)"
+    },
+    {
+     "ts": "2026-12-20T23:44:12.098560+00:00",
+     "text": "LEFT: -iCangzz (GRJ2R2CQJ)"
     }
    ],
    "warlogTried": true
@@ -82687,7 +82694,7 @@
      "warAttacks": 5,
      "wars": 3,
      "cwlStars": 0,
-     "donations": 1398,
+     "donations": 1465,
      "received": 543,
      "inClan": true
     },
@@ -82885,7 +82892,7 @@
      "warAttacks": 6,
      "wars": 3,
      "cwlStars": 0,
-     "donations": 70,
+     "donations": 80,
      "received": 77,
      "inClan": true
     },
@@ -82919,7 +82926,7 @@
      "wars": 3,
      "cwlStars": 0,
      "donations": 524,
-     "received": 2079,
+     "received": 2156,
      "inClan": true
     },
     "#99L829P0V": {
@@ -83008,7 +83015,7 @@
      "cwlStars": 0,
      "donations": 7,
      "received": 0,
-     "inClan": true
+     "inClan": false
     },
     "#R2PYU2QJL": {
      "name": "DEAN®PRO",
@@ -83699,7 +83706,7 @@
     "end": "20261221T105524.000Z",
     "opponent": "dark knight",
     "usStars": 113,
-    "themStars": 49,
+    "themStars": 53,
     "size": 40,
     "perMember": 2,
     "zero": [
