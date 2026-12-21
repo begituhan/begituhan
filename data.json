@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T23:07:25.294781+00:00",
+ "generated": "2026-12-21T23:43:19.602647+00:00",
  "clans": {
   "#LJVCL2R2": {
    "tag": "#LJVCL2R2",
@@ -67,6 +67,21 @@
      "leagueTierIcon": "https://api-assets.clashofclans.com/leaguetiers/125/BvEu_UE53UzADvTRiU9AdyOrlvb1RqvBmMau_uX6xm0.png"
     },
     {
+     "tag": "#L0PYL0VCL",
+     "name": "Wan.",
+     "role": "admin",
+     "th": 19,
+     "trophies": 80,
+     "donations": 1630,
+     "received": 1946,
+     "rank": 4,
+     "capitalContributions": 0,
+     "league": "Unranked",
+     "leagueIcon": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
+     "leagueTier": "Electro League 33",
+     "leagueTierIcon": "https://api-assets.clashofclans.com/leaguetiers/125/VFqkaQimExWtSmIf9PC8WEpj4Vd58oLjPWyZqfVb5VE.png"
+    },
+    {
      "tag": "#8L8U0RVU2",
      "name": "天堂YMIR",
      "role": "admin",
@@ -74,7 +89,7 @@
      "trophies": 12,
      "donations": 2514,
      "received": 1604,
-     "rank": 4,
+     "rank": 5,
      "capitalContributions": 0,
      "league": "Unranked",
      "leagueIcon": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
@@ -89,25 +104,10 @@
      "trophies": 0,
      "donations": 2667,
      "received": 3363,
-     "rank": 5,
+     "rank": 6,
      "capitalContributions": 0,
      "league": "Titan League I",
      "leagueIcon": "https://api-assets.clashofclans.com/leagues/72/qVCZmeYH0lS7Gaa6YoB7LrNly7bfw7fV_d4Vp2CU-gk.png",
-     "leagueTier": "Electro League 33",
-     "leagueTierIcon": "https://api-assets.clashofclans.com/leaguetiers/125/VFqkaQimExWtSmIf9PC8WEpj4Vd58oLjPWyZqfVb5VE.png"
-    },
-    {
-     "tag": "#L0PYL0VCL",
-     "name": "Wan.",
-     "role": "admin",
-     "th": 19,
-     "trophies": 0,
-     "donations": 1582,
-     "received": 1882,
-     "rank": 6,
-     "capitalContributions": 0,
-     "league": "Unranked",
-     "leagueIcon": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
      "leagueTier": "Electro League 33",
      "leagueTierIcon": "https://api-assets.clashofclans.com/leaguetiers/125/VFqkaQimExWtSmIf9PC8WEpj4Vd58oLjPWyZqfVb5VE.png"
     },
@@ -147,7 +147,7 @@
      "role": "admin",
      "th": 17,
      "trophies": 0,
-     "donations": 2689,
+     "donations": 2721,
      "received": 363,
      "rank": 9,
      "capitalContributions": 0,
@@ -193,7 +193,7 @@
      "th": 15,
      "trophies": 417,
      "donations": 0,
-     "received": 0,
+     "received": 80,
      "rank": 12,
      "capitalContributions": 0,
      "league": "Unranked",
@@ -417,7 +417,7 @@
      "role": "admin",
      "th": 15,
      "trophies": 0,
-     "donations": 60,
+     "donations": 124,
      "received": 0,
      "rank": 27,
      "capitalContributions": 0,
@@ -747,7 +747,7 @@
  "wars": {
   "#LJVCL2R2": {
    "state": "preparation",
-   "fetched": "2026-12-21T23:07:25.294781+00:00",
+   "fetched": "2026-12-21T23:43:19.602647+00:00",
    "size": 40,
    "perMember": 2,
    "prepStart": "20261221T113234.000Z",
@@ -3906,18 +3906,6 @@
    "changes": [
     {
      "ts": "2026-12-17T03:25:40.143190+00:00",
-     "text": "JOIN: 龙天 (G92J22UJU)"
-    },
-    {
-     "ts": "2026-12-17T03:25:40.143190+00:00",
-     "text": "JOIN: 志学雨嫣 (GGPGCQGPY)"
-    },
-    {
-     "ts": "2026-12-17T03:25:40.143190+00:00",
-     "text": "JOIN: 安顺妤熙 (GQPY920JP)"
-    },
-    {
-     "ts": "2026-12-17T03:25:40.143190+00:00",
      "text": "LEFT: 龙天 (G9LGL0QLR)"
     },
     {
@@ -5103,6 +5091,18 @@
     {
      "ts": "2026-12-21T23:07:25.294781+00:00",
      "text": "DON: Sudi Yampit 劉家揚 4302 -> 4385 (+83)"
+    },
+    {
+     "ts": "2026-12-21T23:43:19.602647+00:00",
+     "text": "DON: Wan. 1582 -> 1630 (+48)"
+    },
+    {
+     "ts": "2026-12-21T23:43:19.602647+00:00",
+     "text": "DON: iDraxo 2689 -> 2721 (+32)"
+    },
+    {
+     "ts": "2026-12-21T23:43:19.602647+00:00",
+     "text": "DON: balon 60 -> 124 (+64)"
     }
    ],
    "warlogTried": true
@@ -81668,8 +81668,8 @@
      "warAttacks": 7,
      "wars": 4,
      "cwlStars": 0,
-     "donations": 1582,
-     "received": 1882,
+     "donations": 1630,
+     "received": 1946,
      "inClan": true
     },
     "#8L8U0RVU2": {
@@ -81712,7 +81712,7 @@
      "warAttacks": 7,
      "wars": 4,
      "cwlStars": 0,
-     "donations": 2689,
+     "donations": 2721,
      "received": 363,
      "inClan": true
     },
@@ -81768,7 +81768,7 @@
      "wars": 4,
      "cwlStars": 0,
      "donations": 0,
-     "received": 0,
+     "received": 80,
      "inClan": true
     },
     "#P20YU2PCL": {
@@ -81877,7 +81877,7 @@
      "warAttacks": 4,
      "wars": 4,
      "cwlStars": 0,
-     "donations": 60,
+     "donations": 124,
      "received": 0,
      "inClan": true
     },
