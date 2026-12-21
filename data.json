@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T01:59:12.463153+00:00",
+ "generated": "2026-12-21T02:53:39.597557+00:00",
  "clans": {
   "#LJVCL2R2": {
    "tag": "#LJVCL2R2",
@@ -117,7 +117,7 @@
      "role": "admin",
      "th": 17,
      "trophies": 695,
-     "donations": 186,
+     "donations": 188,
      "received": 1322,
      "rank": 7,
      "capitalContributions": 0,
@@ -252,7 +252,7 @@
      "role": "member",
      "th": 15,
      "trophies": 579,
-     "donations": 753,
+     "donations": 830,
      "received": 32,
      "rank": 16,
      "capitalContributions": 0,
@@ -538,7 +538,7 @@
      "th": 13,
      "trophies": 476,
      "donations": 80,
-     "received": 305,
+     "received": 382,
      "rank": 35,
      "capitalContributions": 0,
      "league": "Unranked",
@@ -688,7 +688,7 @@
      "th": 12,
      "trophies": 375,
      "donations": 58,
-     "received": 468,
+     "received": 470,
      "rank": 45,
      "capitalContributions": 0,
      "league": "Unranked",
@@ -746,7 +746,7 @@
      "name": "IZAMLORD.23",
      "role": "admin",
      "th": 11,
-     "trophies": 305,
+     "trophies": 326,
      "donations": 0,
      "received": 528,
      "rank": 49,
@@ -762,7 +762,7 @@
  "wars": {
   "#LJVCL2R2": {
    "state": "inWar",
-   "fetched": "2026-12-21T01:59:12.463153+00:00",
+   "fetched": "2026-12-21T02:53:39.597557+00:00",
    "size": 40,
    "perMember": 2,
    "prepStart": "20261219T115524.000Z",
@@ -772,9 +772,9 @@
     "tag": "#LJVCL2R2",
     "name": "BIG COMBAT",
     "level": 18,
-    "stars": 119,
-    "pct": 99.8,
-    "attacks": 49,
+    "stars": 120,
+    "pct": 100.0,
+    "attacks": 52,
     "badge": "https://api-assets.clashofclans.com/badges/200/CPOBwdCpXBgjvYC5Q315l4LRCIuW-qBjSIFHrLPIikQ.png",
     "members": [
      {
@@ -1189,6 +1189,12 @@
         "pct": 100,
         "order": 23,
         "defender": "#QCCLVLJ02"
+       },
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 76,
+        "defender": "#2JCYJVP0C"
        }
       ],
       "best": null
@@ -1328,18 +1334,33 @@
       "name": "SonOfEast13",
       "th": 14,
       "pos": 27,
-      "defended": 0,
-      "attacks": [],
-      "best": null
+      "defended": 1,
+      "attacks": [
+       {
+        "stars": 0,
+        "pct": 4,
+        "order": 75,
+        "defender": "#2JCYJVP0C"
+       }
+      ],
+      "best": {
+       "stars": 2,
+       "pct": 74,
+       "attacker": "#GJG09PCJ2"
+      }
      },
      {
       "tag": "#GG0GQV8VG",
       "name": "Bull forger 303",
       "th": 15,
       "pos": 28,
-      "defended": 0,
+      "defended": 1,
       "attacks": [],
-      "best": null
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#GJG09PCJ2"
+      }
      },
      {
       "tag": "#8PUP0Q0JU",
@@ -1414,16 +1435,26 @@
       "name": "R-2Az",
       "th": 13,
       "pos": 32,
-      "defended": 0,
+      "defended": 1,
       "attacks": [
        {
         "stars": 2,
         "pct": 98,
         "order": 25,
         "defender": "#Q9CJP9PU8"
+       },
+       {
+        "stars": 1,
+        "pct": 21,
+        "order": 79,
+        "defender": "#J8JVP2RQ"
        }
       ],
-      "best": null
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#GC8JRV9LP"
+      }
      },
      {
       "tag": "#99L829P0V",
@@ -1477,7 +1508,7 @@
       "name": "NO PERMATUR COK",
       "th": 12,
       "pos": 36,
-      "defended": 0,
+      "defended": 1,
       "attacks": [
        {
         "stars": 3,
@@ -1486,7 +1517,11 @@
         "defender": "#GP8YL2YJP"
        }
       ],
-      "best": null
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#GC8JRV9LP"
+      }
      },
      {
       "tag": "#R2QRY2UVR",
@@ -1565,9 +1600,9 @@
     "tag": "#2R28G8Y0G",
     "name": "dark knight",
     "level": 11,
-    "stars": 58,
-    "pct": 54.95,
-    "attacks": 25,
+    "stars": 69,
+    "pct": 64.3,
+    "attacks": 29,
     "badge": "https://api-assets.clashofclans.com/badges/200/kIB6iYT0s4FQelXgAdWfUemRSWjdJVA6WyGI8MXKe-I.png",
     "members": [
      {
@@ -1654,7 +1689,7 @@
       "name": "mj17",
       "th": 19,
       "pos": 5,
-      "defended": 4,
+      "defended": 5,
       "attacks": [],
       "best": {
        "stars": 3,
@@ -2053,7 +2088,20 @@
       "th": 14,
       "pos": 27,
       "defended": 1,
-      "attacks": [],
+      "attacks": [
+       {
+        "stars": 2,
+        "pct": 74,
+        "order": 77,
+        "defender": "#G8LVGRRC9"
+       },
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 78,
+        "defender": "#GG0GQV8VG"
+       }
+      ],
       "best": {
        "stars": 3,
        "pct": 100,
@@ -2118,7 +2166,20 @@
       "th": 13,
       "pos": 31,
       "defended": 1,
-      "attacks": [],
+      "attacks": [
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 80,
+        "defender": "#Y9GGYJ8U9"
+       },
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 81,
+        "defender": "#QCYUP0Y0R"
+       }
+      ],
       "best": {
        "stars": 3,
        "pct": 100,
@@ -2156,12 +2217,12 @@
       "name": "manny",
       "th": 13,
       "pos": 34,
-      "defended": 1,
+      "defended": 3,
       "attacks": [],
       "best": {
-       "stars": 2,
-       "pct": 92,
-       "attacker": "#R8RGYVYG9"
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#QQPGPL02P"
       }
      },
      {
@@ -4625,14 +4686,6 @@
    ],
    "changes": [
     {
-     "ts": "2026-12-16T22:20:31.033423+00:00",
-     "text": "JOIN: M R A (PGGUUULU2)"
-    },
-    {
-     "ts": "2026-12-16T22:20:31.033423+00:00",
-     "text": "JOIN: L O T U S (QR9VQ0P88)"
-    },
-    {
      "ts": "2026-12-16T23:31:37.441938+00:00",
      "text": "DON: Sudi Yampit 劉家揚 3657 -> 3983 (+326)"
     },
@@ -5823,6 +5876,14 @@
     {
      "ts": "2026-12-21T01:59:12.463153+00:00",
      "text": "DON: R-1Az 389 -> 753 (+364)"
+    },
+    {
+     "ts": "2026-12-21T02:53:39.597557+00:00",
+     "text": "DON: LYRAAA 186 -> 188 (+2)"
+    },
+    {
+     "ts": "2026-12-21T02:53:39.597557+00:00",
+     "text": "DON: R-1Az 753 -> 830 (+77)"
     }
    ],
    "warlogTried": true
@@ -82420,8 +82481,8 @@
        "tag": "#QQPGPL02P",
        "name": "Feit4N-QC",
        "th": 15,
-       "stars": 3,
-       "attacks": 1
+       "stars": 6,
+       "attacks": 2
       },
       {
        "tag": "#9YY2GCU28",
@@ -82477,7 +82538,7 @@
        "name": "SonOfEast13",
        "th": 14,
        "stars": 0,
-       "attacks": 0
+       "attacks": 1
       },
       {
        "tag": "#GG0GQV8VG",
@@ -82511,8 +82572,8 @@
        "tag": "#Y9GGYJ8U9",
        "name": "R-2Az",
        "th": 13,
-       "stars": 2,
-       "attacks": 1
+       "stars": 3,
+       "attacks": 2
       },
       {
        "tag": "#99L829P0V",
@@ -82669,7 +82730,7 @@
      "warAttacks": 6,
      "wars": 3,
      "cwlStars": 0,
-     "donations": 186,
+     "donations": 188,
      "received": 1322,
      "inClan": true
     },
@@ -82735,7 +82796,7 @@
      "warAttacks": 6,
      "wars": 3,
      "cwlStars": 0,
-     "donations": 753,
+     "donations": 830,
      "received": 32,
      "inClan": true
     },
@@ -82956,7 +83017,7 @@
      "wars": 3,
      "cwlStars": 0,
      "donations": 80,
-     "received": 305,
+     "received": 382,
      "inClan": true
     },
     "#R2C9CQ2V0": {
@@ -83022,7 +83083,7 @@
      "wars": 3,
      "cwlStars": 0,
      "donations": 58,
-     "received": 468,
+     "received": 470,
      "inClan": true
     },
     "#G8LU9UGQG": {
@@ -83768,8 +83829,8 @@
     "kind": "war",
     "end": "20261221T105524.000Z",
     "opponent": "dark knight",
-    "usStars": 119,
-    "themStars": 58,
+    "usStars": 120,
+    "themStars": 69,
     "size": 40,
     "perMember": 2,
     "zero": [
@@ -83796,12 +83857,6 @@
       "name": "M R A",
       "th": 16,
       "pos": 24
-     },
-     {
-      "tag": "#G8LVGRRC9",
-      "name": "SonOfEast13",
-      "th": 14,
-      "pos": 27
      },
      {
       "tag": "#GG0GQV8VG",
@@ -83854,12 +83909,6 @@
       "pos": 13
      },
      {
-      "tag": "#QQPGPL02P",
-      "name": "Feit4N-QC",
-      "th": 15,
-      "pos": 19
-     },
-     {
       "tag": "#Y22RVPUC8",
       "name": "Lemon",
       "th": 14,
@@ -83878,16 +83927,16 @@
       "pos": 26
      },
      {
+      "tag": "#G8LVGRRC9",
+      "name": "SonOfEast13",
+      "th": 14,
+      "pos": 27
+     },
+     {
       "tag": "#QPVQR2JVP",
       "name": "kepin",
       "th": 13,
       "pos": 31
-     },
-     {
-      "tag": "#Y9GGYJ8U9",
-      "name": "R-2Az",
-      "th": 13,
-      "pos": 32
      },
      {
       "tag": "#99L829P0V",
