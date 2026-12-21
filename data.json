@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T21:41:55.681053+00:00",
+ "generated": "2026-12-21T22:24:32.073236+00:00",
  "clans": {
   "#LJVCL2R2": {
    "tag": "#LJVCL2R2",
@@ -37,6 +37,21 @@
      "leagueTierIcon": "https://api-assets.clashofclans.com/leaguetiers/125/BvEu_UE53UzADvTRiU9AdyOrlvb1RqvBmMau_uX6xm0.png"
     },
     {
+     "tag": "#LYP2VCU28",
+     "name": "Mr. Shadow",
+     "role": "admin",
+     "th": 19,
+     "trophies": 14,
+     "donations": 2926,
+     "received": 3291,
+     "rank": 2,
+     "capitalContributions": 0,
+     "league": "Unranked",
+     "leagueIcon": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
+     "leagueTier": "Legend League III",
+     "leagueTierIcon": "https://api-assets.clashofclans.com/leaguetiers/125/BvEu_UE53UzADvTRiU9AdyOrlvb1RqvBmMau_uX6xm0.png"
+    },
+    {
      "tag": "#LPQV2UJ",
      "name": "Sudi Yampit 劉家揚",
      "role": "admin",
@@ -44,25 +59,10 @@
      "trophies": 11,
      "donations": 4302,
      "received": 3483,
-     "rank": 2,
+     "rank": 3,
      "capitalContributions": 0,
      "league": "Titan League I",
      "leagueIcon": "https://api-assets.clashofclans.com/leagues/72/qVCZmeYH0lS7Gaa6YoB7LrNly7bfw7fV_d4Vp2CU-gk.png",
-     "leagueTier": "Legend League III",
-     "leagueTierIcon": "https://api-assets.clashofclans.com/leaguetiers/125/BvEu_UE53UzADvTRiU9AdyOrlvb1RqvBmMau_uX6xm0.png"
-    },
-    {
-     "tag": "#LYP2VCU28",
-     "name": "Mr. Shadow",
-     "role": "admin",
-     "th": 19,
-     "trophies": 0,
-     "donations": 2926,
-     "received": 3291,
-     "rank": 3,
-     "capitalContributions": 0,
-     "league": "Unranked",
-     "leagueIcon": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
      "leagueTier": "Legend League III",
      "leagueTierIcon": "https://api-assets.clashofclans.com/leaguetiers/125/BvEu_UE53UzADvTRiU9AdyOrlvb1RqvBmMau_uX6xm0.png"
     },
@@ -191,7 +191,7 @@
      "name": "R-1Az",
      "role": "member",
      "th": 15,
-     "trophies": 403,
+     "trophies": 417,
      "donations": 0,
      "received": 0,
      "rank": 12,
@@ -341,8 +341,8 @@
      "name": "Shanks",
      "role": "member",
      "th": 15,
-     "trophies": 9,
-     "donations": 60,
+     "trophies": 158,
+     "donations": 62,
      "received": 106,
      "rank": 22,
      "capitalContributions": 0,
@@ -688,7 +688,7 @@
      "th": 11,
      "trophies": 0,
      "donations": 93,
-     "received": 1208,
+     "received": 1210,
      "rank": 45,
      "capitalContributions": 0,
      "league": "Unranked",
@@ -747,7 +747,7 @@
  "wars": {
   "#LJVCL2R2": {
    "state": "preparation",
-   "fetched": "2026-12-21T21:41:55.681053+00:00",
+   "fetched": "2026-12-21T22:24:32.073236+00:00",
    "size": 40,
    "perMember": 2,
    "prepStart": "20261221T113234.000Z",
@@ -3906,10 +3906,6 @@
    "changes": [
     {
      "ts": "2026-12-17T03:25:40.143190+00:00",
-     "text": "JOIN: 若昕代珊 (GR9Q2VLUP)"
-    },
-    {
-     "ts": "2026-12-17T03:25:40.143190+00:00",
      "text": "JOIN: Melan (GQCU9GYRC)"
     },
     {
@@ -5103,6 +5099,10 @@
     {
      "ts": "2026-12-21T21:41:55.681053+00:00",
      "text": "JOIN: R-1Az (8GQRCY0G0)"
+    },
+    {
+     "ts": "2026-12-21T22:24:32.073236+00:00",
+     "text": "DON: Shanks 60 -> 62 (+2)"
     }
    ],
    "warlogTried": true
@@ -82076,7 +82076,7 @@
      "wars": 4,
      "cwlStars": 0,
      "donations": 93,
-     "received": 1208,
+     "received": 1210,
      "inClan": true
     },
     "#QCYUP0Y0R": {
@@ -82504,7 +82504,7 @@
      "warAttacks": 0,
      "wars": 0,
      "cwlStars": 0,
-     "donations": 60,
+     "donations": 62,
      "received": 106,
      "inClan": true
     },
