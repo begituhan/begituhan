@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T20:16:42.459152+00:00",
+ "generated": "2026-12-21T21:00:13.820202+00:00",
  "clans": {
   "#LJVCL2R2": {
    "tag": "#LJVCL2R2",
@@ -22,6 +22,21 @@
    "badge": "https://api-assets.clashofclans.com/badges/200/CPOBwdCpXBgjvYC5Q315l4LRCIuW-qBjSIFHrLPIikQ.png",
    "memberList": [
     {
+     "tag": "#99VR88UU2",
+     "name": "M R A",
+     "role": "leader",
+     "th": 19,
+     "trophies": 24,
+     "donations": 12062,
+     "received": 5978,
+     "rank": 1,
+     "capitalContributions": 0,
+     "league": "Unranked",
+     "leagueIcon": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
+     "leagueTier": "Legend League III",
+     "leagueTierIcon": "https://api-assets.clashofclans.com/leaguetiers/125/BvEu_UE53UzADvTRiU9AdyOrlvb1RqvBmMau_uX6xm0.png"
+    },
+    {
      "tag": "#LPQV2UJ",
      "name": "Sudi Yampit 劉家揚",
      "role": "admin",
@@ -29,25 +44,10 @@
      "trophies": 11,
      "donations": 4302,
      "received": 3483,
-     "rank": 1,
+     "rank": 2,
      "capitalContributions": 0,
      "league": "Titan League I",
      "leagueIcon": "https://api-assets.clashofclans.com/leagues/72/qVCZmeYH0lS7Gaa6YoB7LrNly7bfw7fV_d4Vp2CU-gk.png",
-     "leagueTier": "Legend League III",
-     "leagueTierIcon": "https://api-assets.clashofclans.com/leaguetiers/125/BvEu_UE53UzADvTRiU9AdyOrlvb1RqvBmMau_uX6xm0.png"
-    },
-    {
-     "tag": "#99VR88UU2",
-     "name": "M R A",
-     "role": "leader",
-     "th": 19,
-     "trophies": 0,
-     "donations": 12062,
-     "received": 5978,
-     "rank": 2,
-     "capitalContributions": 0,
-     "league": "Unranked",
-     "leagueIcon": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
      "leagueTier": "Legend League III",
      "leagueTierIcon": "https://api-assets.clashofclans.com/leaguetiers/125/BvEu_UE53UzADvTRiU9AdyOrlvb1RqvBmMau_uX6xm0.png"
     },
@@ -281,7 +281,7 @@
      "name": "Bayanganmu",
      "role": "admin",
      "th": 17,
-     "trophies": 269,
+     "trophies": 349,
      "donations": 1021,
      "received": 816,
      "rank": 18,
@@ -652,13 +652,13 @@
      "leagueTierIcon": "https://api-assets.clashofclans.com/leaguetiers/125/A_ZoGbh1g8wYRWygsQ_wMgbVz8GXvvfavKwlSx8C8PQ.png"
     },
     {
-     "tag": "#R2G89P8PY",
-     "name": "Z E R O",
+     "tag": "#R2QRY2UVR",
+     "name": "IZAMLORD.354",
      "role": "admin",
-     "th": 11,
-     "trophies": 0,
-     "donations": 93,
-     "received": 1208,
+     "th": 12,
+     "trophies": 30,
+     "donations": 58,
+     "received": 470,
      "rank": 43,
      "capitalContributions": 0,
      "league": "Unranked",
@@ -667,13 +667,13 @@
      "leagueTierIcon": "https://api-assets.clashofclans.com/leaguetiers/125/XazuJHG2wjBq39KEA4g4hh1nKJQwVO0fRoVDPHvWwAY.png"
     },
     {
-     "tag": "#R2QRY2UVR",
-     "name": "IZAMLORD.354",
+     "tag": "#R2G89P8PY",
+     "name": "Z E R O",
      "role": "admin",
-     "th": 12,
+     "th": 11,
      "trophies": 0,
-     "donations": 58,
-     "received": 470,
+     "donations": 93,
+     "received": 1208,
      "rank": 44,
      "capitalContributions": 0,
      "league": "Unranked",
@@ -701,7 +701,7 @@
      "name": "IZAMLORD.23",
      "role": "admin",
      "th": 11,
-     "trophies": 0,
+     "trophies": 40,
      "donations": 0,
      "received": 595,
      "rank": 46,
@@ -732,7 +732,7 @@
  "wars": {
   "#LJVCL2R2": {
    "state": "preparation",
-   "fetched": "2026-12-21T20:16:42.459152+00:00",
+   "fetched": "2026-12-21T21:00:13.820202+00:00",
    "size": 40,
    "perMember": 2,
    "prepStart": "20261221T113234.000Z",
