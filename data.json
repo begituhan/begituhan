@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T22:24:03.932872+00:00",
+ "generated": "2026-12-22T23:02:03.160874+00:00",
  "clans": {
   "#LJVCL2R2": {
    "tag": "#LJVCL2R2",
@@ -41,8 +41,8 @@
      "name": "Sudi Yampit 劉家揚",
      "role": "admin",
      "th": 19,
-     "trophies": 53,
-     "donations": 4789,
+     "trophies": 87,
+     "donations": 4790,
      "received": 3671,
      "rank": 2,
      "capitalContributions": 0,
@@ -671,8 +671,8 @@
      "name": "DF • DOMZ 3",
      "role": "member",
      "th": 12,
-     "trophies": 0,
-     "donations": 0,
+     "trophies": 40,
+     "donations": 66,
      "received": 0,
      "rank": 44,
      "capitalContributions": 0,
@@ -703,7 +703,7 @@
      "th": 12,
      "trophies": 0,
      "donations": 93,
-     "received": 1277,
+     "received": 1344,
      "rank": 46,
      "capitalContributions": 0,
      "league": "Unranked",
@@ -777,7 +777,7 @@
  "wars": {
   "#LJVCL2R2": {
    "state": "inWar",
-   "fetched": "2026-12-22T22:24:03.932872+00:00",
+   "fetched": "2026-12-22T23:02:03.160874+00:00",
    "size": 40,
    "perMember": 2,
    "prepStart": "20261221T113234.000Z",
@@ -1286,7 +1286,7 @@
       "name": "Andy Af",
       "th": 14,
       "pos": 23,
-      "defended": 0,
+      "defended": 1,
       "attacks": [
        {
         "stars": 3,
@@ -1295,7 +1295,11 @@
         "defender": "#R0UVCL8P0"
        }
       ],
-      "best": null
+      "best": {
+       "stars": 2,
+       "pct": 97,
+       "attacker": "#822GPP2V9"
+      }
      },
      {
       "tag": "#2G9Q88CY0",
@@ -1324,7 +1328,7 @@
       "name": "M R A",
       "th": 16,
       "pos": 25,
-      "defended": 0,
+      "defended": 1,
       "attacks": [
        {
         "stars": 3,
@@ -1339,7 +1343,11 @@
         "defender": "#QU22UPPRY"
        }
       ],
-      "best": null
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#822GPP2V9"
+      }
      },
      {
       "tag": "#8JC0808UQ",
@@ -1594,9 +1602,9 @@
     "tag": "#2CYL8YRJU",
     "name": "TropangMakiling",
     "level": 11,
-    "stars": 81,
-    "pct": 69.075,
-    "attacks": 34,
+    "stars": 86,
+    "pct": 74.0,
+    "attacks": 36,
     "badge": "https://api-assets.clashofclans.com/badges/200/dj3ZfJvmf1yg0G7ZyjTi0Cw0nTdQVuP7zm3l4pkV15k.png",
     "members": [
      {
@@ -2073,7 +2081,20 @@
       "th": 14,
       "pos": 24,
       "defended": 2,
-      "attacks": [],
+      "attacks": [
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 84,
+        "defender": "#PGGUUULU2"
+       },
+       {
+        "stars": 2,
+        "pct": 97,
+        "order": 85,
+        "defender": "#2RJ98J2QP"
+       }
+      ],
       "best": {
        "stars": 3,
        "pct": 100,
@@ -4745,14 +4766,6 @@
    ],
    "changes": [
     {
-     "ts": "2026-12-18T02:16:53.979494+00:00",
-     "text": "DON: LYRAAA 1181 -> 1236 (+55)"
-    },
-    {
-     "ts": "2026-12-18T03:06:03.892199+00:00",
-     "text": "DON: Wan. 731 -> 816 (+85)"
-    },
-    {
      "ts": "2026-12-18T03:52:50.098011+00:00",
      "text": "DON: Wan. 816 -> 961 (+145)"
     },
@@ -5943,6 +5956,14 @@
     {
      "ts": "2026-12-22T22:24:03.932872+00:00",
      "text": "DON: DF • DOMZ 2 97 -> 99 (+2)"
+    },
+    {
+     "ts": "2026-12-22T23:02:03.160874+00:00",
+     "text": "DON: Sudi Yampit 劉家揚 4789 -> 4790 (+1)"
+    },
+    {
+     "ts": "2026-12-22T23:02:03.160874+00:00",
+     "text": "DON: DF • DOMZ 3 0 -> 66 (+66)"
     }
    ],
    "warlogTried": true
@@ -82860,7 +82881,7 @@
      "warAttacks": 8,
      "wars": 4,
      "cwlStars": 0,
-     "donations": 4789,
+     "donations": 4790,
      "received": 3671,
      "inClan": true
     },
@@ -83301,7 +83322,7 @@
      "wars": 4,
      "cwlStars": 0,
      "donations": 93,
-     "received": 1277,
+     "received": 1344,
      "inClan": true
     },
     "#QCYUP0Y0R": {
@@ -83718,7 +83739,7 @@
      "warAttacks": 0,
      "wars": 0,
      "cwlStars": 0,
-     "donations": 0,
+     "donations": 66,
      "received": 0,
      "inClan": true
     },
@@ -84193,7 +84214,7 @@
     "end": "20261223T103234.000Z",
     "opponent": "TropangMakiling",
     "usStars": 112,
-    "themStars": 81,
+    "themStars": 86,
     "size": 40,
     "perMember": 2,
     "zero": [
