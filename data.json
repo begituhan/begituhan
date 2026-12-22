@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T21:03:20.319130+00:00",
+ "generated": "2026-12-22T21:42:08.825980+00:00",
  "clans": {
   "#LJVCL2R2": {
    "tag": "#LJVCL2R2",
@@ -262,13 +262,13 @@
      "leagueTierIcon": "https://api-assets.clashofclans.com/leaguetiers/125/YCZ7O_3_c8eCBYvX-92qiWeLc6Md6eNJ5A8O-2vUg7I.png"
     },
     {
-     "tag": "#2JC8LL2YG",
-     "name": "Noob Baru",
-     "role": "admin",
+     "tag": "#P20YU2PCL",
+     "name": "Shogun125",
+     "role": "member",
      "th": 16,
-     "trophies": 11,
-     "donations": 1465,
-     "received": 543,
+     "trophies": 40,
+     "donations": 198,
+     "received": 259,
      "rank": 17,
      "capitalContributions": 0,
      "league": "Unranked",
@@ -277,13 +277,13 @@
      "leagueTierIcon": "https://api-assets.clashofclans.com/leaguetiers/125/1AhObOl55grQIWnGmn1J9qMWq5pmRA3aBObfYkQEjko.png"
     },
     {
-     "tag": "#P20YU2PCL",
-     "name": "Shogun125",
-     "role": "member",
+     "tag": "#2JC8LL2YG",
+     "name": "Noob Baru",
+     "role": "admin",
      "th": 16,
-     "trophies": 0,
-     "donations": 198,
-     "received": 259,
+     "trophies": 11,
+     "donations": 1465,
+     "received": 543,
      "rank": 18,
      "capitalContributions": 0,
      "league": "Unranked",
@@ -401,7 +401,7 @@
      "name": "DF • DOMZ 2",
      "role": "member",
      "th": 15,
-     "trophies": 110,
+     "trophies": 150,
      "donations": 97,
      "received": 242,
      "rank": 26,
@@ -446,7 +446,7 @@
      "name": "balon",
      "role": "admin",
      "th": 15,
-     "trophies": 15,
+     "trophies": 44,
      "donations": 124,
      "received": 0,
      "rank": 29,
@@ -777,7 +777,7 @@
  "wars": {
   "#LJVCL2R2": {
    "state": "inWar",
-   "fetched": "2026-12-22T21:03:20.319130+00:00",
+   "fetched": "2026-12-22T21:42:08.825980+00:00",
    "size": 40,
    "perMember": 2,
    "prepStart": "20261221T113234.000Z",
@@ -789,7 +789,7 @@
     "level": 18,
     "stars": 101,
     "pct": 84.9,
-    "attacks": 43,
+    "attacks": 45,
     "badge": "https://api-assets.clashofclans.com/badges/200/CPOBwdCpXBgjvYC5Q315l4LRCIuW-qBjSIFHrLPIikQ.png",
     "members": [
      {
@@ -983,7 +983,7 @@
       "name": "iDraxo",
       "th": 17,
       "pos": 9,
-      "defended": 1,
+      "defended": 2,
       "attacks": [
        {
         "stars": 3,
@@ -999,9 +999,9 @@
        }
       ],
       "best": {
-       "stars": 2,
-       "pct": 79,
-       "attacker": "#QUQ90RVQV"
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#QU22UPPRY"
       }
      },
      {
@@ -1071,7 +1071,20 @@
       "th": 16,
       "pos": 14,
       "defended": 2,
-      "attacks": [],
+      "attacks": [
+       {
+        "stars": 2,
+        "pct": 73,
+        "order": 77,
+        "defender": "#8RY908UQ"
+       },
+       {
+        "stars": 2,
+        "pct": 89,
+        "order": 78,
+        "defender": "#2LR0CPGLG"
+       }
+      ],
       "best": {
        "stars": 3,
        "pct": 100,
@@ -1556,9 +1569,9 @@
     "tag": "#2CYL8YRJU",
     "name": "TropangMakiling",
     "level": 11,
-    "stars": 80,
-    "pct": 68.55,
-    "attacks": 33,
+    "stars": 81,
+    "pct": 69.075,
+    "attacks": 34,
     "badge": "https://api-assets.clashofclans.com/badges/200/dj3ZfJvmf1yg0G7ZyjTi0Cw0nTdQVuP7zm3l4pkV15k.png",
     "members": [
      {
@@ -1566,7 +1579,7 @@
       "name": "✴️ONEP✴️",
       "th": 19,
       "pos": 1,
-      "defended": 1,
+      "defended": 2,
       "attacks": [],
       "best": {
        "stars": 3,
@@ -1631,7 +1644,7 @@
       "name": "7 E V E N",
       "th": 19,
       "pos": 4,
-      "defended": 1,
+      "defended": 2,
       "attacks": [
        {
         "stars": 3,
@@ -1794,6 +1807,12 @@
         "pct": 45,
         "order": 19,
         "defender": "#2JC8LL2YG"
+       },
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 79,
+        "defender": "#GQGY8RUC8"
        }
       ],
       "best": {
@@ -82566,8 +82585,8 @@
        "tag": "#P20YU2PCL",
        "name": "Shogun125",
        "th": 16,
-       "stars": 0,
-       "attacks": 0
+       "stars": 4,
+       "attacks": 2
       },
       {
        "tag": "#LYGGQQ2G2",
@@ -84117,7 +84136,7 @@
     "end": "20261223T103234.000Z",
     "opponent": "TropangMakiling",
     "usStars": 101,
-    "themStars": 80,
+    "themStars": 81,
     "size": 40,
     "perMember": 2,
     "zero": [
@@ -84138,12 +84157,6 @@
       "name": "Noob Baru",
       "th": 16,
       "pos": 12
-     },
-     {
-      "tag": "#P20YU2PCL",
-      "name": "Shogun125",
-      "th": 16,
-      "pos": 14
      },
      {
       "tag": "#LYGGQQ2G2",
