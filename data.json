@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T05:13:59.848823+00:00",
+ "generated": "2026-12-22T06:05:08.506505+00:00",
  "clans": {
   "#LJVCL2R2": {
    "tag": "#LJVCL2R2",
@@ -26,8 +26,8 @@
      "name": "Mr. Shadow",
      "role": "admin",
      "th": 19,
-     "trophies": 54,
-     "donations": 2926,
+     "trophies": 94,
+     "donations": 3101,
      "received": 3291,
      "rank": 1,
      "capitalContributions": 0,
@@ -42,7 +42,7 @@
      "role": "leader",
      "th": 19,
      "trophies": 24,
-     "donations": 12149,
+     "donations": 12232,
      "received": 5978,
      "rank": 2,
      "capitalContributions": 0,
@@ -87,7 +87,7 @@
      "role": "admin",
      "th": 18,
      "trophies": 39,
-     "donations": 2514,
+     "donations": 2517,
      "received": 1604,
      "rank": 5,
      "capitalContributions": 0,
@@ -102,8 +102,8 @@
      "role": "admin",
      "th": 19,
      "trophies": 0,
-     "donations": 2667,
-     "received": 3363,
+     "donations": 2723,
+     "received": 3457,
      "rank": 6,
      "capitalContributions": 0,
      "league": "Titan League I",
@@ -116,9 +116,9 @@
      "name": "LYRAAA",
      "role": "admin",
      "th": 17,
-     "trophies": 230,
+     "trophies": 390,
      "donations": 235,
-     "received": 1324,
+     "received": 1641,
      "rank": 7,
      "capitalContributions": 0,
      "league": "Unranked",
@@ -327,7 +327,7 @@
      "role": "admin",
      "th": 17,
      "trophies": 0,
-     "donations": 2639,
+     "donations": 2733,
      "received": 1314,
      "rank": 21,
      "capitalContributions": 0,
@@ -716,7 +716,7 @@
      "name": "IZAMLORD.23",
      "role": "admin",
      "th": 11,
-     "trophies": 40,
+     "trophies": 246,
      "donations": 0,
      "received": 595,
      "rank": 47,
@@ -747,7 +747,7 @@
  "wars": {
   "#LJVCL2R2": {
    "state": "preparation",
-   "fetched": "2026-12-22T05:13:59.848823+00:00",
+   "fetched": "2026-12-22T06:05:08.506505+00:00",
    "size": 40,
    "perMember": 2,
    "prepStart": "20261221T113234.000Z",
@@ -3905,26 +3905,6 @@
    ],
    "changes": [
     {
-     "ts": "2026-12-17T04:14:36.746760+00:00",
-     "text": "LEFT: 志学雨嫣 (GGPGCQGPY)"
-    },
-    {
-     "ts": "2026-12-17T04:14:36.746760+00:00",
-     "text": "LEFT: 安顺妤熙 (GQPY920JP)"
-    },
-    {
-     "ts": "2026-12-17T05:03:36.672674+00:00",
-     "text": "DON: Lemon 4429 -> 4553 (+124)"
-    },
-    {
-     "ts": "2026-12-17T05:03:36.672674+00:00",
-     "text": "JOIN: 彦成诗蕊 (GGRUR8GPP)"
-    },
-    {
-     "ts": "2026-12-17T05:47:46.930723+00:00",
-     "text": "DON: Lemon 4553 -> 4625 (+72)"
-    },
-    {
      "ts": "2026-12-17T05:47:46.930723+00:00",
      "text": "LEFT: MR ABEY (8U2JCRQCR)"
     },
@@ -5103,6 +5083,26 @@
     {
      "ts": "2026-12-22T05:13:59.848823+00:00",
      "text": "DON: IZAMLORD 524 -> 527 (+3)"
+    },
+    {
+     "ts": "2026-12-22T06:05:08.506505+00:00",
+     "text": "DON: Mr. Shadow 2926 -> 3101 (+175)"
+    },
+    {
+     "ts": "2026-12-22T06:05:08.506505+00:00",
+     "text": "DON: M R A 12149 -> 12232 (+83)"
+    },
+    {
+     "ts": "2026-12-22T06:05:08.506505+00:00",
+     "text": "DON: 天堂YMIR 2514 -> 2517 (+3)"
+    },
+    {
+     "ts": "2026-12-22T06:05:08.506505+00:00",
+     "text": "DON: Crownoside 2667 -> 2723 (+56)"
+    },
+    {
+     "ts": "2026-12-22T06:05:08.506505+00:00",
+     "text": "DON: CrownDisini 2639 -> 2733 (+94)"
     }
    ],
    "warlogTried": true
@@ -81613,7 +81613,7 @@
      "warAttacks": 8,
      "wars": 4,
      "cwlStars": 0,
-     "donations": 2926,
+     "donations": 3101,
      "received": 3291,
      "inClan": true
     },
@@ -81624,7 +81624,7 @@
      "warAttacks": 8,
      "wars": 4,
      "cwlStars": 0,
-     "donations": 12149,
+     "donations": 12232,
      "received": 5978,
      "inClan": true
     },
@@ -81657,8 +81657,8 @@
      "warAttacks": 8,
      "wars": 4,
      "cwlStars": 0,
-     "donations": 2667,
-     "received": 3363,
+     "donations": 2723,
+     "received": 3457,
      "inClan": true
     },
     "#L0PYL0VCL": {
@@ -81679,7 +81679,7 @@
      "warAttacks": 6,
      "wars": 3,
      "cwlStars": 0,
-     "donations": 2514,
+     "donations": 2517,
      "received": 1604,
      "inClan": true
     },
@@ -81702,7 +81702,7 @@
      "wars": 4,
      "cwlStars": 0,
      "donations": 235,
-     "received": 1324,
+     "received": 1641,
      "inClan": true
     },
     "#GQGY8RUC8": {
@@ -81811,7 +81811,7 @@
      "warAttacks": 8,
      "wars": 4,
      "cwlStars": 0,
-     "donations": 2639,
+     "donations": 2733,
      "received": 1314,
      "inClan": true
     },
