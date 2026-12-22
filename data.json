@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T17:46:19.740751+00:00",
+ "generated": "2026-12-22T18:25:52.864839+00:00",
  "clans": {
   "#LJVCL2R2": {
    "tag": "#LJVCL2R2",
@@ -193,7 +193,7 @@
      "th": 15,
      "trophies": 425,
      "donations": 250,
-     "received": 160,
+     "received": 208,
      "rank": 12,
      "capitalContributions": 0,
      "league": "Unranked",
@@ -206,8 +206,8 @@
      "name": "GRIM REAPER--",
      "role": "admin",
      "th": 16,
-     "trophies": 73,
-     "donations": 989,
+     "trophies": 90,
+     "donations": 1037,
      "received": 1712,
      "rank": 13,
      "capitalContributions": 0,
@@ -777,7 +777,7 @@
  "wars": {
   "#LJVCL2R2": {
    "state": "inWar",
-   "fetched": "2026-12-22T17:46:19.740751+00:00",
+   "fetched": "2026-12-22T18:25:52.864839+00:00",
    "size": 40,
    "perMember": 2,
    "prepStart": "20261221T113234.000Z",
@@ -4686,10 +4686,6 @@
    "changes": [
     {
      "ts": "2026-12-18T00:19:21.223001+00:00",
-     "text": "DON: Wan. 686 -> 731 (+45)"
-    },
-    {
-     "ts": "2026-12-18T00:19:21.223001+00:00",
      "text": "DON: R-1Az 281 -> 345 (+64)"
     },
     {
@@ -5883,6 +5879,10 @@
     {
      "ts": "2026-12-22T17:46:19.740751+00:00",
      "text": "DON: R-1Az 173 -> 250 (+77)"
+    },
+    {
+     "ts": "2026-12-22T18:25:52.864839+00:00",
+     "text": "DON: GRIM REAPER-- 989 -> 1037 (+48)"
     }
    ],
    "warlogTried": true
@@ -82862,7 +82862,7 @@
      "warAttacks": 7,
      "wars": 4,
      "cwlStars": 0,
-     "donations": 989,
+     "donations": 1037,
      "received": 1712,
      "inClan": true
     },
@@ -82885,7 +82885,7 @@
      "wars": 4,
      "cwlStars": 0,
      "donations": 250,
-     "received": 160,
+     "received": 208,
      "inClan": true
     },
     "#P20YU2PCL": {
