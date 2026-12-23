@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T23:40:08.177473+00:00",
+ "generated": "2026-12-23T00:15:53.801333+00:00",
  "clans": {
   "#LJVCL2R2": {
    "tag": "#LJVCL2R2",
@@ -777,7 +777,7 @@
  "wars": {
   "#LJVCL2R2": {
    "state": "inWar",
-   "fetched": "2026-12-22T23:40:08.177473+00:00",
+   "fetched": "2026-12-23T00:15:53.801333+00:00",
    "size": 40,
    "perMember": 2,
    "prepStart": "20261221T113234.000Z",
@@ -787,9 +787,9 @@
     "tag": "#LJVCL2R2",
     "name": "BIG COMBAT",
     "level": 18,
-    "stars": 114,
-    "pct": 95.0,
-    "attacks": 51,
+    "stars": 117,
+    "pct": 97.5,
+    "attacks": 52,
     "badge": "https://api-assets.clashofclans.com/badges/200/CPOBwdCpXBgjvYC5Q315l4LRCIuW-qBjSIFHrLPIikQ.png",
     "members": [
      {
@@ -797,7 +797,7 @@
       "name": "Mr. Shadow",
       "th": 19,
       "pos": 1,
-      "defended": 1,
+      "defended": 2,
       "attacks": [
        {
         "stars": 3,
@@ -850,6 +850,12 @@
         "pct": 89,
         "order": 35,
         "defender": "#Y0JUCYYPR"
+       },
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 102,
+        "defender": "#RP988CUJP"
        }
       ],
       "best": {
@@ -1013,7 +1019,7 @@
       "name": "Bayanganmu",
       "th": 17,
       "pos": 10,
-      "defended": 0,
+      "defended": 2,
       "attacks": [
        {
         "stars": 3,
@@ -1028,7 +1034,11 @@
         "defender": "#R2YR298VQ"
        }
       ],
-      "best": null
+      "best": {
+       "stars": 2,
+       "pct": 65,
+       "attacker": "#GJ0CUJVUY"
+      }
      },
      {
       "tag": "#LJLPV89UJ",
@@ -1375,16 +1385,20 @@
       "name": "balon",
       "th": 15,
       "pos": 26,
-      "defended": 0,
+      "defended": 1,
       "attacks": [],
-      "best": null
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#R28JPJQRQ"
+      }
      },
      {
       "tag": "#QR9VQ0P88",
       "name": "L O T U S",
       "th": 15,
       "pos": 27,
-      "defended": 0,
+      "defended": 1,
       "attacks": [
        {
         "stars": 3,
@@ -1399,7 +1413,11 @@
         "defender": "#GYGYPYRUJ"
        }
       ],
-      "best": null
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#GJ0CUJVUY"
+      }
      },
      {
       "tag": "#8PUP0Q0JU",
@@ -1466,12 +1484,12 @@
       "name": "Setya",
       "th": 13,
       "pos": 32,
-      "defended": 1,
+      "defended": 3,
       "attacks": [],
       "best": {
-       "stars": 2,
-       "pct": 99,
-       "attacker": "#R2YR298VQ"
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#R28JPJQRQ"
       }
      },
      {
@@ -1512,16 +1530,20 @@
       "name": "miquella",
       "th": 13,
       "pos": 35,
-      "defended": 0,
+      "defended": 1,
       "attacks": [],
-      "best": null
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#R88UG8G89"
+      }
      },
      {
       "tag": "#QL9R98L9G",
       "name": "DF • DOMZ 3",
       "th": 12,
       "pos": 36,
-      "defended": 0,
+      "defended": 1,
       "attacks": [
        {
         "stars": 3,
@@ -1536,7 +1558,11 @@
         "defender": "#R2YR298VQ"
        }
       ],
-      "best": null
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#R88UG8G89"
+      }
      },
      {
       "tag": "#QCYUP0Y0R",
@@ -1623,9 +1649,9 @@
     "tag": "#2CYL8YRJU",
     "name": "TropangMakiling",
     "level": 11,
-    "stars": 95,
-    "pct": 79.975,
-    "attacks": 43,
+    "stars": 110,
+    "pct": 91.625,
+    "attacks": 52,
     "badge": "https://api-assets.clashofclans.com/badges/200/dj3ZfJvmf1yg0G7ZyjTi0Cw0nTdQVuP7zm3l4pkV15k.png",
     "members": [
      {
@@ -1940,7 +1966,20 @@
       "th": 16,
       "pos": 15,
       "defended": 1,
-      "attacks": [],
+      "attacks": [
+       {
+        "stars": 1,
+        "pct": 83,
+        "order": 100,
+        "defender": "#GG0P929GL"
+       },
+       {
+        "stars": 2,
+        "pct": 63,
+        "order": 101,
+        "defender": "#LYP2VCU28"
+       }
+      ],
       "best": {
        "stars": 3,
        "pct": 100,
@@ -2005,7 +2044,20 @@
       "th": 15,
       "pos": 18,
       "defended": 1,
-      "attacks": [],
+      "attacks": [
+       {
+        "stars": 2,
+        "pct": 65,
+        "order": 98,
+        "defender": "#GG0P929GL"
+       },
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 99,
+        "defender": "#QR9VQ0P88"
+       }
+      ],
       "best": {
        "stars": 3,
        "pct": 100,
@@ -2174,7 +2226,20 @@
       "th": 14,
       "pos": 25,
       "defended": 1,
-      "attacks": [],
+      "attacks": [
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 96,
+        "defender": "#8JC0808UQ"
+       },
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 97,
+        "defender": "#GUPV8JJ02"
+       }
+      ],
       "best": {
        "stars": 3,
        "pct": 100,
@@ -2245,6 +2310,12 @@
         "pct": 100,
         "order": 16,
         "defender": "#QPVQR2JVP"
+       },
+       {
+        "stars": 2,
+        "pct": 85,
+        "order": 95,
+        "defender": "#GUPV8JJ02"
        }
       ],
       "best": {
@@ -2292,7 +2363,20 @@
       "th": 13,
       "pos": 33,
       "defended": 0,
-      "attacks": [],
+      "attacks": [
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 103,
+        "defender": "#R2C9CQ2V0"
+       },
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 104,
+        "defender": "#QL9R98L9G"
+       }
+      ],
       "best": null
      },
      {
@@ -2326,9 +2410,13 @@
       "name": "Anthony",
       "th": 13,
       "pos": 35,
-      "defended": 0,
+      "defended": 1,
       "attacks": [],
-      "best": null
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#L0PYL0VCL"
+      }
      },
      {
       "tag": "#GLCUG9982",
@@ -82669,8 +82757,8 @@
        "tag": "#L0PYL0VCL",
        "name": "Wan.",
        "th": 19,
-       "stars": 2,
-       "attacks": 1
+       "stars": 5,
+       "attacks": 2
       },
       {
        "tag": "#LPQV2UJ",
@@ -84296,8 +84384,8 @@
     "kind": "war",
     "end": "20261223T103234.000Z",
     "opponent": "TropangMakiling",
-    "usStars": 114,
-    "themStars": 95,
+    "usStars": 117,
+    "themStars": 110,
     "size": 40,
     "perMember": 2,
     "zero": [
@@ -84362,12 +84450,6 @@
       "name": "Mr. Shadow",
       "th": 19,
       "pos": 1
-     },
-     {
-      "tag": "#L0PYL0VCL",
-      "name": "Wan.",
-      "th": 19,
-      "pos": 3
      },
      {
       "tag": "#Q90RPUQV9",
