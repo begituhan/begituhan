@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T14:11:43.403588+00:00",
+ "generated": "2026-12-23T15:06:21.693368+00:00",
  "clans": {
   "#LJVCL2R2": {
    "tag": "#LJVCL2R2",
@@ -43,7 +43,7 @@
      "th": 19,
      "trophies": 144,
      "donations": 4816,
-     "received": 3767,
+     "received": 3857,
      "rank": 2,
      "capitalContributions": 0,
      "league": "Titan League I",
@@ -71,8 +71,8 @@
      "name": "Trouble_Maker",
      "role": "member",
      "th": 19,
-     "trophies": 731,
-     "donations": 290,
+     "trophies": 746,
+     "donations": 291,
      "received": 0,
      "rank": 4,
      "capitalContributions": 0,
@@ -133,7 +133,7 @@
      "th": 17,
      "trophies": 643,
      "donations": 797,
-     "received": 2423,
+     "received": 2424,
      "rank": 8,
      "capitalContributions": 0,
      "league": "Unranked",
@@ -237,7 +237,7 @@
      "role": "admin",
      "th": 19,
      "trophies": 0,
-     "donations": 424,
+     "donations": 514,
      "received": 458,
      "rank": 15,
      "capitalContributions": 0,
@@ -457,13 +457,13 @@
      "leagueTierIcon": "https://api-assets.clashofclans.com/leaguetiers/125/uizNRh8glQZuAbLdCa-EQSf3oJnge3nqoXHjtQ6O8pw.png"
     },
     {
-     "tag": "#2RJ98J2QP",
-     "name": "Andy Af",
-     "role": "admin",
+     "tag": "#8PUP0Q0JU",
+     "name": "Mrc",
+     "role": "member",
      "th": 14,
-     "trophies": 170,
-     "donations": 1674,
-     "received": 1881,
+     "trophies": 198,
+     "donations": 314,
+     "received": 282,
      "rank": 30,
      "capitalContributions": 0,
      "league": "Unranked",
@@ -472,13 +472,13 @@
      "leagueTierIcon": "https://api-assets.clashofclans.com/leaguetiers/125/yS8XBv_a_SNtCpcofsWMFaojRNwO504Py7HyDCBCjYU.png"
     },
     {
-     "tag": "#8PUP0Q0JU",
-     "name": "Mrc",
-     "role": "member",
+     "tag": "#2RJ98J2QP",
+     "name": "Andy Af",
+     "role": "admin",
      "th": 14,
-     "trophies": 95,
-     "donations": 314,
-     "received": 235,
+     "trophies": 170,
+     "donations": 1674,
+     "received": 1881,
      "rank": 31,
      "capitalContributions": 0,
      "league": "Unranked",
@@ -612,7 +612,7 @@
      "role": "coLeader",
      "th": 13,
      "trophies": 259,
-     "donations": 534,
+     "donations": 581,
      "received": 2395,
      "rank": 40,
      "capitalContributions": 0,
@@ -762,7 +762,7 @@
  "wars": {
   "#LJVCL2R2": {
    "state": "preparation",
-   "fetched": "2026-12-23T14:11:43.403588+00:00",
+   "fetched": "2026-12-23T15:06:21.693368+00:00",
    "size": 35,
    "perMember": 2,
    "prepStart": "20261223T115115.000Z",
@@ -3831,18 +3831,6 @@
    "changes": [
     {
      "ts": "2026-12-18T11:22:04.590146+00:00",
-     "text": "ROLE: Dandi DND member -> admin"
-    },
-    {
-     "ts": "2026-12-18T11:22:04.590146+00:00",
-     "text": "ROLE: AZKA BM member -> admin"
-    },
-    {
-     "ts": "2026-12-18T11:22:04.590146+00:00",
-     "text": "ROLE: Yandex member -> admin"
-    },
-    {
-     "ts": "2026-12-18T11:22:04.590146+00:00",
      "text": "ROLE: IZAMLORD.354 member -> admin"
     },
     {
@@ -5028,6 +5016,18 @@
     {
      "ts": "2026-12-23T14:11:43.403588+00:00",
      "text": "DON: Trouble_Maker 288 -> 290 (+2)"
+    },
+    {
+     "ts": "2026-12-23T15:06:21.693368+00:00",
+     "text": "DON: Trouble_Maker 290 -> 291 (+1)"
+    },
+    {
+     "ts": "2026-12-23T15:06:21.693368+00:00",
+     "text": "DON: Azkar Bakugan™ 424 -> 514 (+90)"
+    },
+    {
+     "ts": "2026-12-23T15:06:21.693368+00:00",
+     "text": "DON: IZAMLORD 534 -> 581 (+47)"
     }
    ],
    "warlogTried": true
@@ -81802,7 +81802,7 @@
      "wars": 5,
      "cwlStars": 0,
      "donations": 4816,
-     "received": 3767,
+     "received": 3857,
      "inClan": true
     },
     "#9UCPCYGR2": {
@@ -81868,7 +81868,7 @@
      "wars": 5,
      "cwlStars": 0,
      "donations": 797,
-     "received": 2423,
+     "received": 2424,
      "inClan": true
     },
     "#GQGY8RUC8": {
@@ -82055,7 +82055,7 @@
      "wars": 4,
      "cwlStars": 0,
      "donations": 314,
-     "received": 235,
+     "received": 282,
      "inClan": true
     },
     "#Y22RVPUC8": {
@@ -82186,7 +82186,7 @@
      "warAttacks": 8,
      "wars": 5,
      "cwlStars": 0,
-     "donations": 534,
+     "donations": 581,
      "received": 2395,
      "inClan": true
     },
@@ -82307,7 +82307,7 @@
      "warAttacks": 0,
      "wars": 0,
      "cwlStars": 0,
-     "donations": 424,
+     "donations": 514,
      "received": 458,
      "inClan": true
     },
@@ -82736,7 +82736,7 @@
      "warAttacks": 0,
      "wars": 0,
      "cwlStars": 0,
-     "donations": 290,
+     "donations": 291,
      "received": 0,
      "inClan": true
     }
