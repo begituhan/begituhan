@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T01:30:16.104608+00:00",
+ "generated": "2026-12-23T02:24:03.920872+00:00",
  "clans": {
   "#LJVCL2R2": {
    "tag": "#LJVCL2R2",
@@ -192,7 +192,7 @@
      "role": "member",
      "th": 15,
      "trophies": 465,
-     "donations": 404,
+     "donations": 530,
      "received": 208,
      "rank": 12,
      "capitalContributions": 0,
@@ -343,7 +343,7 @@
      "th": 17,
      "trophies": 0,
      "donations": 53,
-     "received": 294,
+     "received": 420,
      "rank": 22,
      "capitalContributions": 0,
      "league": "Unranked",
@@ -777,7 +777,7 @@
  "wars": {
   "#LJVCL2R2": {
    "state": "inWar",
-   "fetched": "2026-12-23T01:30:16.104608+00:00",
+   "fetched": "2026-12-23T02:24:03.920872+00:00",
    "size": 40,
    "perMember": 2,
    "prepStart": "20261221T113234.000Z",
@@ -789,7 +789,7 @@
     "level": 18,
     "stars": 117,
     "pct": 97.5,
-    "attacks": 54,
+    "attacks": 55,
     "badge": "https://api-assets.clashofclans.com/badges/200/CPOBwdCpXBgjvYC5Q315l4LRCIuW-qBjSIFHrLPIikQ.png",
     "members": [
      {
@@ -797,7 +797,7 @@
       "name": "Mr. Shadow",
       "th": 19,
       "pos": 1,
-      "defended": 2,
+      "defended": 3,
       "attacks": [
        {
         "stars": 3,
@@ -817,7 +817,7 @@
       "name": "Crownoside",
       "th": 19,
       "pos": 2,
-      "defended": 2,
+      "defended": 3,
       "attacks": [
        {
         "stars": 2,
@@ -1019,7 +1019,7 @@
       "name": "Bayanganmu",
       "th": 17,
       "pos": 10,
-      "defended": 2,
+      "defended": 3,
       "attacks": [
        {
         "stars": 3,
@@ -1035,9 +1035,9 @@
        }
       ],
       "best": {
-       "stars": 2,
-       "pct": 65,
-       "attacker": "#GJ0CUJVUY"
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#QJQ0YLQGJ"
       }
      },
      {
@@ -1424,7 +1424,7 @@
       "name": "Mrc",
       "th": 14,
       "pos": 28,
-      "defended": 0,
+      "defended": 1,
       "attacks": [
        {
         "stars": 1,
@@ -1433,14 +1433,18 @@
         "defender": "#8RY908UQ"
        }
       ],
-      "best": null
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#QJQ0YLQGJ"
+      }
      },
      {
       "tag": "#GCPUPGP8G",
       "name": "Sudi Yampit 第二",
       "th": 15,
       "pos": 29,
-      "defended": 0,
+      "defended": 1,
       "attacks": [
        {
         "stars": 3,
@@ -1455,7 +1459,11 @@
         "defender": "#GRLCVUR2P"
        }
       ],
-      "best": null
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#GVYQCP9JQ"
+      }
      },
      {
       "tag": "#QPVQR2JVP",
@@ -1482,16 +1490,26 @@
       "name": "R-2Az",
       "th": 13,
       "pos": 31,
-      "defended": 0,
+      "defended": 1,
       "attacks": [
        {
         "stars": 1,
         "pct": 5,
         "order": 106,
         "defender": "#8RY908UQ"
+       },
+       {
+        "stars": 1,
+        "pct": 16,
+        "order": 111,
+        "defender": "#GVYQCP9JQ"
        }
       ],
-      "best": null
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#RP988CUJP"
+      }
      },
      {
       "tag": "#GUPV8JJ02",
@@ -1663,9 +1681,9 @@
     "tag": "#2CYL8YRJU",
     "name": "TropangMakiling",
     "level": 11,
-    "stars": 110,
-    "pct": 91.625,
-    "attacks": 52,
+    "stars": 120,
+    "pct": 100.0,
+    "attacks": 58,
     "badge": "https://api-assets.clashofclans.com/badges/200/dj3ZfJvmf1yg0G7ZyjTi0Cw0nTdQVuP7zm3l4pkV15k.png",
     "members": [
      {
@@ -1863,7 +1881,20 @@
       "th": 16,
       "pos": 9,
       "defended": 1,
-      "attacks": [],
+      "attacks": [
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 107,
+        "defender": "#GG0P929GL"
+       },
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 112,
+        "defender": "#8PUP0Q0JU"
+       }
+      ],
       "best": {
        "stars": 3,
        "pct": 100,
@@ -1875,8 +1906,15 @@
       "name": "Johnep",
       "th": 16,
       "pos": 10,
-      "defended": 1,
-      "attacks": [],
+      "defended": 2,
+      "attacks": [
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 113,
+        "defender": "#GCPUPGP8G"
+       }
+      ],
       "best": {
        "stars": 3,
        "pct": 100,
@@ -2344,7 +2382,20 @@
       "th": 13,
       "pos": 31,
       "defended": 1,
-      "attacks": [],
+      "attacks": [
+       {
+        "stars": 1,
+        "pct": 11,
+        "order": 109,
+        "defender": "#LYP2VCU28"
+       },
+       {
+        "stars": 1,
+        "pct": 7,
+        "order": 110,
+        "defender": "#G9U8GCGYG"
+       }
+      ],
       "best": {
        "stars": 3,
        "pct": 100,
@@ -2425,7 +2476,14 @@
       "th": 13,
       "pos": 35,
       "defended": 1,
-      "attacks": [],
+      "attacks": [
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 108,
+        "defender": "#Y9GGYJ8U9"
+       }
+      ],
       "best": {
        "stars": 3,
        "pct": 100,
@@ -4935,10 +4993,6 @@
    ],
    "changes": [
     {
-     "ts": "2026-12-18T04:39:31.008345+00:00",
-     "text": "DON: Wan. 961 -> 1207 (+246)"
-    },
-    {
      "ts": "2026-12-18T05:24:30.401451+00:00",
      "text": "DON: 天堂YMIR 1996 -> 1999 (+3)"
     },
@@ -6133,6 +6187,10 @@
     {
      "ts": "2026-12-23T01:30:16.104608+00:00",
      "text": "DON: R-1Az 250 -> 404 (+154)"
+    },
+    {
+     "ts": "2026-12-23T02:24:03.920872+00:00",
+     "text": "DON: R-1Az 404 -> 530 (+126)"
     }
    ],
    "warlogTried": true
@@ -82983,8 +83041,8 @@
        "tag": "#Y9GGYJ8U9",
        "name": "R-2Az",
        "th": 13,
-       "stars": 1,
-       "attacks": 1
+       "stars": 2,
+       "attacks": 2
       },
       {
        "tag": "#GUPV8JJ02",
@@ -83214,7 +83272,7 @@
      "warAttacks": 8,
      "wars": 4,
      "cwlStars": 0,
-     "donations": 404,
+     "donations": 530,
      "received": 208,
      "inClan": true
     },
@@ -84007,7 +84065,7 @@
      "wars": 0,
      "cwlStars": 0,
      "donations": 53,
-     "received": 294,
+     "received": 420,
      "inClan": true
     }
    }
@@ -84415,7 +84473,7 @@
     "end": "20261223T103234.000Z",
     "opponent": "TropangMakiling",
     "usStars": 117,
-    "themStars": 110,
+    "themStars": 120,
     "size": 40,
     "perMember": 2,
     "zero": [
@@ -84510,12 +84568,6 @@
       "name": "kepin",
       "th": 13,
       "pos": 30
-     },
-     {
-      "tag": "#Y9GGYJ8U9",
-      "name": "R-2Az",
-      "th": 13,
-      "pos": 31
      },
      {
       "tag": "#R8RGYVYG9",
