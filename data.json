@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T15:54:49.029596+00:00",
+ "generated": "2026-12-23T16:42:49.848490+00:00",
  "clans": {
   "#LJVCL2R2": {
    "tag": "#LJVCL2R2",
@@ -462,7 +462,7 @@
      "role": "member",
      "th": 14,
      "trophies": 198,
-     "donations": 314,
+     "donations": 381,
      "received": 282,
      "rank": 30,
      "capitalContributions": 0,
@@ -673,7 +673,7 @@
      "th": 12,
      "trophies": 140,
      "donations": 93,
-     "received": 1344,
+     "received": 1411,
      "rank": 44,
      "capitalContributions": 0,
      "league": "Unranked",
@@ -762,7 +762,7 @@
  "wars": {
   "#LJVCL2R2": {
    "state": "preparation",
-   "fetched": "2026-12-23T15:54:49.029596+00:00",
+   "fetched": "2026-12-23T16:42:49.848490+00:00",
    "size": 35,
    "perMember": 2,
    "prepStart": "20261223T115115.000Z",
@@ -3831,10 +3831,6 @@
    "changes": [
     {
      "ts": "2026-12-18T11:22:04.590146+00:00",
-     "text": "ROLE: IZAMLORD.354 member -> admin"
-    },
-    {
-     "ts": "2026-12-18T11:22:04.590146+00:00",
      "text": "ROLE: NO PERMATUR COK member -> admin"
     },
     {
@@ -5028,6 +5024,10 @@
     {
      "ts": "2026-12-23T15:06:21.693368+00:00",
      "text": "DON: IZAMLORD 534 -> 581 (+47)"
+    },
+    {
+     "ts": "2026-12-23T16:42:49.848490+00:00",
+     "text": "DON: Mrc 314 -> 381 (+67)"
     }
    ],
    "warlogTried": true
@@ -82062,7 +82062,7 @@
      "warAttacks": 6,
      "wars": 4,
      "cwlStars": 0,
-     "donations": 314,
+     "donations": 381,
      "received": 282,
      "inClan": true
     },
@@ -82250,7 +82250,7 @@
      "wars": 5,
      "cwlStars": 0,
      "donations": 93,
-     "received": 1344,
+     "received": 1411,
      "inClan": true
     },
     "#QCYUP0Y0R": {
