@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T08:06:50.659686+00:00",
+ "generated": "2026-12-23T08:57:46.246931+00:00",
  "clans": {
   "#LJVCL2R2": {
    "tag": "#LJVCL2R2",
@@ -476,7 +476,7 @@
      "name": "Andy Af",
      "role": "admin",
      "th": 14,
-     "trophies": 125,
+     "trophies": 149,
      "donations": 1674,
      "received": 1881,
      "rank": 31,
@@ -596,9 +596,9 @@
      "name": "miquella",
      "role": "coLeader",
      "th": 13,
-     "trophies": 80,
+     "trophies": 120,
      "donations": 675,
-     "received": 2164,
+     "received": 2165,
      "rank": 39,
      "capitalContributions": 0,
      "league": "Unranked",
@@ -627,7 +627,7 @@
      "role": "coLeader",
      "th": 13,
      "trophies": 259,
-     "donations": 533,
+     "donations": 534,
      "received": 2308,
      "rank": 41,
      "capitalContributions": 0,
@@ -777,7 +777,7 @@
  "wars": {
   "#LJVCL2R2": {
    "state": "inWar",
-   "fetched": "2026-12-23T08:06:50.659686+00:00",
+   "fetched": "2026-12-23T08:57:46.246931+00:00",
    "size": 40,
    "perMember": 2,
    "prepStart": "20261221T113234.000Z",
@@ -789,7 +789,7 @@
     "level": 18,
     "stars": 120,
     "pct": 100.0,
-    "attacks": 65,
+    "attacks": 66,
     "badge": "https://api-assets.clashofclans.com/badges/200/CPOBwdCpXBgjvYC5Q315l4LRCIuW-qBjSIFHrLPIikQ.png",
     "members": [
      {
@@ -1619,6 +1619,12 @@
         "pct": 100,
         "order": 114,
         "defender": "#R88UG8G89"
+       },
+       {
+        "stars": 2,
+        "pct": 91,
+        "order": 134,
+        "defender": "#R28JPJQRQ"
        }
       ],
       "best": {
@@ -2353,7 +2359,7 @@
       "name": "Jonel",
       "th": 14,
       "pos": 25,
-      "defended": 1,
+      "defended": 2,
       "attacks": [
        {
         "stars": 3,
@@ -5125,10 +5131,6 @@
    "changes": [
     {
      "ts": "2026-12-18T10:43:36.329879+00:00",
-     "text": "DON: kepin 146 -> 154 (+8)"
-    },
-    {
-     "ts": "2026-12-18T10:43:36.329879+00:00",
      "text": "JOIN: criwiel (LCJUCQUVG)"
     },
     {
@@ -6322,6 +6324,10 @@
     {
      "ts": "2026-12-23T08:06:50.659686+00:00",
      "text": "DON: Feit4N-QC 707 -> 801 (+94)"
+    },
+    {
+     "ts": "2026-12-23T08:57:46.246931+00:00",
+     "text": "DON: IZAMLORD 533 -> 534 (+1)"
     }
    ],
    "warlogTried": true
@@ -83272,8 +83278,8 @@
        "tag": "#R2C9CQ2V0",
        "name": "miquella",
        "th": 13,
-       "stars": 3,
-       "attacks": 1
+       "stars": 5,
+       "attacks": 2
       },
       {
        "tag": "#QL9R98L9G",
@@ -83707,7 +83713,7 @@
      "wars": 4,
      "cwlStars": 0,
      "donations": 675,
-     "received": 2164,
+     "received": 2165,
      "inClan": true
     },
     "#92Q0RJ0PC": {
@@ -83728,7 +83734,7 @@
      "warAttacks": 7,
      "wars": 4,
      "cwlStars": 0,
-     "donations": 533,
+     "donations": 534,
      "received": 2308,
      "inClan": true
     },
@@ -84746,12 +84752,6 @@
       "name": "IZAMLORD",
       "th": 13,
       "pos": 34
-     },
-     {
-      "tag": "#R2C9CQ2V0",
-      "name": "miquella",
-      "th": 13,
-      "pos": 35
      },
      {
       "tag": "#R2G89P8PY",
