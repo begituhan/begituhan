@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T14:03:50.685569+00:00",
+ "generated": "2026-12-24T14:54:45.538021+00:00",
  "clans": {
   "#LJVCL2R2": {
    "tag": "#LJVCL2R2",
@@ -26,7 +26,7 @@
      "name": "Mr. Shadow",
      "role": "admin",
      "th": 19,
-     "trophies": 311,
+     "trophies": 330,
      "donations": 3512,
      "received": 3467,
      "rank": 1,
@@ -41,7 +41,7 @@
      "name": "Sudi Yampit 劉家揚",
      "role": "admin",
      "th": 19,
-     "trophies": 184,
+     "trophies": 215,
      "donations": 4896,
      "received": 4035,
      "rank": 2,
@@ -146,7 +146,7 @@
      "name": "LYRAAA",
      "role": "admin",
      "th": 17,
-     "trophies": 643,
+     "trophies": 658,
      "donations": 962,
      "received": 2481,
      "rank": 9,
@@ -386,7 +386,7 @@
      "name": "RIOINUL",
      "role": "admin",
      "th": 16,
-     "trophies": 473,
+     "trophies": 492,
      "donations": 77,
      "received": 159,
      "rank": 25,
@@ -447,7 +447,7 @@
      "role": "admin",
      "th": 16,
      "trophies": 66,
-     "donations": 3,
+     "donations": 70,
      "received": 248,
      "rank": 29,
      "capitalContributions": 0,
@@ -673,7 +673,7 @@
      "th": 12,
      "trophies": 237,
      "donations": 93,
-     "received": 1612,
+     "received": 1679,
      "rank": 44,
      "capitalContributions": 0,
      "league": "Unranked",
@@ -731,7 +731,7 @@
      "name": "NO PERMATUR COK",
      "role": "admin",
      "th": 12,
-     "trophies": 63,
+     "trophies": 77,
      "donations": 79,
      "received": 1124,
      "rank": 48,
@@ -777,7 +777,7 @@
  "wars": {
   "#LJVCL2R2": {
    "state": "inWar",
-   "fetched": "2026-12-24T14:03:50.685569+00:00",
+   "fetched": "2026-12-24T14:54:45.538021+00:00",
    "size": 35,
    "perMember": 2,
    "prepStart": "20261223T115115.000Z",
@@ -787,9 +787,9 @@
     "tag": "#LJVCL2R2",
     "name": "BIG COMBAT",
     "level": 18,
-    "stars": 73,
-    "pct": 72.457146,
-    "attacks": 29,
+    "stars": 76,
+    "pct": 75.314285,
+    "attacks": 30,
     "badge": "https://api-assets.clashofclans.com/badges/200/CPOBwdCpXBgjvYC5Q315l4LRCIuW-qBjSIFHrLPIikQ.png",
     "members": [
      {
@@ -869,6 +869,12 @@
         "pct": 100,
         "order": 45,
         "defender": "#QPP0YGLGR"
+       },
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 73,
+        "defender": "#GR09V0PG"
        }
       ],
       "best": {
@@ -882,16 +888,20 @@
       "name": "M R A",
       "th": 19,
       "pos": 6,
-      "defended": 0,
+      "defended": 1,
       "attacks": [],
-      "best": null
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#QPP0YGLGR"
+      }
      },
      {
       "tag": "#Q90RPUQV9",
       "name": "seint sizuqa",
       "th": 18,
       "pos": 7,
-      "defended": 0,
+      "defended": 1,
       "attacks": [
        {
         "stars": 3,
@@ -900,14 +910,18 @@
         "defender": "#V02YQ9PC"
        }
       ],
-      "best": null
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#QP92C0000"
+      }
      },
      {
       "tag": "#L8UJC808U",
       "name": "LYRAAA",
       "th": 17,
       "pos": 8,
-      "defended": 0,
+      "defended": 1,
       "attacks": [
        {
         "stars": 3,
@@ -916,32 +930,44 @@
         "defender": "#LG0GC0U9"
        }
       ],
-      "best": null
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#QP92C0000"
+      }
      },
      {
       "tag": "#GLGG8YJVV",
       "name": "CrownDisini",
       "th": 17,
       "pos": 9,
-      "defended": 0,
+      "defended": 1,
       "attacks": [],
-      "best": null
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#U2G0RPQV"
+      }
      },
      {
       "tag": "#GQGY8RUC8",
       "name": "iDraxo",
       "th": 17,
       "pos": 10,
-      "defended": 0,
+      "defended": 1,
       "attacks": [],
-      "best": null
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#U2G0RPQV"
+      }
      },
      {
       "tag": "#GG0P929GL",
       "name": "Bayanganmu",
       "th": 17,
       "pos": 11,
-      "defended": 0,
+      "defended": 1,
       "attacks": [
        {
         "stars": 3,
@@ -956,37 +982,49 @@
         "defender": "#QYQVP2C99"
        }
       ],
-      "best": null
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#LPYP8YL9"
+      }
      },
      {
       "tag": "#92VCR9LU0",
       "name": "M R A",
       "th": 17,
       "pos": 12,
-      "defended": 0,
+      "defended": 1,
       "attacks": [],
-      "best": null
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#LPYP8YL9"
+      }
      },
      {
       "tag": "#P20YU2PCL",
       "name": "Shogun125",
       "th": 16,
       "pos": 13,
-      "defended": 0,
+      "defended": 2,
       "attacks": [],
-      "best": null
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#CJJPGGGP"
+      }
      },
      {
       "tag": "#GQLYQ90L0",
       "name": "iya",
       "th": 15,
       "pos": 14,
-      "defended": 2,
+      "defended": 3,
       "attacks": [],
       "best": {
-       "stars": 2,
-       "pct": 86,
-       "attacker": "#QU2LPQJV2"
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#V02YQ9PC"
       }
      },
      {
@@ -1020,7 +1058,7 @@
       "name": "R-1Az",
       "th": 15,
       "pos": 16,
-      "defended": 0,
+      "defended": 1,
       "attacks": [
        {
         "stars": 3,
@@ -1035,14 +1073,18 @@
         "defender": "#U2G0RPQV"
        }
       ],
-      "best": null
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#CJJPGGGP"
+      }
      },
      {
       "tag": "#QQPGPL02P",
       "name": "Feit4N-QC",
       "th": 15,
       "pos": 17,
-      "defended": 0,
+      "defended": 1,
       "attacks": [
        {
         "stars": 3,
@@ -1051,7 +1093,11 @@
         "defender": "#QC8CG8PRR"
        }
       ],
-      "best": null
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#LU0Y9C0JR"
+      }
      },
      {
       "tag": "#LL8QVLQPL",
@@ -1407,9 +1453,9 @@
     "tag": "#290JQP89U",
     "name": "LOURDES VILLE",
     "level": 25,
-    "stars": 74,
-    "pct": 71.02857,
-    "attacks": 31,
+    "stars": 105,
+    "pct": 100.0,
+    "attacks": 43,
     "badge": "https://api-assets.clashofclans.com/badges/200/nK6Wn6TOxBLbQ6nvpijrmQO-qf_HqTRLLHl1jkI4rt0.png",
     "members": [
      {
@@ -1456,7 +1502,7 @@
       "name": "vino",
       "th": 19,
       "pos": 3,
-      "defended": 0,
+      "defended": 1,
       "attacks": [
        {
         "stars": 3,
@@ -1471,7 +1517,11 @@
         "defender": "#CL2CU8LY"
        }
       ],
-      "best": null
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#LPQV2UJ"
+      }
      },
      {
       "tag": "#U2G0RPQV",
@@ -1479,7 +1529,20 @@
       "th": 18,
       "pos": 4,
       "defended": 1,
-      "attacks": [],
+      "attacks": [
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 64,
+        "defender": "#GLGG8YJVV"
+       },
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 65,
+        "defender": "#GQGY8RUC8"
+       }
+      ],
       "best": {
        "stars": 3,
        "pct": 100,
@@ -1498,6 +1561,12 @@
         "pct": 100,
         "order": 60,
         "defender": "#L0PYL0VCL"
+       },
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 61,
+        "defender": "#99VR88UU2"
        }
       ],
       "best": {
@@ -1512,7 +1581,20 @@
       "th": 17,
       "pos": 6,
       "defended": 1,
-      "attacks": [],
+      "attacks": [
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 66,
+        "defender": "#GG0P929GL"
+       },
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 67,
+        "defender": "#92VCR9LU0"
+       }
+      ],
       "best": {
        "stars": 3,
        "pct": 100,
@@ -1525,7 +1607,20 @@
       "th": 17,
       "pos": 7,
       "defended": 1,
-      "attacks": [],
+      "attacks": [
+       {
+        "stars": 2,
+        "pct": 97,
+        "order": 68,
+        "defender": "#P20YU2PCL"
+       },
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 69,
+        "defender": "#GQLYQ90L0"
+       }
+      ],
       "best": {
        "stars": 3,
        "pct": 100,
@@ -1551,7 +1646,20 @@
       "th": 18,
       "pos": 9,
       "defended": 0,
-      "attacks": [],
+      "attacks": [
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 62,
+        "defender": "#Q90RPUQV9"
+       },
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 63,
+        "defender": "#L8UJC808U"
+       }
+      ],
       "best": null
      },
      {
@@ -1630,7 +1738,20 @@
       "th": 17,
       "pos": 15,
       "defended": 1,
-      "attacks": [],
+      "attacks": [
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 70,
+        "defender": "#P20YU2PCL"
+       },
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 71,
+        "defender": "#8GQRCY0G0"
+       }
+      ],
       "best": {
        "stars": 3,
        "pct": 100,
@@ -1759,7 +1880,14 @@
       "th": 17,
       "pos": 23,
       "defended": 0,
-      "attacks": [],
+      "attacks": [
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 72,
+        "defender": "#QQPGPL02P"
+       }
+      ],
       "best": null
      },
      {
@@ -4446,10 +4574,6 @@
    ],
    "changes": [
     {
-     "ts": "2026-12-18T19:27:56.075882+00:00",
-     "text": "DON: CrownDisini 1656 -> 1839 (+183)"
-    },
-    {
      "ts": "2026-12-18T20:51:02.390367+00:00",
      "text": "DON: M R A 0 -> 92 (+92)"
     },
@@ -5644,6 +5768,10 @@
     {
      "ts": "2026-12-24T14:03:50.685569+00:00",
      "text": "DON: Sudi Yampit 第二 148 -> 153 (+5)"
+    },
+    {
+     "ts": "2026-12-24T14:54:45.538021+00:00",
+     "text": "DON: M R A 3 -> 70 (+67)"
     }
    ],
    "warlogTried": true
@@ -82721,8 +82849,8 @@
        "tag": "#LPQV2UJ",
        "name": "Sudi Yampit 劉家揚",
        "th": 19,
-       "stars": 3,
-       "attacks": 1
+       "stars": 6,
+       "attacks": 2
       },
       {
        "tag": "#99VR88UU2",
@@ -83198,7 +83326,7 @@
      "warAttacks": 8,
      "wars": 5,
      "cwlStars": 0,
-     "donations": 3,
+     "donations": 70,
      "received": 248,
      "inClan": true
     },
@@ -83408,7 +83536,7 @@
      "wars": 5,
      "cwlStars": 0,
      "donations": 93,
-     "received": 1612,
+     "received": 1679,
      "inClan": true
     },
     "#QCYUP0Y0R": {
@@ -84437,8 +84565,8 @@
     "kind": "war",
     "end": "20261225T105115.000Z",
     "opponent": "LOURDES VILLE",
-    "usStars": 73,
-    "themStars": 74,
+    "usStars": 76,
+    "themStars": 105,
     "size": 35,
     "perMember": 2,
     "zero": [
@@ -84534,12 +84662,6 @@
      }
     ],
     "one": [
-     {
-      "tag": "#LPQV2UJ",
-      "name": "Sudi Yampit 劉家揚",
-      "th": 19,
-      "pos": 5
-     },
      {
       "tag": "#Q90RPUQV9",
       "name": "seint sizuqa",
