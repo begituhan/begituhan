@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T08:39:50.590969+00:00",
+ "generated": "2026-12-24T09:32:56.905688+00:00",
  "clans": {
   "#LJVCL2R2": {
    "tag": "#LJVCL2R2",
@@ -57,7 +57,7 @@
      "role": "leader",
      "th": 19,
      "trophies": 24,
-     "donations": 13691,
+     "donations": 13774,
      "received": 6164,
      "rank": 3,
      "capitalContributions": 0,
@@ -86,7 +86,7 @@
      "name": "Wan.",
      "role": "admin",
      "th": 19,
-     "trophies": 730,
+     "trophies": 741,
      "donations": 1779,
      "received": 2457,
      "rank": 5,
@@ -176,7 +176,7 @@
      "name": "seint sizuqa",
      "role": "admin",
      "th": 18,
-     "trophies": 188,
+     "trophies": 218,
      "donations": 591,
      "received": 1087,
      "rank": 11,
@@ -373,7 +373,7 @@
      "th": 15,
      "trophies": 469,
      "donations": 62,
-     "received": 514,
+     "received": 597,
      "rank": 24,
      "capitalContributions": 0,
      "league": "Unranked",
@@ -386,7 +386,7 @@
      "name": "DF • DOMZ 2",
      "role": "member",
      "th": 15,
-     "trophies": 208,
+     "trophies": 228,
      "donations": 99,
      "received": 242,
      "rank": 25,
@@ -747,7 +747,7 @@
  "wars": {
   "#LJVCL2R2": {
    "state": "preparation",
-   "fetched": "2026-12-24T08:39:50.590969+00:00",
+   "fetched": "2026-12-24T09:32:56.905688+00:00",
    "size": 35,
    "perMember": 2,
    "prepStart": "20261223T115115.000Z",
@@ -3816,10 +3816,6 @@
    "changes": [
     {
      "ts": "2026-12-18T15:22:29.033385+00:00",
-     "text": "DON: Sudi Yampit 劉家揚 4048 -> 4102 (+54)"
-    },
-    {
-     "ts": "2026-12-18T15:22:29.033385+00:00",
      "text": "DON: M R A 10129 -> 10280 (+151)"
     },
     {
@@ -5013,6 +5009,10 @@
     {
      "ts": "2026-12-24T08:39:50.590969+00:00",
      "text": "DON: R-2Az 183 -> 247 (+64)"
+    },
+    {
+     "ts": "2026-12-24T09:32:56.905688+00:00",
+     "text": "DON: M R A 13691 -> 13774 (+83)"
     }
    ],
    "warlogTried": true
@@ -81959,7 +81959,7 @@
      "warAttacks": 10,
      "wars": 5,
      "cwlStars": 0,
-     "donations": 13691,
+     "donations": 13774,
      "received": 6164,
      "inClan": true
     },
@@ -82840,7 +82840,7 @@
      "wars": 1,
      "cwlStars": 0,
      "donations": 62,
-     "received": 514,
+     "received": 597,
      "inClan": true
     },
     "#LR0Y0LCV2": {
