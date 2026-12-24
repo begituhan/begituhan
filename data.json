@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T15:42:11.931794+00:00",
+ "generated": "2026-12-24T16:29:20.979421+00:00",
  "clans": {
   "#LJVCL2R2": {
    "tag": "#LJVCL2R2",
@@ -42,7 +42,7 @@
      "role": "admin",
      "th": 19,
      "trophies": 256,
-     "donations": 4896,
+     "donations": 4926,
      "received": 4035,
      "rank": 2,
      "capitalContributions": 0,
@@ -57,14 +57,29 @@
      "role": "leader",
      "th": 19,
      "trophies": 24,
-     "donations": 13972,
-     "received": 6316,
+     "donations": 14003,
+     "received": 6346,
      "rank": 3,
      "capitalContributions": 0,
      "league": "Unranked",
      "leagueIcon": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
      "leagueTier": "Legend League III",
      "leagueTierIcon": "https://api-assets.clashofclans.com/leaguetiers/125/BvEu_UE53UzADvTRiU9AdyOrlvb1RqvBmMau_uX6xm0.png"
+    },
+    {
+     "tag": "#CL2CU8LY",
+     "name": "Trouble_Maker",
+     "role": "admin",
+     "th": 19,
+     "trophies": 757,
+     "donations": 1066,
+     "received": 0,
+     "rank": 4,
+     "capitalContributions": 0,
+     "league": "Unranked",
+     "leagueIcon": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
+     "leagueTier": "Electro League 33",
+     "leagueTierIcon": "https://api-assets.clashofclans.com/leaguetiers/125/VFqkaQimExWtSmIf9PC8WEpj4Vd58oLjPWyZqfVb5VE.png"
     },
     {
      "tag": "#L0PYL0VCL",
@@ -74,21 +89,6 @@
      "trophies": 749,
      "donations": 1779,
      "received": 2457,
-     "rank": 4,
-     "capitalContributions": 0,
-     "league": "Unranked",
-     "leagueIcon": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
-     "leagueTier": "Electro League 33",
-     "leagueTierIcon": "https://api-assets.clashofclans.com/leaguetiers/125/VFqkaQimExWtSmIf9PC8WEpj4Vd58oLjPWyZqfVb5VE.png"
-    },
-    {
-     "tag": "#CL2CU8LY",
-     "name": "Trouble_Maker",
-     "role": "admin",
-     "th": 19,
-     "trophies": 746,
-     "donations": 1066,
-     "received": 0,
      "rank": 5,
      "capitalContributions": 0,
      "league": "Unranked",
@@ -311,7 +311,7 @@
      "name": "Bayanganmu",
      "role": "admin",
      "th": 17,
-     "trophies": 439,
+     "trophies": 466,
      "donations": 1073,
      "received": 816,
      "rank": 20,
@@ -326,9 +326,9 @@
      "name": "M R A",
      "role": "admin",
      "th": 15,
-     "trophies": 191,
+     "trophies": 231,
      "donations": 217,
-     "received": 530,
+     "received": 561,
      "rank": 21,
      "capitalContributions": 0,
      "league": "Unranked",
@@ -476,7 +476,7 @@
      "name": "Andy Af",
      "role": "admin",
      "th": 14,
-     "trophies": 522,
+     "trophies": 562,
      "donations": 1752,
      "received": 1881,
      "rank": 31,
@@ -777,7 +777,7 @@
  "wars": {
   "#LJVCL2R2": {
    "state": "inWar",
-   "fetched": "2026-12-24T15:42:11.931794+00:00",
+   "fetched": "2026-12-24T16:29:20.979421+00:00",
    "size": 35,
    "perMember": 2,
    "prepStart": "20261223T115115.000Z",
@@ -787,9 +787,9 @@
     "tag": "#LJVCL2R2",
     "name": "BIG COMBAT",
     "level": 18,
-    "stars": 85,
-    "pct": 83.88571,
-    "attacks": 33,
+    "stars": 87,
+    "pct": 86.65714,
+    "attacks": 35,
     "badge": "https://api-assets.clashofclans.com/badges/200/CPOBwdCpXBgjvYC5Q315l4LRCIuW-qBjSIFHrLPIikQ.png",
     "members": [
      {
@@ -1250,7 +1250,14 @@
       "th": 14,
       "pos": 26,
       "defended": 1,
-      "attacks": [],
+      "attacks": [
+       {
+        "stars": 1,
+        "pct": 78,
+        "order": 78,
+        "defender": "#GY09RCGG2"
+       }
+      ],
       "best": {
        "stars": 3,
        "pct": 100,
@@ -1361,6 +1368,12 @@
         "pct": 97,
         "order": 14,
         "defender": "#GY9G22YPQ"
+       },
+       {
+        "stars": 2,
+        "pct": 97,
+        "order": 77,
+        "defender": "#LJL9P8VRC"
        }
       ],
       "best": {
@@ -1962,7 +1975,7 @@
       "name": "MaDGeaR",
       "th": 14,
       "pos": 26,
-      "defended": 0,
+      "defended": 1,
       "attacks": [
        {
         "stars": 2,
@@ -1977,7 +1990,11 @@
         "defender": "#2RJ98J2QP"
        }
       ],
-      "best": null
+      "best": {
+       "stars": 1,
+       "pct": 78,
+       "attacker": "#8PUP0Q0JU"
+      }
      },
      {
       "tag": "#9JCJ2CPC8",
@@ -2101,7 +2118,7 @@
       "name": "ππSPACEππ",
       "th": 13,
       "pos": 32,
-      "defended": 2,
+      "defended": 3,
       "attacks": [
        {
         "stars": 3,
@@ -2117,9 +2134,9 @@
        }
       ],
       "best": {
-       "stars": 1,
-       "pct": 78,
-       "attacker": "#R2G89P8PY"
+       "stars": 2,
+       "pct": 97,
+       "attacker": "#G8LU9UGQG"
       }
      },
      {
@@ -4607,14 +4624,6 @@
    "changes": [
     {
      "ts": "2026-12-18T21:24:25.997905+00:00",
-     "text": "JOIN: ~¥ouNoob~ (QGL0V9C8Y)"
-    },
-    {
-     "ts": "2026-12-18T21:24:25.997905+00:00",
-     "text": "LEFT: Full asap (PCPYYR88J)"
-    },
-    {
-     "ts": "2026-12-18T21:24:25.997905+00:00",
      "text": "LEFT: R-2Az (Y9GGYJ8U9)"
     },
     {
@@ -5804,6 +5813,14 @@
     {
      "ts": "2026-12-24T15:42:11.931794+00:00",
      "text": "DON: Yandex 95 -> 125 (+30)"
+    },
+    {
+     "ts": "2026-12-24T16:29:20.979421+00:00",
+     "text": "DON: Sudi Yampit 劉家揚 4896 -> 4926 (+30)"
+    },
+    {
+     "ts": "2026-12-24T16:29:20.979421+00:00",
+     "text": "DON: M R A 13972 -> 14003 (+31)"
     }
    ],
    "warlogTried": true
@@ -83060,8 +83077,8 @@
        "tag": "#8PUP0Q0JU",
        "name": "Mrc",
        "th": 14,
-       "stars": 0,
-       "attacks": 0
+       "stars": 1,
+       "attacks": 1
       },
       {
        "tag": "#GCPUPGP8G",
@@ -83095,8 +83112,8 @@
        "tag": "#G8LU9UGQG",
        "name": "Yandex",
        "th": 12,
-       "stars": 2,
-       "attacks": 1
+       "stars": 4,
+       "attacks": 2
       },
       {
        "tag": "#QL9R98L9G",
@@ -83148,8 +83165,8 @@
      "warAttacks": 10,
      "wars": 5,
      "cwlStars": 0,
-     "donations": 13972,
-     "received": 6316,
+     "donations": 14003,
+     "received": 6346,
      "inClan": true
     },
     "#LPQV2UJ": {
@@ -83159,7 +83176,7 @@
      "warAttacks": 10,
      "wars": 5,
      "cwlStars": 0,
-     "donations": 4896,
+     "donations": 4926,
      "received": 4035,
      "inClan": true
     },
@@ -83347,7 +83364,7 @@
      "wars": 5,
      "cwlStars": 0,
      "donations": 217,
-     "received": 530,
+     "received": 561,
      "inClan": true
     },
     "#GG0P929GL": {
@@ -84629,7 +84646,7 @@
     "kind": "war",
     "end": "20261225T105115.000Z",
     "opponent": "LOURDES VILLE",
-    "usStars": 85,
+    "usStars": 87,
     "themStars": 105,
     "size": 35,
     "perMember": 2,
@@ -84705,12 +84722,6 @@
       "name": "L O T U S",
       "th": 15,
       "pos": 25
-     },
-     {
-      "tag": "#8PUP0Q0JU",
-      "name": "Mrc",
-      "th": 14,
-      "pos": 26
      }
     ],
     "one": [
@@ -84757,6 +84768,12 @@
       "pos": 22
      },
      {
+      "tag": "#8PUP0Q0JU",
+      "name": "Mrc",
+      "th": 14,
+      "pos": 26
+     },
+     {
       "tag": "#Y9GGYJ8U9",
       "name": "R-2Az",
       "th": 13,
@@ -84767,12 +84784,6 @@
       "name": "Dandi DND",
       "th": 13,
       "pos": 29
-     },
-     {
-      "tag": "#G8LU9UGQG",
-      "name": "Yandex",
-      "th": 12,
-      "pos": 31
      },
      {
       "tag": "#R2G89P8PY",
