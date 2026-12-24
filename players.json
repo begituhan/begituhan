@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T19:31:22.160807+00:00",
+ "generated": "2026-12-24T20:15:56.326172+00:00",
  "players": {
   "#LYP2VCU28": {
    "tag": "#LYP2VCU28",
@@ -2272,13 +2272,13 @@
      "m": 115,
      "eq": [
       [
-       "Spiky Ball",
-       27,
-       27
+       "Blizzard Axe",
+       23,
+       33
       ],
       [
-       "Snake Bracelet",
-       26,
+       "Stick Horse",
+       8,
        27
       ]
      ]
@@ -2340,13 +2340,13 @@
      "m": 100,
      "eq": [
       [
-       "Meteor Staff",
-       20,
-       27
-      ],
-      [
        "Dark Orb",
        18,
+       18
+      ],
+      [
+       "Henchmen Puppet",
+       14,
        18
       ]
      ]
@@ -45344,7 +45344,7 @@
     },
     {
      "n": "Rage Spell",
-     "l": 5,
+     "l": 6,
      "m": 7
     },
     {
@@ -45867,11 +45867,11 @@
     },
     {
      "name": "Crafting Connoisseur",
-     "stars": 0,
-     "value": 4,
-     "target": 5,
-     "info": "Upgrade Crafted Defenses 5 times",
-     "completionInfo": "Total Crafted Defense upgrades: 4",
+     "stars": 1,
+     "value": 6,
+     "target": 25,
+     "info": "Upgrade Crafted Defenses 25 times",
+     "completionInfo": "Total Crafted Defense upgrades: 6",
      "village": "home"
     },
     {
