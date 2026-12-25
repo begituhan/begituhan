@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T10:13:21.783766+00:00",
+ "generated": "2026-12-25T10:59:50.446025+00:00",
  "clans": {
   "#LJVCL2R2": {
    "tag": "#LJVCL2R2",
@@ -9,7 +9,7 @@
    "type": "inviteOnly",
    "memberCount": 48,
    "warWins": 311,
-   "warTies": 25,
+   "warTies": 26,
    "warLosses": 164,
    "warWinStreak": 27,
    "warFrequency": "always",
@@ -42,7 +42,7 @@
      "role": "admin",
      "th": 19,
      "trophies": 323,
-     "donations": 5029,
+     "donations": 5031,
      "received": 4035,
      "rank": 2,
      "capitalContributions": 0,
@@ -56,7 +56,7 @@
      "name": "M R A",
      "role": "leader",
      "th": 19,
-     "trophies": 24,
+     "trophies": 50,
      "donations": 14467,
      "received": 6438,
      "rank": 3,
@@ -101,7 +101,7 @@
      "name": "天堂YMIR",
      "role": "admin",
      "th": 18,
-     "trophies": 64,
+     "trophies": 74,
      "donations": 2764,
      "received": 1604,
      "rank": 6,
@@ -133,7 +133,7 @@
      "th": 17,
      "trophies": 658,
      "donations": 962,
-     "received": 2484,
+     "received": 2486,
      "rank": 8,
      "capitalContributions": 0,
      "league": "Unranked",
@@ -746,8 +746,8 @@
  },
  "wars": {
   "#LJVCL2R2": {
-   "state": "inWar",
-   "fetched": "2026-12-25T10:13:21.783766+00:00",
+   "state": "warEnded",
+   "fetched": "2026-12-25T10:59:50.446025+00:00",
    "size": 35,
    "perMember": 2,
    "prepStart": "20261223T115115.000Z",
@@ -767,7 +767,7 @@
       "name": "Mr. Shadow",
       "th": 19,
       "pos": 1,
-      "defended": 2,
+      "defended": 3,
       "attacks": [
        {
         "stars": 1,
@@ -845,7 +845,7 @@
       "name": "Wan.",
       "th": 19,
       "pos": 4,
-      "defended": 2,
+      "defended": 3,
       "attacks": [
        {
         "stars": 2,
@@ -1599,7 +1599,7 @@
     "level": 25,
     "stars": 105,
     "pct": 100.0,
-    "attacks": 45,
+    "attacks": 47,
     "badge": "https://api-assets.clashofclans.com/badges/200/nK6Wn6TOxBLbQ6nvpijrmQO-qf_HqTRLLHl1jkI4rt0.png",
     "members": [
      {
@@ -1634,7 +1634,20 @@
       "th": 19,
       "pos": 2,
       "defended": 2,
-      "attacks": [],
+      "attacks": [
+       {
+        "stars": 2,
+        "pct": 78,
+        "order": 103,
+        "defender": "#L0PYL0VCL"
+       },
+       {
+        "stars": 1,
+        "pct": 92,
+        "order": 104,
+        "defender": "#LYP2VCU28"
+       }
+      ],
       "best": {
        "stars": 3,
        "pct": 100,
@@ -2361,10 +2374,17 @@
    "start": "20261225T070000.000Z",
    "end": "20261228T070000.000Z",
    "totalLoot": null,
-   "raidsCompleted": 1,
-   "totalAttacks": 36,
-   "districtsDestroyed": 15,
+   "raidsCompleted": 2,
+   "totalAttacks": 47,
+   "districtsDestroyed": 19,
    "members": [
+    {
+     "tag": "#L8UJC808U",
+     "name": "LYRAAA",
+     "attacks": 3,
+     "limit": 6,
+     "looted": 13547
+    },
     {
      "tag": "#99VR88UU2",
      "name": "M R A",
@@ -2392,6 +2412,20 @@
      "attacks": 6,
      "limit": 6,
      "looted": 19582
+    },
+    {
+     "tag": "#LPQV2UJ",
+     "name": "Sudi Yampit 劉家揚",
+     "attacks": 6,
+     "limit": 6,
+     "looted": 28284
+    },
+    {
+     "tag": "#GQGY8RUC8",
+     "name": "iDraxo",
+     "attacks": 2,
+     "limit": 6,
+     "looted": 8200
     },
     {
      "tag": "#9YY2GCU28",
@@ -3341,20 +3375,6 @@
     "source": "warlog"
    },
    {
-    "id": "20251118T105922.000Z",
-    "end": "20251118T105922.000Z",
-    "opponent": "SlowlyMoon",
-    "size": 5,
-    "perMember": 2,
-    "usStars": 15,
-    "usPct": 100.0,
-    "themStars": 5,
-    "themPct": 45.2,
-    "result": "menang",
-    "members": [],
-    "source": "warlog"
-   },
-   {
     "id": "20251120T151412.000Z",
     "end": "20251120T151412.000Z",
     "opponent": "C-Money Clan",
@@ -4109,6 +4129,20 @@
     "result": "seri",
     "members": [],
     "source": "warlog"
+   },
+   {
+    "id": "20261225T105115.000Z",
+    "end": "20261225T105115.000Z",
+    "opponent": "LOURDES VILLE",
+    "size": 35,
+    "perMember": 2,
+    "usStars": 105,
+    "usPct": 100.0,
+    "themStars": 105,
+    "themPct": 100.0,
+    "result": "seri",
+    "members": [],
+    "source": "warlog"
    }
   ]
  },
@@ -4138,6 +4172,13 @@
     "totalLoot": null,
     "members": [
      {
+      "tag": "#L8UJC808U",
+      "name": "LYRAAA",
+      "attacks": 3,
+      "limit": 6,
+      "looted": 13547
+     },
+     {
       "tag": "#99VR88UU2",
       "name": "M R A",
       "attacks": 6,
@@ -4164,6 +4205,20 @@
       "attacks": 6,
       "limit": 6,
       "looted": 19582
+     },
+     {
+      "tag": "#LPQV2UJ",
+      "name": "Sudi Yampit 劉家揚",
+      "attacks": 6,
+      "limit": 6,
+      "looted": 28284
+     },
+     {
+      "tag": "#GQGY8RUC8",
+      "name": "iDraxo",
+      "attacks": 2,
+      "limit": 6,
+      "looted": 8200
      },
      {
       "tag": "#9YY2GCU28",
@@ -4230,10 +4285,6 @@
     ]
    ],
    "changes": [
-    {
-     "ts": "2026-12-19T14:51:35.634230+00:00",
-     "text": "DON: M R A 92 -> 186 (+94)"
-    },
     {
      "ts": "2026-12-19T15:23:09.751223+00:00",
      "text": "DON: R-2Az 0 -> 35 (+35)"
@@ -5429,6 +5480,10 @@
     {
      "ts": "2026-12-25T09:23:02.599087+00:00",
      "text": "DON: CrownDisini 3242 -> 3334 (+92)"
+    },
+    {
+     "ts": "2026-12-25T10:59:50.446025+00:00",
+     "text": "DON: Sudi Yampit 劉家揚 5029 -> 5031 (+2)"
     }
    ],
    "warlogTried": true
@@ -82761,270 +82816,17 @@
     "war|20261217T102854.000Z",
     "war|20261219T102253.000Z",
     "war|20261221T105524.000Z",
-    "war|20261223T103234.000Z"
+    "war|20261223T103234.000Z",
+    "war|20261225T105115.000Z"
    ],
-   "pending": {
-    "war": {
-     "id": "war|20261225T105115.000Z",
-     "kind": "war",
-     "end": "20261225T105115.000Z",
-     "opponent": "LOURDES VILLE",
-     "members": [
-      {
-       "tag": "#LYP2VCU28",
-       "name": "Mr. Shadow",
-       "th": 19,
-       "stars": 2,
-       "attacks": 2
-      },
-      {
-       "tag": "#CL2CU8LY",
-       "name": "Trouble_Maker",
-       "th": 19,
-       "stars": 6,
-       "attacks": 2
-      },
-      {
-       "tag": "#G9U8GCGYG",
-       "name": "Crownoside",
-       "th": 19,
-       "stars": 4,
-       "attacks": 2
-      },
-      {
-       "tag": "#L0PYL0VCL",
-       "name": "Wan.",
-       "th": 19,
-       "stars": 5,
-       "attacks": 2
-      },
-      {
-       "tag": "#LPQV2UJ",
-       "name": "Sudi Yampit 劉家揚",
-       "th": 19,
-       "stars": 6,
-       "attacks": 2
-      },
-      {
-       "tag": "#99VR88UU2",
-       "name": "M R A",
-       "th": 19,
-       "stars": 6,
-       "attacks": 2
-      },
-      {
-       "tag": "#Q90RPUQV9",
-       "name": "seint sizuqa",
-       "th": 18,
-       "stars": 3,
-       "attacks": 1
-      },
-      {
-       "tag": "#L8UJC808U",
-       "name": "LYRAAA",
-       "th": 17,
-       "stars": 6,
-       "attacks": 2
-      },
-      {
-       "tag": "#GLGG8YJVV",
-       "name": "CrownDisini",
-       "th": 17,
-       "stars": 4,
-       "attacks": 2
-      },
-      {
-       "tag": "#GQGY8RUC8",
-       "name": "iDraxo",
-       "th": 17,
-       "stars": 5,
-       "attacks": 2
-      },
-      {
-       "tag": "#GG0P929GL",
-       "name": "Bayanganmu",
-       "th": 17,
-       "stars": 6,
-       "attacks": 2
-      },
-      {
-       "tag": "#92VCR9LU0",
-       "name": "M R A",
-       "th": 17,
-       "stars": 6,
-       "attacks": 2
-      },
-      {
-       "tag": "#P20YU2PCL",
-       "name": "Shogun125",
-       "th": 16,
-       "stars": 0,
-       "attacks": 0
-      },
-      {
-       "tag": "#GQLYQ90L0",
-       "name": "iya",
-       "th": 15,
-       "stars": 0,
-       "attacks": 0
-      },
-      {
-       "tag": "#LYGGQQ2G2",
-       "name": "Domz",
-       "th": 15,
-       "stars": 6,
-       "attacks": 2
-      },
-      {
-       "tag": "#8GQRCY0G0",
-       "name": "R-1Az",
-       "th": 15,
-       "stars": 6,
-       "attacks": 2
-      },
-      {
-       "tag": "#QQPGPL02P",
-       "name": "Feit4N-QC",
-       "th": 15,
-       "stars": 3,
-       "attacks": 1
-      },
-      {
-       "tag": "#LL8QVLQPL",
-       "name": "RIOINUL",
-       "th": 16,
-       "stars": 3,
-       "attacks": 1
-      },
-      {
-       "tag": "#90QJ8QYCV",
-       "name": "Shanks",
-       "th": 15,
-       "stars": 6,
-       "attacks": 2
-      },
-      {
-       "tag": "#9YY2GCU28",
-       "name": "M R A",
-       "th": 15,
-       "stars": 3,
-       "attacks": 1
-      },
-      {
-       "tag": "#Y22RVPUC8",
-       "name": "Lemon",
-       "th": 14,
-       "stars": 4,
-       "attacks": 2
-      },
-      {
-       "tag": "#2RJ98J2QP",
-       "name": "Andy Af",
-       "th": 14,
-       "stars": 4,
-       "attacks": 2
-      },
-      {
-       "tag": "#2G9Q88CY0",
-       "name": "Dirfa Herrera",
-       "th": 14,
-       "stars": 0,
-       "attacks": 0
-      },
-      {
-       "tag": "#PGGUUULU2",
-       "name": "M R A",
-       "th": 16,
-       "stars": 6,
-       "attacks": 2
-      },
-      {
-       "tag": "#QR9VQ0P88",
-       "name": "L O T U S",
-       "th": 15,
-       "stars": 3,
-       "attacks": 1
-      },
-      {
-       "tag": "#8PUP0Q0JU",
-       "name": "Mrc",
-       "th": 14,
-       "stars": 1,
-       "attacks": 1
-      },
-      {
-       "tag": "#GCPUPGP8G",
-       "name": "Sudi Yampit 第二",
-       "th": 15,
-       "stars": 6,
-       "attacks": 2
-      },
-      {
-       "tag": "#Y9GGYJ8U9",
-       "name": "R-2Az",
-       "th": 13,
-       "stars": 4,
-       "attacks": 2
-      },
-      {
-       "tag": "#99L829P0V",
-       "name": "Dandi DND",
-       "th": 13,
-       "stars": 3,
-       "attacks": 2
-      },
-      {
-       "tag": "#R2C9CQ2V0",
-       "name": "miquella",
-       "th": 13,
-       "stars": 5,
-       "attacks": 2
-      },
-      {
-       "tag": "#G8LU9UGQG",
-       "name": "Yandex",
-       "th": 12,
-       "stars": 4,
-       "attacks": 2
-      },
-      {
-       "tag": "#QL9R98L9G",
-       "name": "DF • DOMZ 3",
-       "th": 12,
-       "stars": 4,
-       "attacks": 2
-      },
-      {
-       "tag": "#R2G89P8PY",
-       "name": "Z E R O",
-       "th": 12,
-       "stars": 1,
-       "attacks": 1
-      },
-      {
-       "tag": "#R2QRY2UVR",
-       "name": "IZAMLORD.354",
-       "th": 12,
-       "stars": 6,
-       "attacks": 2
-      },
-      {
-       "tag": "#RY20UPUUL",
-       "name": "IZAMLORD.23",
-       "th": 11,
-       "stars": 4,
-       "attacks": 2
-      }
-     ]
-    }
-   },
+   "pending": {},
    "players": {
     "#LYP2VCU28": {
      "name": "Mr. Shadow",
      "th": 19,
-     "warStars": 16,
-     "warAttacks": 10,
-     "wars": 5,
+     "warStars": 18,
+     "warAttacks": 12,
+     "wars": 6,
      "cwlStars": 0,
      "donations": 3580,
      "received": 3526,
@@ -83033,9 +82835,9 @@
     "#99VR88UU2": {
      "name": "M R A",
      "th": 19,
-     "warStars": 30,
-     "warAttacks": 10,
-     "wars": 5,
+     "warStars": 36,
+     "warAttacks": 12,
+     "wars": 6,
      "cwlStars": 0,
      "donations": 14467,
      "received": 6438,
@@ -83044,11 +82846,11 @@
     "#LPQV2UJ": {
      "name": "Sudi Yampit 劉家揚",
      "th": 19,
-     "warStars": 30,
-     "warAttacks": 10,
-     "wars": 5,
+     "warStars": 36,
+     "warAttacks": 12,
+     "wars": 6,
      "cwlStars": 0,
-     "donations": 5029,
+     "donations": 5031,
      "received": 4035,
      "inClan": true
     },
@@ -83066,9 +82868,9 @@
     "#G9U8GCGYG": {
      "name": "Crownoside",
      "th": 19,
-     "warStars": 25,
-     "warAttacks": 10,
-     "wars": 5,
+     "warStars": 29,
+     "warAttacks": 12,
+     "wars": 6,
      "cwlStars": 0,
      "donations": 3407,
      "received": 4301,
@@ -83077,9 +82879,9 @@
     "#L0PYL0VCL": {
      "name": "Wan.",
      "th": 19,
-     "warStars": 26,
-     "warAttacks": 9,
-     "wars": 5,
+     "warStars": 31,
+     "warAttacks": 11,
+     "wars": 6,
      "cwlStars": 0,
      "donations": 1779,
      "received": 2649,
@@ -83110,20 +82912,20 @@
     "#L8UJC808U": {
      "name": "LYRAAA",
      "th": 17,
-     "warStars": 27,
-     "warAttacks": 10,
-     "wars": 5,
+     "warStars": 33,
+     "warAttacks": 12,
+     "wars": 6,
      "cwlStars": 0,
      "donations": 962,
-     "received": 2484,
+     "received": 2486,
      "inClan": true
     },
     "#GQGY8RUC8": {
      "name": "iDraxo",
      "th": 17,
-     "warStars": 22,
-     "warAttacks": 9,
-     "wars": 5,
+     "warStars": 27,
+     "warAttacks": 11,
+     "wars": 6,
      "cwlStars": 0,
      "donations": 3144,
      "received": 533,
@@ -83132,9 +82934,9 @@
     "#Q90RPUQV9": {
      "name": "seint sizuqa",
      "th": 18,
-     "warStars": 16,
-     "warAttacks": 7,
-     "wars": 5,
+     "warStars": 19,
+     "warAttacks": 8,
+     "wars": 6,
      "cwlStars": 0,
      "donations": 591,
      "received": 1142,
@@ -83143,9 +82945,9 @@
     "#92VCR9LU0": {
      "name": "M R A",
      "th": 17,
-     "warStars": 29,
-     "warAttacks": 10,
-     "wars": 5,
+     "warStars": 35,
+     "warAttacks": 12,
+     "wars": 6,
      "cwlStars": 0,
      "donations": 547,
      "received": 1481,
@@ -83167,7 +82969,7 @@
      "th": 15,
      "warStars": 9,
      "warAttacks": 3,
-     "wars": 4,
+     "wars": 5,
      "cwlStars": 0,
      "donations": 847,
      "received": 0,
@@ -83176,9 +82978,9 @@
     "#8GQRCY0G0": {
      "name": "R-1Az",
      "th": 15,
-     "warStars": 27,
-     "warAttacks": 10,
-     "wars": 5,
+     "warStars": 33,
+     "warAttacks": 12,
+     "wars": 6,
      "cwlStars": 0,
      "donations": 357,
      "received": 125,
@@ -83189,7 +82991,7 @@
      "th": 16,
      "warStars": 22,
      "warAttacks": 10,
-     "wars": 5,
+     "wars": 6,
      "cwlStars": 0,
      "donations": 343,
      "received": 259,
@@ -83220,9 +83022,9 @@
     "#GLGG8YJVV": {
      "name": "CrownDisini",
      "th": 17,
-     "warStars": 26,
-     "warAttacks": 10,
-     "wars": 5,
+     "warStars": 30,
+     "warAttacks": 12,
+     "wars": 6,
      "cwlStars": 0,
      "donations": 3334,
      "received": 1746,
@@ -83231,9 +83033,9 @@
     "#9YY2GCU28": {
      "name": "M R A",
      "th": 15,
-     "warStars": 22,
-     "warAttacks": 8,
-     "wars": 5,
+     "warStars": 25,
+     "warAttacks": 9,
+     "wars": 6,
      "cwlStars": 0,
      "donations": 217,
      "received": 591,
@@ -83242,9 +83044,9 @@
     "#GG0P929GL": {
      "name": "Bayanganmu",
      "th": 17,
-     "warStars": 29,
-     "warAttacks": 10,
-     "wars": 5,
+     "warStars": 35,
+     "warAttacks": 12,
+     "wars": 6,
      "cwlStars": 0,
      "donations": 1096,
      "received": 816,
@@ -83253,9 +83055,9 @@
     "#QQPGPL02P": {
      "name": "Feit4N-QC",
      "th": 15,
-     "warStars": 20,
-     "warAttacks": 8,
-     "wars": 5,
+     "warStars": 23,
+     "warAttacks": 9,
+     "wars": 6,
      "cwlStars": 0,
      "donations": 960,
      "received": 925,
@@ -83275,9 +83077,9 @@
     "#PGGUUULU2": {
      "name": "M R A",
      "th": 16,
-     "warStars": 24,
-     "warAttacks": 8,
-     "wars": 5,
+     "warStars": 30,
+     "warAttacks": 10,
+     "wars": 6,
      "cwlStars": 0,
      "donations": 70,
      "received": 331,
@@ -83297,9 +83099,9 @@
     "#8PUP0Q0JU": {
      "name": "Mrc",
      "th": 14,
-     "warStars": 12,
-     "warAttacks": 6,
-     "wars": 4,
+     "warStars": 13,
+     "warAttacks": 7,
+     "wars": 5,
      "cwlStars": 0,
      "donations": 381,
      "received": 282,
@@ -83308,9 +83110,9 @@
     "#Y22RVPUC8": {
      "name": "Lemon",
      "th": 14,
-     "warStars": 18,
-     "warAttacks": 10,
-     "wars": 5,
+     "warStars": 22,
+     "warAttacks": 12,
+     "wars": 6,
      "cwlStars": 0,
      "donations": 5480,
      "received": 2265,
@@ -83319,9 +83121,9 @@
     "#2RJ98J2QP": {
      "name": "Andy Af",
      "th": 14,
-     "warStars": 18,
-     "warAttacks": 10,
-     "wars": 5,
+     "warStars": 22,
+     "warAttacks": 12,
+     "wars": 6,
      "cwlStars": 0,
      "donations": 1902,
      "received": 1881,
@@ -83330,9 +83132,9 @@
     "#GCPUPGP8G": {
      "name": "Sudi Yampit 第二",
      "th": 15,
-     "warStars": 27,
-     "warAttacks": 9,
-     "wars": 5,
+     "warStars": 33,
+     "warAttacks": 11,
+     "wars": 6,
      "cwlStars": 0,
      "donations": 153,
      "received": 162,
@@ -83341,9 +83143,9 @@
     "#QR9VQ0P88": {
      "name": "L O T U S",
      "th": 15,
-     "warStars": 22,
-     "warAttacks": 8,
-     "wars": 5,
+     "warStars": 25,
+     "warAttacks": 9,
+     "wars": 6,
      "cwlStars": 0,
      "donations": 0,
      "received": 249,
@@ -83387,7 +83189,7 @@
      "th": 14,
      "warStars": 17,
      "warAttacks": 7,
-     "wars": 5,
+     "wars": 6,
      "cwlStars": 0,
      "donations": 199,
      "received": 1422,
@@ -83396,9 +83198,9 @@
     "#Y9GGYJ8U9": {
      "name": "R-2Az",
      "th": 13,
-     "warStars": 16,
-     "warAttacks": 10,
-     "wars": 5,
+     "warStars": 20,
+     "warAttacks": 12,
+     "wars": 6,
      "cwlStars": 0,
      "donations": 247,
      "received": 921,
@@ -83407,9 +83209,9 @@
     "#R2C9CQ2V0": {
      "name": "miquella",
      "th": 13,
-     "warStars": 19,
-     "warAttacks": 9,
-     "wars": 5,
+     "warStars": 24,
+     "warAttacks": 11,
+     "wars": 6,
      "cwlStars": 0,
      "donations": 827,
      "received": 2489,
@@ -83440,9 +83242,9 @@
     "#99L829P0V": {
      "name": "Dandi DND",
      "th": 13,
-     "warStars": 20,
-     "warAttacks": 10,
-     "wars": 5,
+     "warStars": 23,
+     "warAttacks": 12,
+     "wars": 6,
      "cwlStars": 0,
      "donations": 225,
      "received": 2134,
@@ -83462,9 +83264,9 @@
     "#R2QRY2UVR": {
      "name": "IZAMLORD.354",
      "th": 12,
-     "warStars": 23,
-     "warAttacks": 8,
-     "wars": 5,
+     "warStars": 29,
+     "warAttacks": 10,
+     "wars": 6,
      "cwlStars": 0,
      "donations": 77,
      "received": 791,
@@ -83473,9 +83275,9 @@
     "#G8LU9UGQG": {
      "name": "Yandex",
      "th": 12,
-     "warStars": 0,
-     "warAttacks": 0,
-     "wars": 0,
+     "warStars": 4,
+     "warAttacks": 2,
+     "wars": 1,
      "cwlStars": 0,
      "donations": 125,
      "received": 212,
@@ -83484,9 +83286,9 @@
     "#R2G89P8PY": {
      "name": "Z E R O",
      "th": 12,
-     "warStars": 10,
-     "warAttacks": 4,
-     "wars": 5,
+     "warStars": 11,
+     "warAttacks": 5,
+     "wars": 6,
      "cwlStars": 0,
      "donations": 93,
      "received": 1845,
@@ -83506,9 +83308,9 @@
     "#RY20UPUUL": {
      "name": "IZAMLORD.23",
      "th": 11,
-     "warStars": 8,
-     "warAttacks": 3,
-     "wars": 4,
+     "warStars": 12,
+     "warAttacks": 5,
+     "wars": 5,
      "cwlStars": 0,
      "donations": 2,
      "received": 729,
@@ -83836,9 +83638,9 @@
     "#LYGGQQ2G2": {
      "name": "Domz",
      "th": 15,
-     "warStars": 12,
-     "warAttacks": 4,
-     "wars": 2,
+     "warStars": 18,
+     "warAttacks": 6,
+     "wars": 3,
      "cwlStars": 0,
      "donations": 17,
      "received": 485,
@@ -83902,9 +83704,9 @@
     "#QL9R98L9G": {
      "name": "DF • DOMZ 3",
      "th": 12,
-     "warStars": 5,
-     "warAttacks": 2,
-     "wars": 1,
+     "warStars": 9,
+     "warAttacks": 4,
+     "wars": 2,
      "cwlStars": 0,
      "donations": 66,
      "received": 430,
@@ -83913,9 +83715,9 @@
     "#90QJ8QYCV": {
      "name": "Shanks",
      "th": 15,
-     "warStars": 6,
-     "warAttacks": 2,
-     "wars": 1,
+     "warStars": 12,
+     "warAttacks": 4,
+     "wars": 2,
      "cwlStars": 0,
      "donations": 198,
      "received": 783,
@@ -83946,9 +83748,9 @@
     "#LL8QVLQPL": {
      "name": "RIOINUL",
      "th": 16,
-     "warStars": 3,
-     "warAttacks": 1,
-     "wars": 1,
+     "warStars": 6,
+     "warAttacks": 2,
+     "wars": 2,
      "cwlStars": 0,
      "donations": 77,
      "received": 212,
@@ -83979,9 +83781,9 @@
     "#CL2CU8LY": {
      "name": "Trouble_Maker",
      "th": 19,
-     "warStars": 0,
-     "warAttacks": 0,
-     "wars": 0,
+     "warStars": 6,
+     "warAttacks": 2,
+     "wars": 1,
      "cwlStars": 0,
      "donations": 1381,
      "received": 0,
@@ -84521,10 +84323,8 @@
      "#R2G89P8PY",
      "#RY20UPUUL"
     ]
-   }
-  ],
-  "pending": {
-   "war": {
+   },
+   {
     "id": "war|20261225T105115.000Z",
     "kind": "war",
     "end": "20261225T105115.000Z",
@@ -84635,7 +84435,8 @@
      "#RY20UPUUL"
     ]
    }
-  }
+  ],
+  "pending": {}
  },
  "rules": {
   "minDonations": 1,
