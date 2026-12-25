@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T08:33:05.050260+00:00",
+ "generated": "2026-12-25T09:23:02.599087+00:00",
  "clans": {
   "#LJVCL2R2": {
    "tag": "#LJVCL2R2",
@@ -102,7 +102,7 @@
      "role": "admin",
      "th": 18,
      "trophies": 64,
-     "donations": 2676,
+     "donations": 2764,
      "received": 1604,
      "rank": 6,
      "capitalContributions": 0,
@@ -117,8 +117,8 @@
      "role": "admin",
      "th": 19,
      "trophies": 0,
-     "donations": 3320,
-     "received": 4209,
+     "donations": 3407,
+     "received": 4301,
      "rank": 7,
      "capitalContributions": 0,
      "league": "Titan League I",
@@ -191,9 +191,9 @@
      "name": "M R A",
      "role": "admin",
      "th": 17,
-     "trophies": 310,
+     "trophies": 350,
      "donations": 547,
-     "received": 1393,
+     "received": 1481,
      "rank": 12,
      "capitalContributions": 0,
      "league": "Unranked",
@@ -327,8 +327,8 @@
      "role": "admin",
      "th": 17,
      "trophies": 0,
-     "donations": 3242,
-     "received": 1659,
+     "donations": 3334,
+     "received": 1746,
      "rank": 21,
      "capitalContributions": 0,
      "league": "Titan League I",
@@ -747,7 +747,7 @@
  "wars": {
   "#LJVCL2R2": {
    "state": "inWar",
-   "fetched": "2026-12-25T08:33:05.050260+00:00",
+   "fetched": "2026-12-25T09:23:02.599087+00:00",
    "size": 35,
    "perMember": 2,
    "prepStart": "20261223T115115.000Z",
@@ -2361,16 +2361,44 @@
    "start": "20261225T070000.000Z",
    "end": "20261228T070000.000Z",
    "totalLoot": null,
-   "raidsCompleted": 0,
-   "totalAttacks": 1,
-   "districtsDestroyed": 0,
+   "raidsCompleted": 1,
+   "totalAttacks": 30,
+   "districtsDestroyed": 12,
    "members": [
     {
      "tag": "#99VR88UU2",
      "name": "M R A",
-     "attacks": 1,
-     "limit": 5,
-     "looted": 7075
+     "attacks": 6,
+     "limit": 6,
+     "looted": 31255
+    },
+    {
+     "tag": "#CL2CU8LY",
+     "name": "Trouble_Maker",
+     "attacks": 6,
+     "limit": 6,
+     "looted": 25121
+    },
+    {
+     "tag": "#PGGUUULU2",
+     "name": "M R A",
+     "attacks": 6,
+     "limit": 6,
+     "looted": 19582
+    },
+    {
+     "tag": "#9YY2GCU28",
+     "name": "M R A",
+     "attacks": 6,
+     "limit": 6,
+     "looted": 27922
+    },
+    {
+     "tag": "#92VCR9LU0",
+     "name": "M R A",
+     "attacks": 6,
+     "limit": 6,
+     "looted": 26645
     }
    ]
   }
@@ -4105,9 +4133,37 @@
      {
       "tag": "#99VR88UU2",
       "name": "M R A",
-      "attacks": 1,
-      "limit": 5,
-      "looted": 7075
+      "attacks": 6,
+      "limit": 6,
+      "looted": 31255
+     },
+     {
+      "tag": "#CL2CU8LY",
+      "name": "Trouble_Maker",
+      "attacks": 6,
+      "limit": 6,
+      "looted": 25121
+     },
+     {
+      "tag": "#PGGUUULU2",
+      "name": "M R A",
+      "attacks": 6,
+      "limit": 6,
+      "looted": 19582
+     },
+     {
+      "tag": "#9YY2GCU28",
+      "name": "M R A",
+      "attacks": 6,
+      "limit": 6,
+      "looted": 27922
+     },
+     {
+      "tag": "#92VCR9LU0",
+      "name": "M R A",
+      "attacks": 6,
+      "limit": 6,
+      "looted": 26645
      }
     ]
    }
@@ -4160,18 +4216,6 @@
     ]
    ],
    "changes": [
-    {
-     "ts": "2026-12-19T14:14:30.848461+00:00",
-     "text": "DON: iDraxo 2600 -> 2689 (+89)"
-    },
-    {
-     "ts": "2026-12-19T14:14:30.848461+00:00",
-     "text": "DON: GRIM REAPER-- 735 -> 812 (+77)"
-    },
-    {
-     "ts": "2026-12-19T14:51:35.634230+00:00",
-     "text": "DON: M R A 10790 -> 10883 (+93)"
-    },
     {
      "ts": "2026-12-19T14:51:35.634230+00:00",
      "text": "DON: M R A 92 -> 186 (+94)"
@@ -5359,6 +5403,18 @@
     {
      "ts": "2026-12-25T08:33:05.050260+00:00",
      "text": "DON: Shanks 126 -> 198 (+72)"
+    },
+    {
+     "ts": "2026-12-25T09:23:02.599087+00:00",
+     "text": "DON: 天堂YMIR 2676 -> 2764 (+88)"
+    },
+    {
+     "ts": "2026-12-25T09:23:02.599087+00:00",
+     "text": "DON: Crownoside 3320 -> 3407 (+87)"
+    },
+    {
+     "ts": "2026-12-25T09:23:02.599087+00:00",
+     "text": "DON: CrownDisini 3242 -> 3334 (+92)"
     }
    ],
    "warlogTried": true
@@ -82984,8 +83040,8 @@
      "warAttacks": 10,
      "wars": 5,
      "cwlStars": 0,
-     "donations": 3320,
-     "received": 4209,
+     "donations": 3407,
+     "received": 4301,
      "inClan": true
     },
     "#L0PYL0VCL": {
@@ -83006,7 +83062,7 @@
      "warAttacks": 6,
      "wars": 3,
      "cwlStars": 0,
-     "donations": 2676,
+     "donations": 2764,
      "received": 1604,
      "inClan": true
     },
@@ -83062,7 +83118,7 @@
      "wars": 5,
      "cwlStars": 0,
      "donations": 547,
-     "received": 1393,
+     "received": 1481,
      "inClan": true
     },
     "#LJLPV89UJ": {
@@ -83138,8 +83194,8 @@
      "warAttacks": 10,
      "wars": 5,
      "cwlStars": 0,
-     "donations": 3242,
-     "received": 1659,
+     "donations": 3334,
+     "received": 1746,
      "inClan": true
     },
     "#9YY2GCU28": {
