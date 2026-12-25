@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T13:24:10.453964+00:00",
+ "generated": "2026-12-25T14:15:34.923806+00:00",
  "clans": {
   "#LJVCL2R2": {
    "tag": "#LJVCL2R2",
@@ -7,7 +7,7 @@
    "level": 18,
    "points": 102050,
    "type": "inviteOnly",
-   "memberCount": 50,
+   "memberCount": 49,
    "warWins": 311,
    "warTies": 26,
    "warLosses": 164,
@@ -26,7 +26,7 @@
      "name": "Mr. Shadow",
      "role": "admin",
      "th": 19,
-     "trophies": 613,
+     "trophies": 653,
      "donations": 3580,
      "received": 3526,
      "rank": 1,
@@ -727,21 +727,6 @@
      "leagueTierIcon": "https://api-assets.clashofclans.com/leaguetiers/125/ieEdz9Mqbo7g9iJfXwTnIh7Iwz-37aPEmWma1ENEwXE.png"
     },
     {
-     "tag": "#R9RV8PYY8",
-     "name": "Tn. `OnyxOrhun_",
-     "role": "member",
-     "th": 9,
-     "trophies": 267,
-     "donations": 0,
-     "received": 0,
-     "rank": 48,
-     "capitalContributions": 0,
-     "league": "Unranked",
-     "leagueIcon": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
-     "leagueTier": "Barbarian League 4",
-     "leagueTierIcon": "https://api-assets.clashofclans.com/leaguetiers/125/CoTrW7nhyiNIDCI4WHUK-0BuhOxibwd_tfASdtmMWFE.png"
-    },
-    {
      "tag": "#GG0GQV8VG",
      "name": "Bull forger 303",
      "role": "admin",
@@ -749,7 +734,7 @@
      "trophies": 0,
      "donations": 0,
      "received": 0,
-     "rank": 49,
+     "rank": 48,
      "capitalContributions": 0,
      "league": "Unranked",
      "leagueIcon": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
@@ -764,7 +749,7 @@
      "trophies": 0,
      "donations": 122,
      "received": 0,
-     "rank": 50,
+     "rank": 49,
      "capitalContributions": 0,
      "league": "Unranked",
      "leagueIcon": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
@@ -776,32 +761,574 @@
  },
  "wars": {
   "#LJVCL2R2": {
-   "state": "notInWar",
-   "fetched": "2026-12-25T13:24:10.453964+00:00",
-   "size": null,
-   "perMember": null,
-   "prepStart": null,
-   "start": null,
-   "end": null,
+   "state": "preparation",
+   "fetched": "2026-12-25T14:15:34.923806+00:00",
+   "size": 30,
+   "perMember": 2,
+   "prepStart": "20261225T134011.000Z",
+   "start": "20261226T124011.000Z",
+   "end": "20261227T124011.000Z",
    "us": {
-    "tag": null,
-    "name": null,
-    "level": 0,
+    "tag": "#LJVCL2R2",
+    "name": "BIG COMBAT",
+    "level": 18,
     "stars": 0,
     "pct": 0.0,
     "attacks": 0,
-    "badge": "https://api-assets.clashofclans.com/badges/200/H39b_-WLZGtZVWQ0hqTkE-Tn2AaQnQWy_Iz4yBlvL0M.png",
-    "members": []
+    "badge": "https://api-assets.clashofclans.com/badges/200/CPOBwdCpXBgjvYC5Q315l4LRCIuW-qBjSIFHrLPIikQ.png",
+    "members": [
+     {
+      "tag": "#LYP2VCU28",
+      "name": "Mr. Shadow",
+      "th": 19,
+      "pos": 1,
+      "defended": 0,
+      "attacks": [],
+      "best": null
+     },
+     {
+      "tag": "#CL2CU8LY",
+      "name": "Trouble_Maker",
+      "th": 19,
+      "pos": 2,
+      "defended": 0,
+      "attacks": [],
+      "best": null
+     },
+     {
+      "tag": "#G9U8GCGYG",
+      "name": "Crownoside",
+      "th": 19,
+      "pos": 3,
+      "defended": 0,
+      "attacks": [],
+      "best": null
+     },
+     {
+      "tag": "#L0PYL0VCL",
+      "name": "Wan.",
+      "th": 19,
+      "pos": 4,
+      "defended": 0,
+      "attacks": [],
+      "best": null
+     },
+     {
+      "tag": "#LPQV2UJ",
+      "name": "Sudi Yampit 劉家揚",
+      "th": 19,
+      "pos": 5,
+      "defended": 0,
+      "attacks": [],
+      "best": null
+     },
+     {
+      "tag": "#99VR88UU2",
+      "name": "M R A",
+      "th": 19,
+      "pos": 6,
+      "defended": 0,
+      "attacks": [],
+      "best": null
+     },
+     {
+      "tag": "#Q90RPUQV9",
+      "name": "seint sizuqa",
+      "th": 18,
+      "pos": 7,
+      "defended": 0,
+      "attacks": [],
+      "best": null
+     },
+     {
+      "tag": "#L8UJC808U",
+      "name": "LYRAAA",
+      "th": 17,
+      "pos": 8,
+      "defended": 0,
+      "attacks": [],
+      "best": null
+     },
+     {
+      "tag": "#GLGG8YJVV",
+      "name": "CrownDisini",
+      "th": 17,
+      "pos": 9,
+      "defended": 0,
+      "attacks": [],
+      "best": null
+     },
+     {
+      "tag": "#GG0P929GL",
+      "name": "Bayanganmu",
+      "th": 17,
+      "pos": 10,
+      "defended": 0,
+      "attacks": [],
+      "best": null
+     },
+     {
+      "tag": "#92VCR9LU0",
+      "name": "M R A",
+      "th": 17,
+      "pos": 11,
+      "defended": 0,
+      "attacks": [],
+      "best": null
+     },
+     {
+      "tag": "#LYGGQQ2G2",
+      "name": "Domz",
+      "th": 15,
+      "pos": 12,
+      "defended": 0,
+      "attacks": [],
+      "best": null
+     },
+     {
+      "tag": "#8GQRCY0G0",
+      "name": "R-1Az",
+      "th": 15,
+      "pos": 13,
+      "defended": 0,
+      "attacks": [],
+      "best": null
+     },
+     {
+      "tag": "#QQPGPL02P",
+      "name": "Feit4N-QC",
+      "th": 15,
+      "pos": 14,
+      "defended": 0,
+      "attacks": [],
+      "best": null
+     },
+     {
+      "tag": "#LL8QVLQPL",
+      "name": "RIOINUL",
+      "th": 16,
+      "pos": 15,
+      "defended": 0,
+      "attacks": [],
+      "best": null
+     },
+     {
+      "tag": "#90QJ8QYCV",
+      "name": "Shanks",
+      "th": 15,
+      "pos": 16,
+      "defended": 0,
+      "attacks": [],
+      "best": null
+     },
+     {
+      "tag": "#9YY2GCU28",
+      "name": "M R A",
+      "th": 15,
+      "pos": 17,
+      "defended": 0,
+      "attacks": [],
+      "best": null
+     },
+     {
+      "tag": "#Y22RVPUC8",
+      "name": "Lemon",
+      "th": 14,
+      "pos": 18,
+      "defended": 0,
+      "attacks": [],
+      "best": null
+     },
+     {
+      "tag": "#2RJ98J2QP",
+      "name": "Andy Af",
+      "th": 14,
+      "pos": 19,
+      "defended": 0,
+      "attacks": [],
+      "best": null
+     },
+     {
+      "tag": "#2G9Q88CY0",
+      "name": "Dirfa Herrera",
+      "th": 14,
+      "pos": 20,
+      "defended": 0,
+      "attacks": [],
+      "best": null
+     },
+     {
+      "tag": "#PGGUUULU2",
+      "name": "M R A",
+      "th": 16,
+      "pos": 21,
+      "defended": 0,
+      "attacks": [],
+      "best": null
+     },
+     {
+      "tag": "#QR9VQ0P88",
+      "name": "L O T U S",
+      "th": 15,
+      "pos": 22,
+      "defended": 0,
+      "attacks": [],
+      "best": null
+     },
+     {
+      "tag": "#8PUP0Q0JU",
+      "name": "Mrc",
+      "th": 14,
+      "pos": 23,
+      "defended": 0,
+      "attacks": [],
+      "best": null
+     },
+     {
+      "tag": "#GCPUPGP8G",
+      "name": "Sudi Yampit 第二",
+      "th": 15,
+      "pos": 24,
+      "defended": 0,
+      "attacks": [],
+      "best": null
+     },
+     {
+      "tag": "#Y9GGYJ8U9",
+      "name": "R-2Az",
+      "th": 13,
+      "pos": 25,
+      "defended": 0,
+      "attacks": [],
+      "best": null
+     },
+     {
+      "tag": "#R8RGYVYG9",
+      "name": "IZAMLORD",
+      "th": 13,
+      "pos": 26,
+      "defended": 0,
+      "attacks": [],
+      "best": null
+     },
+     {
+      "tag": "#G8LU9UGQG",
+      "name": "Yandex",
+      "th": 12,
+      "pos": 27,
+      "defended": 0,
+      "attacks": [],
+      "best": null
+     },
+     {
+      "tag": "#R2G89P8PY",
+      "name": "Z E R O",
+      "th": 12,
+      "pos": 28,
+      "defended": 0,
+      "attacks": [],
+      "best": null
+     },
+     {
+      "tag": "#R2QRY2UVR",
+      "name": "IZAMLORD.354",
+      "th": 12,
+      "pos": 29,
+      "defended": 0,
+      "attacks": [],
+      "best": null
+     },
+     {
+      "tag": "#RY20UPUUL",
+      "name": "IZAMLORD.23",
+      "th": 11,
+      "pos": 30,
+      "defended": 0,
+      "attacks": [],
+      "best": null
+     }
+    ]
    },
    "them": {
-    "tag": null,
-    "name": null,
-    "level": 0,
+    "tag": "#2Q0908Q9Q",
+    "name": "Home",
+    "level": 11,
     "stars": 0,
     "pct": 0.0,
     "attacks": 0,
-    "badge": "https://api-assets.clashofclans.com/badges/200/H39b_-WLZGtZVWQ0hqTkE-Tn2AaQnQWy_Iz4yBlvL0M.png",
-    "members": []
+    "badge": "https://api-assets.clashofclans.com/badges/200/qVGpMWSNy_hnxbDR-oqVs4H2QT91YeHp96TYDC97V24.png",
+    "members": [
+     {
+      "tag": "#8GRLVU08L",
+      "name": "RO CHUN NUNG",
+      "th": 19,
+      "pos": 1,
+      "defended": 0,
+      "attacks": [],
+      "best": null
+     },
+     {
+      "tag": "#88UJLLC92",
+      "name": "LYNN",
+      "th": 19,
+      "pos": 2,
+      "defended": 0,
+      "attacks": [],
+      "best": null
+     },
+     {
+      "tag": "#2LQ2JVPR0",
+      "name": "mg",
+      "th": 19,
+      "pos": 3,
+      "defended": 0,
+      "attacks": [],
+      "best": null
+     },
+     {
+      "tag": "#Q92JQJ28J",
+      "name": "Demon Keeper",
+      "th": 19,
+      "pos": 4,
+      "defended": 0,
+      "attacks": [],
+      "best": null
+     },
+     {
+      "tag": "#QJGPUQQGJ",
+      "name": "Ryn✷",
+      "th": 19,
+      "pos": 5,
+      "defended": 0,
+      "attacks": [],
+      "best": null
+     },
+     {
+      "tag": "#2QUQUUJUY",
+      "name": "Blâĉk Môòń",
+      "th": 19,
+      "pos": 6,
+      "defended": 0,
+      "attacks": [],
+      "best": null
+     },
+     {
+      "tag": "#2V28CVPGL",
+      "name": "CT. Cherry",
+      "th": 19,
+      "pos": 7,
+      "defended": 0,
+      "attacks": [],
+      "best": null
+     },
+     {
+      "tag": "#Y98U0QP9",
+      "name": "Only In OhiO",
+      "th": 18,
+      "pos": 8,
+      "defended": 0,
+      "attacks": [],
+      "best": null
+     },
+     {
+      "tag": "#Q0PV9Y22R",
+      "name": "Jim",
+      "th": 18,
+      "pos": 9,
+      "defended": 0,
+      "attacks": [],
+      "best": null
+     },
+     {
+      "tag": "#2LLLV0Q8J",
+      "name": "Wyne Gyi",
+      "th": 16,
+      "pos": 10,
+      "defended": 0,
+      "attacks": [],
+      "best": null
+     },
+     {
+      "tag": "#2LC9PL089",
+      "name": "coc crazy man",
+      "th": 16,
+      "pos": 11,
+      "defended": 0,
+      "attacks": [],
+      "best": null
+     },
+     {
+      "tag": "#QQ2CRQJUV",
+      "name": "fadii1230@",
+      "th": 18,
+      "pos": 12,
+      "defended": 0,
+      "attacks": [],
+      "best": null
+     },
+     {
+      "tag": "#QVY08GVRU",
+      "name": "john",
+      "th": 17,
+      "pos": 13,
+      "defended": 0,
+      "attacks": [],
+      "best": null
+     },
+     {
+      "tag": "#GUPVRURCJ",
+      "name": "HUNTER",
+      "th": 17,
+      "pos": 14,
+      "defended": 0,
+      "attacks": [],
+      "best": null
+     },
+     {
+      "tag": "#ULRGJJGP",
+      "name": "htín línn ѕαn",
+      "th": 15,
+      "pos": 15,
+      "defended": 0,
+      "attacks": [],
+      "best": null
+     },
+     {
+      "tag": "#GQPLR0GJU",
+      "name": "Min Thu",
+      "th": 15,
+      "pos": 16,
+      "defended": 0,
+      "attacks": [],
+      "best": null
+     },
+     {
+      "tag": "#800YYQGLU",
+      "name": "NEVERMORE",
+      "th": 17,
+      "pos": 17,
+      "defended": 0,
+      "attacks": [],
+      "best": null
+     },
+     {
+      "tag": "#GCRVV9RYR",
+      "name": "Demon",
+      "th": 15,
+      "pos": 18,
+      "defended": 0,
+      "attacks": [],
+      "best": null
+     },
+     {
+      "tag": "#GVL9L8CQ0",
+      "name": "O Na Kyaw Din",
+      "th": 15,
+      "pos": 19,
+      "defended": 0,
+      "attacks": [],
+      "best": null
+     },
+     {
+      "tag": "#8QQ29YU2J",
+      "name": "MR.KYAW LAY",
+      "th": 16,
+      "pos": 20,
+      "defended": 0,
+      "attacks": [],
+      "best": null
+     },
+     {
+      "tag": "#G0CLC0VG2",
+      "name": "Ye' Thway",
+      "th": 14,
+      "pos": 21,
+      "defended": 0,
+      "attacks": [],
+      "best": null
+     },
+     {
+      "tag": "#L80YVCVY2",
+      "name": "ÑÈv€ŘΜØŘ€",
+      "th": 14,
+      "pos": 22,
+      "defended": 0,
+      "attacks": [],
+      "best": null
+     },
+     {
+      "tag": "#R0Q82J92P",
+      "name": "west lake",
+      "th": 14,
+      "pos": 23,
+      "defended": 0,
+      "attacks": [],
+      "best": null
+     },
+     {
+      "tag": "#YY0LL9LGJ",
+      "name": "Crazy Gamer",
+      "th": 14,
+      "pos": 24,
+      "defended": 0,
+      "attacks": [],
+      "best": null
+     },
+     {
+      "tag": "#8PP0UPUR2",
+      "name": "MR.DANGER",
+      "th": 15,
+      "pos": 25,
+      "defended": 0,
+      "attacks": [],
+      "best": null
+     },
+     {
+      "tag": "#R0R2PJC2J",
+      "name": "Mg Bo",
+      "th": 13,
+      "pos": 26,
+      "defended": 0,
+      "attacks": [],
+      "best": null
+     },
+     {
+      "tag": "#LJC9YYR8L",
+      "name": "Lighter",
+      "th": 13,
+      "pos": 27,
+      "defended": 0,
+      "attacks": [],
+      "best": null
+     },
+     {
+      "tag": "#GR0LLGYLC",
+      "name": "LHP",
+      "th": 12,
+      "pos": 28,
+      "defended": 0,
+      "attacks": [],
+      "best": null
+     },
+     {
+      "tag": "#R2Q2VYYUQ",
+      "name": "dama",
+      "th": 12,
+      "pos": 29,
+      "defended": 0,
+      "attacks": [],
+      "best": null
+     },
+     {
+      "tag": "#GRYUJ8QLV",
+      "name": "\" Naung Naung \"",
+      "th": 12,
+      "pos": 30,
+      "defended": 0,
+      "attacks": [],
+      "best": null
+     }
+    ]
    }
   }
  },
@@ -811,9 +1338,9 @@
    "start": "20261225T070000.000Z",
    "end": "20261228T070000.000Z",
    "totalLoot": null,
-   "raidsCompleted": 2,
-   "totalAttacks": 59,
-   "districtsDestroyed": 25,
+   "raidsCompleted": 4,
+   "totalAttacks": 95,
+   "districtsDestroyed": 36,
    "members": [
     {
      "tag": "#L8UJC808U",
@@ -837,6 +1364,13 @@
      "looted": 25121
     },
     {
+     "tag": "#99L829P0V",
+     "name": "Dandi DND",
+     "attacks": 6,
+     "limit": 6,
+     "looted": 22035
+    },
+    {
      "tag": "#2RJ98J2QP",
      "name": "Andy Af",
      "attacks": 6,
@@ -844,11 +1378,25 @@
      "looted": 24979
     },
     {
+     "tag": "#Y22RVPUC8",
+     "name": "Lemon",
+     "attacks": 6,
+     "limit": 6,
+     "looted": 25996
+    },
+    {
      "tag": "#PGGUUULU2",
      "name": "M R A",
      "attacks": 6,
      "limit": 6,
      "looted": 19582
+    },
+    {
+     "tag": "#90QJ8QYCV",
+     "name": "Shanks",
+     "attacks": 0,
+     "limit": 5,
+     "looted": 0
     },
     {
      "tag": "#8U0V2RV8",
@@ -863,6 +1411,13 @@
      "attacks": 2,
      "limit": 6,
      "looted": 12851
+    },
+    {
+     "tag": "#R9RV8PYY8",
+     "name": "Tn. `OnyxOrhun_",
+     "attacks": 6,
+     "limit": 6,
+     "looted": 24605
     },
     {
      "tag": "#LPQV2UJ",
@@ -886,11 +1441,39 @@
      "looted": 27922
     },
     {
+     "tag": "#L0PYL0VCL",
+     "name": "Wan.",
+     "attacks": 1,
+     "limit": 5,
+     "looted": 4610
+    },
+    {
+     "tag": "#8GQRCY0G0",
+     "name": "R-1Az",
+     "attacks": 5,
+     "limit": 6,
+     "looted": 26906
+    },
+    {
      "tag": "#92VCR9LU0",
      "name": "M R A",
      "attacks": 6,
      "limit": 6,
      "looted": 26645
+    },
+    {
+     "tag": "#G8LU9UGQG",
+     "name": "Yandex",
+     "attacks": 6,
+     "limit": 6,
+     "looted": 21886
+    },
+    {
+     "tag": "#QCYUP0Y0R",
+     "name": "NO PERMATUR COK",
+     "attacks": 6,
+     "limit": 6,
+     "looted": 22212
     }
    ]
   }
@@ -2644,6 +3227,13 @@
       "looted": 25121
      },
      {
+      "tag": "#99L829P0V",
+      "name": "Dandi DND",
+      "attacks": 6,
+      "limit": 6,
+      "looted": 22035
+     },
+     {
       "tag": "#2RJ98J2QP",
       "name": "Andy Af",
       "attacks": 6,
@@ -2651,11 +3241,25 @@
       "looted": 24979
      },
      {
+      "tag": "#Y22RVPUC8",
+      "name": "Lemon",
+      "attacks": 6,
+      "limit": 6,
+      "looted": 25996
+     },
+     {
       "tag": "#PGGUUULU2",
       "name": "M R A",
       "attacks": 6,
       "limit": 6,
       "looted": 19582
+     },
+     {
+      "tag": "#90QJ8QYCV",
+      "name": "Shanks",
+      "attacks": 0,
+      "limit": 5,
+      "looted": 0
      },
      {
       "tag": "#8U0V2RV8",
@@ -2670,6 +3274,13 @@
       "attacks": 2,
       "limit": 6,
       "looted": 12851
+     },
+     {
+      "tag": "#R9RV8PYY8",
+      "name": "Tn. `OnyxOrhun_",
+      "attacks": 6,
+      "limit": 6,
+      "looted": 24605
      },
      {
       "tag": "#LPQV2UJ",
@@ -2693,11 +3304,39 @@
       "looted": 27922
      },
      {
+      "tag": "#L0PYL0VCL",
+      "name": "Wan.",
+      "attacks": 1,
+      "limit": 5,
+      "looted": 4610
+     },
+     {
+      "tag": "#8GQRCY0G0",
+      "name": "R-1Az",
+      "attacks": 5,
+      "limit": 6,
+      "looted": 26906
+     },
+     {
       "tag": "#92VCR9LU0",
       "name": "M R A",
       "attacks": 6,
       "limit": 6,
       "looted": 26645
+     },
+     {
+      "tag": "#G8LU9UGQG",
+      "name": "Yandex",
+      "attacks": 6,
+      "limit": 6,
+      "looted": 21886
+     },
+     {
+      "tag": "#QCYUP0Y0R",
+      "name": "NO PERMATUR COK",
+      "attacks": 6,
+      "limit": 6,
+      "looted": 22212
      }
     ]
    }
@@ -2750,10 +3389,6 @@
     ]
    ],
    "changes": [
-    {
-     "ts": "2026-12-19T15:58:11.166801+00:00",
-     "text": "LEFT: WhyNot#07 (82R2229RU)"
-    },
     {
      "ts": "2026-12-19T16:36:24.720753+00:00",
      "text": "DON: Mr. Shadow 2641 -> 2721 (+80)"
@@ -3949,6 +4584,10 @@
     {
      "ts": "2026-12-25T13:24:10.453964+00:00",
      "text": "JOIN: Tn. `OnyxOrhun_ (R9RV8PYY8)"
+    },
+    {
+     "ts": "2026-12-25T14:15:34.923806+00:00",
+     "text": "LEFT: Tn. `OnyxOrhun_ (R9RV8PYY8)"
     }
    ],
    "warlogTried": true
@@ -82333,7 +82972,7 @@
      "cwlStars": 0,
      "donations": 0,
      "received": 0,
-     "inClan": true
+     "inClan": false
     }
    }
   },
