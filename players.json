@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T21:21:30.976572+00:00",
+ "generated": "2026-12-26T21:57:50.675724+00:00",
  "players": {
   "#99VR88UU2": {
    "tag": "#99VR88UU2",
@@ -15,7 +15,7 @@
    "role": "leader",
    "warPref": "in",
    "donations": 15475,
-   "received": 6686,
+   "received": 6718,
    "capital": 1655714,
    "league": "Unranked",
    "leagueIcon": "",
@@ -6732,13 +6732,13 @@
    "xp": 233,
    "trophies": 0,
    "best": 5354,
-   "warStars": 1975,
+   "warStars": 1978,
    "atkWins": 0,
    "defWins": 3,
    "role": "admin",
    "warPref": "in",
-   "donations": 3407,
-   "received": 4395,
+   "donations": 3439,
+   "received": 4487,
    "capital": 3269439,
    "league": "Titan League I",
    "leagueIcon": "https://api-assets.clashofclans.com/leagues/72/qVCZmeYH0lS7Gaa6YoB7LrNly7bfw7fV_d4Vp2CU-gk.png",
@@ -7390,10 +7390,10 @@
     {
      "name": "Nice and Tidy",
      "stars": 3,
-     "value": 4573,
+     "value": 4578,
      "target": 500,
      "info": "Remove 500 obstacles (trees, rocks, bushes)",
-     "completionInfo": "Total obstacles removed: 4573",
+     "completionInfo": "Total obstacles removed: 4578",
      "village": "home"
     },
     {
@@ -7507,10 +7507,10 @@
     {
      "name": "Heroic Heist",
      "stars": 3,
-     "value": 63457832,
+     "value": 63458902,
      "target": 1000000,
      "info": "Steal 1000000 Dark Elixir",
-     "completionInfo": "Total Dark Elixir looted: 63457832",
+     "completionInfo": "Total Dark Elixir looted: 63458902",
      "village": "home"
     },
     {
@@ -7543,10 +7543,10 @@
     {
      "name": "War Hero",
      "stars": 3,
-     "value": 1975,
+     "value": 1978,
      "target": 1000,
      "info": "Score 1000 Stars for your clan in Clan War battles",
-     "completionInfo": "Total Stars scored for clan in Clan War battles: 1975",
+     "completionInfo": "Total Stars scored for clan in Clan War battles: 1978",
      "village": "home"
     },
     {
@@ -7570,10 +7570,10 @@
     {
      "name": "Sharing is caring",
      "stars": 2,
-     "value": 8603,
+     "value": 8605,
      "target": 10000,
      "info": "Donate 10000 Spell storage capacity worth of Spells",
-     "completionInfo": "Total Spell capacity donated: 8603",
+     "completionInfo": "Total Spell capacity donated: 8605",
      "village": "home"
     },
     {
@@ -7678,10 +7678,10 @@
     {
      "name": "Well Seasoned",
      "stars": 3,
-     "value": 197530,
+     "value": 197570,
      "target": 50000,
      "info": "Earn 50000 points in Season Challenges",
-     "completionInfo": "Total Season Challenges points: 197530",
+     "completionInfo": "Total Season Challenges points: 197570",
      "village": "home"
     },
     {
@@ -7723,10 +7723,10 @@
     {
      "name": "Siege Sharer",
      "stars": 2,
-     "value": 1759,
+     "value": 1760,
      "target": 5000,
      "info": "Donate 5000 Siege Machines",
-     "completionInfo": "Total Siege Machines donated: 1759",
+     "completionInfo": "Total Siege Machines donated: 1760",
      "village": "home"
     },
     {
@@ -12753,6 +12753,11 @@
     },
     {
      "n": "Balloon Squad",
+     "l": 1,
+     "m": 3
+    },
+    {
+     "n": "Golem Witch Squad",
      "l": 1,
      "m": 3
     },
@@ -23226,12 +23231,12 @@
    "xp": 213,
    "trophies": 0,
    "best": 5027,
-   "warStars": 1478,
+   "warStars": 1483,
    "atkWins": 0,
    "defWins": 8,
    "role": "admin",
    "warPref": "in",
-   "donations": 3364,
+   "donations": 3456,
    "received": 1746,
    "capital": 1036903,
    "league": "Titan League I",
@@ -23864,10 +23869,10 @@
     {
      "name": "Nice and Tidy",
      "stars": 3,
-     "value": 3626,
+     "value": 3630,
      "target": 500,
      "info": "Remove 500 obstacles (trees, rocks, bushes)",
-     "completionInfo": "Total obstacles removed: 3626",
+     "completionInfo": "Total obstacles removed: 3630",
      "village": "home"
     },
     {
@@ -23963,10 +23968,10 @@
     {
      "name": "Friend in Need",
      "stars": 3,
-     "value": 132227,
+     "value": 132287,
      "target": 25000,
      "info": "Donate 25000 capacity worth of reinforcements to Clanmates",
-     "completionInfo": "Total capacity donated: 132227",
+     "completionInfo": "Total capacity donated: 132287",
      "village": "home"
     },
     {
@@ -23981,10 +23986,10 @@
     {
      "name": "Heroic Heist",
      "stars": 3,
-     "value": 31100700,
+     "value": 31102560,
      "target": 1000000,
      "info": "Steal 1000000 Dark Elixir",
-     "completionInfo": "Total Dark Elixir looted: 31100700",
+     "completionInfo": "Total Dark Elixir looted: 31102560",
      "village": "home"
     },
     {
@@ -24017,10 +24022,10 @@
     {
      "name": "War Hero",
      "stars": 3,
-     "value": 1478,
+     "value": 1483,
      "target": 1000,
      "info": "Score 1000 Stars for your clan in Clan War battles",
-     "completionInfo": "Total Stars scored for clan in Clan War battles: 1478",
+     "completionInfo": "Total Stars scored for clan in Clan War battles: 1483",
      "village": "home"
     },
     {
@@ -24044,10 +24049,10 @@
     {
      "name": "Sharing is caring",
      "stars": 2,
-     "value": 5140,
+     "value": 5142,
      "target": 10000,
      "info": "Donate 10000 Spell storage capacity worth of Spells",
-     "completionInfo": "Total Spell capacity donated: 5140",
+     "completionInfo": "Total Spell capacity donated: 5142",
      "village": "home"
     },
     {
@@ -24152,10 +24157,10 @@
     {
      "name": "Well Seasoned",
      "stars": 3,
-     "value": 142670,
+     "value": 142920,
      "target": 50000,
      "info": "Earn 50000 points in Season Challenges",
-     "completionInfo": "Total Season Challenges points: 142670",
+     "completionInfo": "Total Season Challenges points: 142920",
      "village": "home"
     },
     {
@@ -24197,10 +24202,10 @@
     {
      "name": "Siege Sharer",
      "stars": 2,
-     "value": 1631,
+     "value": 1632,
      "target": 5000,
      "info": "Donate 5000 Siege Machines",
-     "completionInfo": "Total Siege Machines donated: 1631",
+     "completionInfo": "Total Siege Machines donated: 1632",
      "village": "home"
     },
     {
