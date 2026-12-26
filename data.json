@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T10:11:38.787301+00:00",
+ "generated": "2026-12-26T10:48:31.614493+00:00",
  "clans": {
   "#LJVCL2R2": {
    "tag": "#LJVCL2R2",
@@ -43,7 +43,7 @@
      "th": 19,
      "trophies": 722,
      "donations": 3615,
-     "received": 3585,
+     "received": 3644,
      "rank": 2,
      "capitalContributions": 0,
      "league": "Unranked",
@@ -87,7 +87,7 @@
      "role": "admin",
      "th": 19,
      "trophies": 757,
-     "donations": 1507,
+     "donations": 1566,
      "received": 0,
      "rank": 5,
      "capitalContributions": 0,
@@ -732,7 +732,7 @@
  "wars": {
   "#LJVCL2R2": {
    "state": "preparation",
-   "fetched": "2026-12-26T10:11:38.787301+00:00",
+   "fetched": "2026-12-26T10:48:31.614493+00:00",
    "size": 30,
    "perMember": 2,
    "prepStart": "20261225T134011.000Z",
@@ -3459,10 +3459,6 @@
    "changes": [
     {
      "ts": "2026-12-20T03:59:38.310138+00:00",
-     "text": "DON: DEAN®PRO 235 -> 288 (+53)"
-    },
-    {
-     "ts": "2026-12-20T03:59:38.310138+00:00",
      "text": "DON: Shanks 0 -> 60 (+60)"
     },
     {
@@ -4656,6 +4652,10 @@
     {
      "ts": "2026-12-26T10:11:38.787301+00:00",
      "text": "DON: M R A 14727 -> 14789 (+62)"
+    },
+    {
+     "ts": "2026-12-26T10:48:31.614493+00:00",
+     "text": "DON: Trouble_Maker 1507 -> 1566 (+59)"
     }
    ],
    "warlogTried": true
@@ -82337,7 +82337,7 @@
      "wars": 6,
      "cwlStars": 0,
      "donations": 3615,
-     "received": 3585,
+     "received": 3644,
      "inClan": true
     },
     "#99VR88UU2": {
@@ -83293,7 +83293,7 @@
      "warAttacks": 2,
      "wars": 1,
      "cwlStars": 0,
-     "donations": 1507,
+     "donations": 1566,
      "received": 0,
      "inClan": true
     },
