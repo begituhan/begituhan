@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T01:39:13.123603+00:00",
+ "generated": "2026-12-26T02:26:45.277022+00:00",
  "clans": {
   "#LJVCL2R2": {
    "tag": "#LJVCL2R2",
@@ -42,7 +42,7 @@
      "role": "admin",
      "th": 19,
      "trophies": 323,
-     "donations": 5031,
+     "donations": 5091,
      "received": 4035,
      "rank": 2,
      "capitalContributions": 0,
@@ -163,7 +163,7 @@
      "th": 17,
      "trophies": 639,
      "donations": 3144,
-     "received": 548,
+     "received": 648,
      "rank": 10,
      "capitalContributions": 0,
      "league": "Unranked",
@@ -387,7 +387,7 @@
      "role": "admin",
      "th": 15,
      "trophies": 469,
-     "donations": 198,
+     "donations": 238,
      "received": 866,
      "rank": 25,
      "capitalContributions": 0,
@@ -431,7 +431,7 @@
      "name": "M R A",
      "role": "admin",
      "th": 16,
-     "trophies": 66,
+     "trophies": 94,
      "donations": 70,
      "received": 331,
      "rank": 28,
@@ -747,7 +747,7 @@
  "wars": {
   "#LJVCL2R2": {
    "state": "preparation",
-   "fetched": "2026-12-26T01:39:13.123603+00:00",
+   "fetched": "2026-12-26T02:26:45.277022+00:00",
    "size": 30,
    "perMember": 2,
    "prepStart": "20261225T134011.000Z",
@@ -1324,8 +1324,8 @@
    "end": "20261228T070000.000Z",
    "totalLoot": null,
    "raidsCompleted": 6,
-   "totalAttacks": 129,
-   "districtsDestroyed": 51,
+   "totalAttacks": 132,
+   "districtsDestroyed": 52,
    "members": [
     {
      "tag": "#L8UJC808U",
@@ -1473,6 +1473,13 @@
      "attacks": 6,
      "limit": 6,
      "looted": 24015
+    },
+    {
+     "tag": "#GUPV8JJ02",
+     "name": "Setya",
+     "attacks": 3,
+     "limit": 6,
+     "looted": 12493
     },
     {
      "tag": "#G8LU9UGQG",
@@ -3366,6 +3373,13 @@
       "looted": 24015
      },
      {
+      "tag": "#GUPV8JJ02",
+      "name": "Setya",
+      "attacks": 3,
+      "limit": 6,
+      "looted": 12493
+     },
+     {
       "tag": "#G8LU9UGQG",
       "name": "Yandex",
       "attacks": 6,
@@ -3430,14 +3444,6 @@
     ]
    ],
    "changes": [
-    {
-     "ts": "2026-12-20T01:10:23.225699+00:00",
-     "text": "DON: Azkar Bakugan™ 207 -> 219 (+12)"
-    },
-    {
-     "ts": "2026-12-20T01:10:23.225699+00:00",
-     "text": "DON: R-1Az 342 -> 395 (+53)"
-    },
     {
      "ts": "2026-12-20T01:10:23.225699+00:00",
      "text": "DON: Mrc 249 -> 314 (+65)"
@@ -4629,6 +4635,14 @@
     {
      "ts": "2026-12-26T01:39:13.123603+00:00",
      "text": "DON: IZAMLORD 687 -> 702 (+15)"
+    },
+    {
+     "ts": "2026-12-26T02:26:45.277022+00:00",
+     "text": "DON: Sudi Yampit 劉家揚 5031 -> 5091 (+60)"
+    },
+    {
+     "ts": "2026-12-26T02:26:45.277022+00:00",
+     "text": "DON: Shanks 198 -> 238 (+40)"
     }
    ],
    "warlogTried": true
@@ -82211,7 +82225,7 @@
      "warAttacks": 12,
      "wars": 6,
      "cwlStars": 0,
-     "donations": 5031,
+     "donations": 5091,
      "received": 4035,
      "inClan": true
     },
@@ -82289,7 +82303,7 @@
      "wars": 6,
      "cwlStars": 0,
      "donations": 3144,
-     "received": 548,
+     "received": 648,
      "inClan": true
     },
     "#Q90RPUQV9": {
@@ -83080,7 +83094,7 @@
      "warAttacks": 4,
      "wars": 2,
      "cwlStars": 0,
-     "donations": 198,
+     "donations": 238,
      "received": 866,
      "inClan": true
     },
