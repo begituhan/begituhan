@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T19:02:45.014105+00:00",
+ "generated": "2026-12-26T19:39:35.810988+00:00",
  "clans": {
   "#LJVCL2R2": {
    "tag": "#LJVCL2R2",
@@ -7,7 +7,7 @@
    "level": 18,
    "points": 104650,
    "type": "inviteOnly",
-   "memberCount": 50,
+   "memberCount": 49,
    "warWins": 311,
    "warTies": 26,
    "warLosses": 164,
@@ -206,9 +206,9 @@
      "name": "M R A",
      "role": "admin",
      "th": 17,
-     "trophies": 350,
+     "trophies": 390,
      "donations": 547,
-     "received": 1569,
+     "received": 1624,
      "rank": 13,
      "capitalContributions": 0,
      "league": "Unranked",
@@ -477,7 +477,7 @@
      "role": "admin",
      "th": 14,
      "trophies": 619,
-     "donations": 1936,
+     "donations": 1991,
      "received": 1881,
      "rank": 31,
      "capitalContributions": 0,
@@ -755,21 +755,6 @@
      "leagueIcon": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
      "leagueTier": "Unranked",
      "leagueTierIcon": "https://api-assets.clashofclans.com/leaguetiers/125/yyYo5DUFeFBZvmMEQh0ZxvG-1sUOZ_S3kDMB7RllXX0.png"
-    },
-    {
-     "tag": "#YC9JRV8UR",
-     "name": "KANG CIMOL",
-     "role": "member",
-     "th": 6,
-     "trophies": 0,
-     "donations": 0,
-     "received": 0,
-     "rank": 50,
-     "capitalContributions": 0,
-     "league": "Unranked",
-     "leagueIcon": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
-     "leagueTier": "Unranked",
-     "leagueTierIcon": "https://api-assets.clashofclans.com/leaguetiers/125/yyYo5DUFeFBZvmMEQh0ZxvG-1sUOZ_S3kDMB7RllXX0.png"
     }
    ]
   }
@@ -777,7 +762,7 @@
  "wars": {
   "#LJVCL2R2": {
    "state": "inWar",
-   "fetched": "2026-12-26T19:02:45.014105+00:00",
+   "fetched": "2026-12-26T19:39:35.810988+00:00",
    "size": 30,
    "perMember": 2,
    "prepStart": "20261225T134011.000Z",
@@ -787,9 +772,9 @@
     "tag": "#LJVCL2R2",
     "name": "BIG COMBAT",
     "level": 18,
-    "stars": 60,
-    "pct": 66.666664,
-    "attacks": 24,
+    "stars": 63,
+    "pct": 70.0,
+    "attacks": 25,
     "badge": "https://api-assets.clashofclans.com/badges/200/CPOBwdCpXBgjvYC5Q315l4LRCIuW-qBjSIFHrLPIikQ.png",
     "members": [
      {
@@ -1135,7 +1120,14 @@
       "th": 14,
       "pos": 19,
       "defended": 1,
-      "attacks": [],
+      "attacks": [
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 51,
+        "defender": "#GVL9L8CQ0"
+       }
+      ],
       "best": {
        "stars": 2,
        "pct": 59,
@@ -1661,9 +1653,13 @@
       "name": "O Na Kyaw Din",
       "th": 15,
       "pos": 19,
-      "defended": 0,
+      "defended": 1,
       "attacks": [],
-      "best": null
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#2RJ98J2QP"
+      }
      },
      {
       "tag": "#8QQ29YU2J",
@@ -1866,10 +1862,17 @@
    "start": "20261225T070000.000Z",
    "end": "20261228T070000.000Z",
    "totalLoot": null,
-   "raidsCompleted": 7,
-   "totalAttacks": 159,
-   "districtsDestroyed": 62,
+   "raidsCompleted": 8,
+   "totalAttacks": 171,
+   "districtsDestroyed": 66,
    "members": [
+    {
+     "tag": "#QQQ0LR9C9",
+     "name": "GLotus6",
+     "attacks": 6,
+     "limit": 6,
+     "looted": 19900
+    },
     {
      "tag": "#L8UJC808U",
      "name": "LYRAAA",
@@ -2065,6 +2068,13 @@
      "attacks": 1,
      "limit": 5,
      "looted": 2815
+    },
+    {
+     "tag": "#89R0UYP9C",
+     "name": "KANG GORENGAN",
+     "attacks": 6,
+     "limit": 6,
+     "looted": 20352
     },
     {
      "tag": "#QCYUP0Y0R",
@@ -3804,6 +3814,13 @@
     "totalLoot": null,
     "members": [
      {
+      "tag": "#QQQ0LR9C9",
+      "name": "GLotus6",
+      "attacks": 6,
+      "limit": 6,
+      "looted": 19900
+     },
+     {
       "tag": "#L8UJC808U",
       "name": "LYRAAA",
       "attacks": 6,
@@ -4000,6 +4017,13 @@
       "looted": 2815
      },
      {
+      "tag": "#89R0UYP9C",
+      "name": "KANG GORENGAN",
+      "attacks": 6,
+      "limit": 6,
+      "looted": 20352
+     },
+     {
       "tag": "#QCYUP0Y0R",
       "name": "NO PERMATUR COK",
       "attacks": 6,
@@ -4057,14 +4081,6 @@
     ]
    ],
    "changes": [
-    {
-     "ts": "2026-12-20T15:15:52.569777+00:00",
-     "text": "DON: CrownDisini 2258 -> 2352 (+94)"
-    },
-    {
-     "ts": "2026-12-20T16:52:03.036544+00:00",
-     "text": "DON: CrownDisini 2352 -> 2446 (+94)"
-    },
     {
      "ts": "2026-12-20T17:43:11.457557+00:00",
      "text": "DON: M R A 11255 -> 11514 (+259)"
@@ -5256,6 +5272,14 @@
     {
      "ts": "2026-12-26T19:02:45.014105+00:00",
      "text": "JOIN: KANG CIMOL (YC9JRV8UR)"
+    },
+    {
+     "ts": "2026-12-26T19:39:35.810988+00:00",
+     "text": "DON: Andy Af 1936 -> 1991 (+55)"
+    },
+    {
+     "ts": "2026-12-26T19:39:35.810988+00:00",
+     "text": "LEFT: KANG CIMOL (YC9JRV8UR)"
     }
    ],
    "warlogTried": true
@@ -83256,8 +83280,8 @@
        "tag": "#2RJ98J2QP",
        "name": "Andy Af",
        "th": 14,
-       "stars": 0,
-       "attacks": 0
+       "stars": 3,
+       "attacks": 1
       },
       {
        "tag": "#2G9Q88CY0",
@@ -83469,7 +83493,7 @@
      "wars": 6,
      "cwlStars": 0,
      "donations": 547,
-     "received": 1569,
+     "received": 1624,
      "inClan": true
     },
     "#LJLPV89UJ": {
@@ -83644,7 +83668,7 @@
      "warAttacks": 12,
      "wars": 6,
      "cwlStars": 0,
-     "donations": 1936,
+     "donations": 1991,
      "received": 1881,
      "inClan": true
     },
@@ -84152,7 +84176,7 @@
      "cwlStars": 0,
      "donations": 0,
      "received": 0,
-     "inClan": true
+     "inClan": false
     },
     "#LYGGQQ2G2": {
      "name": "Domz",
@@ -85016,7 +85040,7 @@
     "kind": "war",
     "end": "20261227T124011.000Z",
     "opponent": "Home",
-    "usStars": 60,
+    "usStars": 63,
     "themStars": 74,
     "size": 30,
     "perMember": 2,
@@ -85062,12 +85086,6 @@
       "name": "Lemon",
       "th": 14,
       "pos": 18
-     },
-     {
-      "tag": "#2RJ98J2QP",
-      "name": "Andy Af",
-      "th": 14,
-      "pos": 19
      },
      {
       "tag": "#PGGUUULU2",
@@ -85136,6 +85154,12 @@
       "name": "Feit4N-QC",
       "th": 15,
       "pos": 14
+     },
+     {
+      "tag": "#2RJ98J2QP",
+      "name": "Andy Af",
+      "th": 14,
+      "pos": 19
      },
      {
       "tag": "#QR9VQ0P88",
