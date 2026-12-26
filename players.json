@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T15:54:50.183346+00:00",
+ "generated": "2026-12-26T16:29:32.760733+00:00",
  "players": {
   "#99VR88UU2": {
    "tag": "#99VR88UU2",
@@ -9,12 +9,12 @@
    "xp": 227,
    "trophies": 888,
    "best": 5334,
-   "warStars": 1843,
+   "warStars": 1847,
    "atkWins": 0,
    "defWins": 0,
    "role": "leader",
    "warPref": "in",
-   "donations": 15386,
+   "donations": 15445,
    "received": 6624,
    "capital": 1655714,
    "league": "Unranked",
@@ -70,12 +70,12 @@
      "m": 90,
      "eq": [
       [
-       "Fireball",
-       27,
-       27
+       "Rage Gem",
+       18,
+       18
       ],
       [
-       "Eternal Tome",
+       "Life Gem",
        18,
        18
       ]
@@ -763,10 +763,10 @@
     {
      "name": "Friend in Need",
      "stars": 3,
-     "value": 163693,
+     "value": 163748,
      "target": 25000,
      "info": "Donate 25000 capacity worth of reinforcements to Clanmates",
-     "completionInfo": "Total capacity donated: 163693",
+     "completionInfo": "Total capacity donated: 163748",
      "village": "home"
     },
     {
@@ -781,10 +781,10 @@
     {
      "name": "Heroic Heist",
      "stars": 3,
-     "value": 62046692,
+     "value": 62048832,
      "target": 1000000,
      "info": "Steal 1000000 Dark Elixir",
-     "completionInfo": "Total Dark Elixir looted: 62046692",
+     "completionInfo": "Total Dark Elixir looted: 62048832",
      "village": "home"
     },
     {
@@ -817,10 +817,10 @@
     {
      "name": "War Hero",
      "stars": 3,
-     "value": 1843,
+     "value": 1847,
      "target": 1000,
      "info": "Score 1000 Stars for your clan in Clan War battles",
-     "completionInfo": "Total Stars scored for clan in Clan War battles: 1843",
+     "completionInfo": "Total Stars scored for clan in Clan War battles: 1847",
      "village": "home"
     },
     {
@@ -844,10 +844,10 @@
     {
      "name": "Sharing is caring",
      "stars": 2,
-     "value": 4850,
+     "value": 4854,
      "target": 10000,
      "info": "Donate 10000 Spell storage capacity worth of Spells",
-     "completionInfo": "Total Spell capacity donated: 4850",
+     "completionInfo": "Total Spell capacity donated: 4854",
      "village": "home"
     },
     {
@@ -1136,13 +1136,13 @@
    "xp": 236,
    "trophies": 737,
    "best": 5103,
-   "warStars": 1860,
+   "warStars": 1863,
    "atkWins": 0,
    "defWins": 0,
    "role": "admin",
    "warPref": "in",
    "donations": 3721,
-   "received": 3644,
+   "received": 3703,
    "capital": 4729191,
    "league": "Unranked",
    "leagueIcon": "",
@@ -1163,14 +1163,14 @@
      "m": 115,
      "eq": [
       [
-       "Spiky Ball",
-       27,
-       27
+       "Blizzard Axe",
+       29,
+       33
       ],
       [
-       "Earthquake Boots",
-       18,
-       18
+       "Snake Bracelet",
+       27,
+       27
       ]
      ]
     },
@@ -1180,14 +1180,14 @@
      "m": 115,
      "eq": [
       [
-       "Healer Puppet",
+       "Giant Arrow",
        18,
        18
       ],
       [
-       "Giant Arrow",
-       18,
-       18
+       "Action Figure",
+       27,
+       27
       ]
      ]
     },
@@ -1202,7 +1202,7 @@
        18
       ],
       [
-       "Eternal Tome",
+       "Life Gem",
        18,
        18
       ]
@@ -1248,14 +1248,14 @@
      "m": 30,
      "eq": [
       [
-       "Electro Fangs",
-       18,
-       18
-      ],
-      [
        "Rocket Backpack",
        27,
        27
+      ],
+      [
+       "Fire Heart",
+       18,
+       18
       ]
      ]
     }
@@ -1866,10 +1866,10 @@
     {
      "name": "Friend in Need",
      "stars": 3,
-     "value": 54250,
+     "value": 54300,
      "target": 25000,
      "info": "Donate 25000 capacity worth of reinforcements to Clanmates",
-     "completionInfo": "Total capacity donated: 54250",
+     "completionInfo": "Total capacity donated: 54300",
      "village": "home"
     },
     {
@@ -1884,10 +1884,10 @@
     {
      "name": "Heroic Heist",
      "stars": 3,
-     "value": 90885821,
+     "value": 90887091,
      "target": 1000000,
      "info": "Steal 1000000 Dark Elixir",
-     "completionInfo": "Total Dark Elixir looted: 90885821",
+     "completionInfo": "Total Dark Elixir looted: 90887091",
      "village": "home"
     },
     {
@@ -1920,10 +1920,10 @@
     {
      "name": "War Hero",
      "stars": 3,
-     "value": 1860,
+     "value": 1863,
      "target": 1000,
      "info": "Score 1000 Stars for your clan in Clan War battles",
-     "completionInfo": "Total Stars scored for clan in Clan War battles: 1860",
+     "completionInfo": "Total Stars scored for clan in Clan War battles: 1863",
      "village": "home"
     },
     {
@@ -2055,10 +2055,10 @@
     {
      "name": "Well Seasoned",
      "stars": 3,
-     "value": 210960,
+     "value": 211160,
      "target": 50000,
      "info": "Earn 50000 points in Season Challenges",
-     "completionInfo": "Total Season Challenges points: 210960",
+     "completionInfo": "Total Season Challenges points: 211160",
      "village": "home"
     },
     {
