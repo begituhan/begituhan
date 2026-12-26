@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T12:37:01.366039+00:00",
+ "generated": "2026-12-26T13:27:31.928628+00:00",
  "players": {
   "#99VR88UU2": {
    "tag": "#99VR88UU2",
@@ -4499,7 +4499,7 @@
    "xp": 222,
    "trophies": 757,
    "best": 4805,
-   "warStars": 1441,
+   "warStars": 1447,
    "atkWins": 0,
    "defWins": 0,
    "role": "admin",
@@ -5269,10 +5269,10 @@
     {
      "name": "Heroic Heist",
      "stars": 3,
-     "value": 86728559,
+     "value": 86731079,
      "target": 1000000,
      "info": "Steal 1000000 Dark Elixir",
-     "completionInfo": "Total Dark Elixir looted: 86728559",
+     "completionInfo": "Total Dark Elixir looted: 86731079",
      "village": "home"
     },
     {
@@ -5305,10 +5305,10 @@
     {
      "name": "War Hero",
      "stars": 3,
-     "value": 1441,
+     "value": 1447,
      "target": 1000,
      "info": "Score 1000 Stars for your clan in Clan War battles",
-     "completionInfo": "Total Stars scored for clan in Clan War battles: 1441",
+     "completionInfo": "Total Stars scored for clan in Clan War battles: 1447",
      "village": "home"
     },
     {
@@ -7856,10 +7856,10 @@
    "name": "LYRAAA",
    "th": 17,
    "thWeapon": 1,
-   "xp": 203,
+   "xp": 204,
    "trophies": 658,
    "best": 4458,
-   "warStars": 1320,
+   "warStars": 1326,
    "atkWins": 0,
    "defWins": 0,
    "role": "admin",
@@ -7886,14 +7886,14 @@
      "m": 115,
      "eq": [
       [
+       "Giant Gauntlet",
+       20,
+       27
+      ],
+      [
        "Blizzard Axe",
        11,
        33
-      ],
-      [
-       "Snake Bracelet",
-       27,
-       27
       ]
      ]
     },
@@ -7920,14 +7920,14 @@
      "m": 90,
      "eq": [
       [
-       "Rage Gem",
-       18,
-       18
-      ],
-      [
        "Fireball",
        27,
        27
+      ],
+      [
+       "Life Gem",
+       18,
+       18
       ]
      ]
     },
@@ -8005,7 +8005,7 @@
     },
     {
      "n": "Archer",
-     "l": 9,
+     "l": 10,
      "m": 15
     },
     {
@@ -8484,6 +8484,7 @@
    "siege": [],
    "pets": [],
    "super": [
+    "Super Wall Breaker",
     "Rocket Balloon"
    ],
    "ach": {},
@@ -8636,10 +8637,10 @@
     {
      "name": "Heroic Heist",
      "stars": 3,
-     "value": 65458717,
+     "value": 65460947,
      "target": 1000000,
      "info": "Steal 1000000 Dark Elixir",
-     "completionInfo": "Total Dark Elixir looted: 65458717",
+     "completionInfo": "Total Dark Elixir looted: 65460947",
      "village": "home"
     },
     {
@@ -8672,10 +8673,10 @@
     {
      "name": "War Hero",
      "stars": 3,
-     "value": 1320,
+     "value": 1326,
      "target": 1000,
      "info": "Score 1000 Stars for your clan in Clan War battles",
-     "completionInfo": "Total Stars scored for clan in Clan War battles: 1320",
+     "completionInfo": "Total Stars scored for clan in Clan War battles: 1326",
      "village": "home"
     },
     {
@@ -8843,10 +8844,10 @@
     {
      "name": "Superb Work",
      "stars": 3,
-     "value": 300,
+     "value": 301,
      "target": 250,
      "info": "Boost a Super Troop 250 times",
-     "completionInfo": "Total times Super Troops boosted: 300",
+     "completionInfo": "Total times Super Troops boosted: 301",
      "village": "home"
     },
     {
@@ -13429,7 +13430,7 @@
    "defWins": 0,
    "role": "member",
    "warPref": "in",
-   "donations": 408,
+   "donations": 491,
    "received": 125,
    "capital": 930556,
    "league": "Unranked",
@@ -13490,9 +13491,9 @@
        18
       ],
       [
-       "Fireball",
-       24,
-       27
+       "Eternal Tome",
+       17,
+       18
       ]
      ]
     },
@@ -13536,14 +13537,14 @@
      "m": 30,
      "eq": [
       [
-       "Rocket Backpack",
-       24,
+       "Revenge Deck",
+       8,
        27
       ],
       [
-       "Fire Heart",
-       17,
-       18
+       "Rocket Backpack",
+       24,
+       27
       ]
      ]
     }
@@ -13994,7 +13995,8 @@
    "siege": [],
    "pets": [],
    "super": [
-    "Super Minion"
+    "Super Barbarian",
+    "Rocket Balloon"
    ],
    "ach": {},
    "eqAll": [],
@@ -14146,10 +14148,10 @@
     {
      "name": "Heroic Heist",
      "stars": 3,
-     "value": 54192355,
+     "value": 54193495,
      "target": 1000000,
      "info": "Steal 1000000 Dark Elixir",
-     "completionInfo": "Total Dark Elixir looted: 54192355",
+     "completionInfo": "Total Dark Elixir looted: 54193495",
      "village": "home"
     },
     {
@@ -14353,10 +14355,10 @@
     {
      "name": "Superb Work",
      "stars": 3,
-     "value": 336,
+     "value": 338,
      "target": 250,
      "info": "Boost a Super Troop 250 times",
-     "completionInfo": "Total times Super Troops boosted: 336",
+     "completionInfo": "Total times Super Troops boosted: 338",
      "village": "home"
     },
     {
@@ -23229,14 +23231,14 @@
    "xp": 166,
    "trophies": 518,
    "best": 4594,
-   "warStars": 591,
+   "warStars": 594,
    "atkWins": 0,
    "defWins": 0,
    "role": "admin",
    "warPref": "in",
    "donations": 960,
    "received": 925,
-   "capital": 680392,
+   "capital": 715392,
    "league": "Unranked",
    "leagueIcon": "",
    "leagueTier": "Titan League 25",
@@ -23440,7 +23442,7 @@
     },
     {
      "n": "Witch",
-     "l": 5,
+     "l": 6,
      "m": 9
     },
     {
@@ -23946,10 +23948,10 @@
     {
      "name": "Heroic Heist",
      "stars": 3,
-     "value": 21560541,
+     "value": 21561341,
      "target": 1000000,
      "info": "Steal 1000000 Dark Elixir",
-     "completionInfo": "Total Dark Elixir looted: 21560541",
+     "completionInfo": "Total Dark Elixir looted: 21561341",
      "village": "home"
     },
     {
@@ -23982,10 +23984,10 @@
     {
      "name": "War Hero",
      "stars": 2,
-     "value": 591,
+     "value": 594,
      "target": 1000,
      "info": "Score 1000 Stars for your clan in Clan War battles",
-     "completionInfo": "Total Stars scored for clan in Clan War battles: 591",
+     "completionInfo": "Total Stars scored for clan in Clan War battles: 594",
      "village": "home"
     },
     {
@@ -24117,10 +24119,10 @@
     {
      "name": "Well Seasoned",
      "stars": 3,
-     "value": 130400,
+     "value": 130500,
      "target": 50000,
      "info": "Earn 50000 points in Season Challenges",
-     "completionInfo": "Total Season Challenges points: 130400",
+     "completionInfo": "Total Season Challenges points: 130500",
      "village": "home"
     },
     {
@@ -24171,19 +24173,19 @@
     {
      "name": "Aggressive Capitalism",
      "stars": 2,
-     "value": 477765,
+     "value": 487980,
      "target": 1000000,
      "info": "Loot 1000000 Capital Gold during Raid attacks",
-     "completionInfo": "Total Capital Gold looted: 477765",
+     "completionInfo": "Total Capital Gold looted: 487980",
      "village": "clanCapital"
     },
     {
      "name": "Most Valuable Clanmate",
      "stars": 2,
-     "value": 680392,
+     "value": 715392,
      "target": 2000000,
      "info": "Contribute 2000000 Capital Gold to upgrades in the Clan Capital",
-     "completionInfo": "Total Capital Gold contributed: 680392",
+     "completionInfo": "Total Capital Gold contributed: 715392",
      "village": "clanCapital"
     },
     {
@@ -25359,15 +25361,15 @@
    "th": 15,
    "thWeapon": 1,
    "xp": 176,
-   "trophies": 469,
+   "trophies": 478,
    "best": 3511,
-   "warStars": 1118,
+   "warStars": 1124,
    "atkWins": 0,
    "defWins": 0,
    "role": "admin",
    "warPref": "in",
    "donations": 238,
-   "received": 866,
+   "received": 949,
    "capital": 531540,
    "league": "Unranked",
    "leagueIcon": "",
@@ -26030,10 +26032,10 @@
     {
      "name": "Heroic Heist",
      "stars": 3,
-     "value": 16836010,
+     "value": 16837570,
      "target": 1000000,
      "info": "Steal 1000000 Dark Elixir",
-     "completionInfo": "Total Dark Elixir looted: 16836010",
+     "completionInfo": "Total Dark Elixir looted: 16837570",
      "village": "home"
     },
     {
@@ -26066,10 +26068,10 @@
     {
      "name": "War Hero",
      "stars": 3,
-     "value": 1118,
+     "value": 1124,
      "target": 1000,
      "info": "Score 1000 Stars for your clan in Clan War battles",
-     "completionInfo": "Total Stars scored for clan in Clan War battles: 1118",
+     "completionInfo": "Total Stars scored for clan in Clan War battles: 1124",
      "village": "home"
     },
     {
@@ -26201,10 +26203,10 @@
     {
      "name": "Well Seasoned",
      "stars": 3,
-     "value": 104680,
+     "value": 104930,
      "target": 50000,
      "info": "Earn 50000 points in Season Challenges",
-     "completionInfo": "Total Season Challenges points: 104680",
+     "completionInfo": "Total Season Challenges points: 104930",
      "village": "home"
     },
     {
@@ -41503,7 +41505,7 @@
     },
     {
      "n": "Log Launcher",
-     "l": 2,
+     "l": 3,
      "m": 6
     },
     {
