@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T15:17:00.172657+00:00",
+ "generated": "2026-12-26T15:54:50.183346+00:00",
  "clans": {
   "#LJVCL2R2": {
    "tag": "#LJVCL2R2",
@@ -27,7 +27,7 @@
      "role": "leader",
      "th": 19,
      "trophies": 888,
-     "donations": 15259,
+     "donations": 15386,
      "received": 6624,
      "rank": 1,
      "capitalContributions": 0,
@@ -42,7 +42,7 @@
      "role": "admin",
      "th": 19,
      "trophies": 737,
-     "donations": 3671,
+     "donations": 3721,
      "received": 3644,
      "rank": 2,
      "capitalContributions": 0,
@@ -73,7 +73,7 @@
      "th": 19,
      "trophies": 789,
      "donations": 1779,
-     "received": 2711,
+     "received": 2838,
      "rank": 4,
      "capitalContributions": 0,
      "league": "Unranked",
@@ -371,7 +371,7 @@
      "name": "Feit4N-QC",
      "role": "admin",
      "th": 15,
-     "trophies": 518,
+     "trophies": 537,
      "donations": 960,
      "received": 925,
      "rank": 24,
@@ -403,7 +403,7 @@
      "th": 15,
      "trophies": 478,
      "donations": 238,
-     "received": 949,
+     "received": 999,
      "rank": 26,
      "capitalContributions": 0,
      "league": "Unranked",
@@ -491,7 +491,7 @@
      "name": "Mrc",
      "role": "member",
      "th": 14,
-     "trophies": 198,
+     "trophies": 208,
      "donations": 381,
      "received": 282,
      "rank": 32,
@@ -762,7 +762,7 @@
  "wars": {
   "#LJVCL2R2": {
    "state": "inWar",
-   "fetched": "2026-12-26T15:17:00.172657+00:00",
+   "fetched": "2026-12-26T15:54:50.183346+00:00",
    "size": 30,
    "perMember": 2,
    "prepStart": "20261225T134011.000Z",
@@ -772,9 +772,9 @@
     "tag": "#LJVCL2R2",
     "name": "BIG COMBAT",
     "level": 18,
-    "stars": 44,
-    "pct": 49.7,
-    "attacks": 16,
+    "stars": 49,
+    "pct": 56.166668,
+    "attacks": 18,
     "badge": "https://api-assets.clashofclans.com/badges/200/CPOBwdCpXBgjvYC5Q315l4LRCIuW-qBjSIFHrLPIikQ.png",
     "members": [
      {
@@ -959,7 +959,7 @@
       "name": "Domz",
       "th": 15,
       "pos": 12,
-      "defended": 0,
+      "defended": 1,
       "attacks": [
        {
         "stars": 3,
@@ -968,14 +968,18 @@
         "defender": "#QQ2CRQJUV"
        }
       ],
-      "best": null
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#800YYQGLU"
+      }
      },
      {
       "tag": "#8GQRCY0G0",
       "name": "R-1Az",
       "th": 15,
       "pos": 13,
-      "defended": 0,
+      "defended": 1,
       "attacks": [
        {
         "stars": 2,
@@ -990,7 +994,11 @@
         "defender": "#QVY08GVRU"
        }
       ],
-      "best": null
+      "best": {
+       "stars": 2,
+       "pct": 96,
+       "attacker": "#800YYQGLU"
+      }
      },
      {
       "tag": "#QQPGPL02P",
@@ -1083,18 +1091,39 @@
       "name": "Dirfa Herrera",
       "th": 14,
       "pos": 20,
-      "defended": 0,
-      "attacks": [],
-      "best": null
+      "defended": 1,
+      "attacks": [
+       {
+        "stars": 2,
+        "pct": 94,
+        "order": 36,
+        "defender": "#8QQ29YU2J"
+       },
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 38,
+        "defender": "#L80YVCVY2"
+       }
+      ],
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#8QQ29YU2J"
+      }
      },
      {
       "tag": "#PGGUUULU2",
       "name": "M R A",
       "th": 16,
       "pos": 21,
-      "defended": 0,
+      "defended": 1,
       "attacks": [],
-      "best": null
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#8QQ29YU2J"
+      }
      },
      {
       "tag": "#QR9VQ0P88",
@@ -1114,16 +1143,20 @@
       "name": "Mrc",
       "th": 14,
       "pos": 23,
-      "defended": 0,
+      "defended": 1,
       "attacks": [],
-      "best": null
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#8PP0UPUR2"
+      }
      },
      {
       "tag": "#GCPUPGP8G",
       "name": "Sudi Yampit 第二",
       "th": 15,
       "pos": 24,
-      "defended": 0,
+      "defended": 1,
       "attacks": [
        {
         "stars": 3,
@@ -1138,7 +1171,11 @@
         "defender": "#8PP0UPUR2"
        }
       ],
-      "best": null
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#8PP0UPUR2"
+      }
      },
      {
       "tag": "#Y9GGYJ8U9",
@@ -1227,9 +1264,9 @@
     "tag": "#2Q0908Q9Q",
     "name": "Home",
     "level": 11,
-    "stars": 48,
-    "pct": 54.233334,
-    "attacks": 17,
+    "stars": 65,
+    "pct": 74.1,
+    "attacks": 23,
     "badge": "https://api-assets.clashofclans.com/badges/200/qVGpMWSNy_hnxbDR-oqVs4H2QT91YeHp96TYDC97V24.png",
     "members": [
      {
@@ -1498,7 +1535,20 @@
       "th": 17,
       "pos": 17,
       "defended": 0,
-      "attacks": [],
+      "attacks": [
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 40,
+        "defender": "#LYGGQQ2G2"
+       },
+       {
+        "stars": 2,
+        "pct": 96,
+        "order": 41,
+        "defender": "#8GQRCY0G0"
+       }
+      ],
       "best": null
      },
      {
@@ -1528,9 +1578,26 @@
       "name": "MR.KYAW LAY",
       "th": 16,
       "pos": 20,
-      "defended": 0,
-      "attacks": [],
-      "best": null
+      "defended": 1,
+      "attacks": [
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 34,
+        "defender": "#2G9Q88CY0"
+       },
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 35,
+        "defender": "#PGGUUULU2"
+       }
+      ],
+      "best": {
+       "stars": 2,
+       "pct": 94,
+       "attacker": "#2G9Q88CY0"
+      }
      },
      {
       "tag": "#G0CLC0VG2",
@@ -1553,7 +1620,7 @@
       "name": "ÑÈv€ŘΜØŘ€",
       "th": 14,
       "pos": 22,
-      "defended": 0,
+      "defended": 1,
       "attacks": [
        {
         "stars": 3,
@@ -1562,7 +1629,11 @@
         "defender": "#QR9VQ0P88"
        }
       ],
-      "best": null
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#2G9Q88CY0"
+      }
      },
      {
       "tag": "#R0Q82J92P",
@@ -1592,7 +1663,20 @@
       "th": 15,
       "pos": 25,
       "defended": 1,
-      "attacks": [],
+      "attacks": [
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 37,
+        "defender": "#GCPUPGP8G"
+       },
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 39,
+        "defender": "#8PUP0Q0JU"
+       }
+      ],
       "best": {
        "stars": 3,
        "pct": 100,
@@ -3862,14 +3946,6 @@
    ],
    "changes": [
     {
-     "ts": "2026-12-20T12:43:23.430151+00:00",
-     "text": "JOIN: ㅤ ㅤ ㅤㅤ ㅤㅤㅤ (LR0Y0LCV2)"
-    },
-    {
-     "ts": "2026-12-20T12:43:23.430151+00:00",
-     "text": "DON: R-1Az 170 -> 314 (+144)"
-    },
-    {
      "ts": "2026-12-20T13:33:53.885097+00:00",
      "text": "LEFT: ㅤ ㅤ ㅤㅤ ㅤㅤㅤ (LR0Y0LCV2)"
     },
@@ -5060,6 +5136,14 @@
     {
      "ts": "2026-12-26T15:17:00.172657+00:00",
      "text": "DON: M R A 217 -> 322 (+105)"
+    },
+    {
+     "ts": "2026-12-26T15:54:50.183346+00:00",
+     "text": "DON: M R A 15259 -> 15386 (+127)"
+    },
+    {
+     "ts": "2026-12-26T15:54:50.183346+00:00",
+     "text": "DON: Mr. Shadow 3671 -> 3721 (+50)"
     }
    ],
    "warlogTried": true
@@ -82963,8 +83047,8 @@
        "tag": "#2G9Q88CY0",
        "name": "Dirfa Herrera",
        "th": 14,
-       "stars": 0,
-       "attacks": 0
+       "stars": 5,
+       "attacks": 2
       },
       {
        "tag": "#PGGUUULU2",
@@ -83047,7 +83131,7 @@
      "warAttacks": 12,
      "wars": 6,
      "cwlStars": 0,
-     "donations": 3671,
+     "donations": 3721,
      "received": 3644,
      "inClan": true
     },
@@ -83058,7 +83142,7 @@
      "warAttacks": 12,
      "wars": 6,
      "cwlStars": 0,
-     "donations": 15259,
+     "donations": 15386,
      "received": 6624,
      "inClan": true
     },
@@ -83103,7 +83187,7 @@
      "wars": 6,
      "cwlStars": 0,
      "donations": 1779,
-     "received": 2711,
+     "received": 2838,
      "inClan": true
     },
     "#8L8U0RVU2": {
@@ -83939,7 +84023,7 @@
      "wars": 2,
      "cwlStars": 0,
      "donations": 238,
-     "received": 949,
+     "received": 999,
      "inClan": true
     },
     "#LR0Y0LCV2": {
@@ -84716,8 +84800,8 @@
     "kind": "war",
     "end": "20261227T124011.000Z",
     "opponent": "Home",
-    "usStars": 44,
-    "themStars": 48,
+    "usStars": 49,
+    "themStars": 65,
     "size": 30,
     "perMember": 2,
     "zero": [
@@ -84786,12 +84870,6 @@
       "name": "Andy Af",
       "th": 14,
       "pos": 19
-     },
-     {
-      "tag": "#2G9Q88CY0",
-      "name": "Dirfa Herrera",
-      "th": 14,
-      "pos": 20
      },
      {
       "tag": "#PGGUUULU2",
