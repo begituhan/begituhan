@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T08:55:42.331707+00:00",
+ "generated": "2026-12-26T09:32:40.940351+00:00",
  "clans": {
   "#LJVCL2R2": {
    "tag": "#LJVCL2R2",
@@ -251,7 +251,7 @@
      "name": "Domz",
      "role": "admin",
      "th": 15,
-     "trophies": 280,
+     "trophies": 294,
      "donations": 17,
      "received": 485,
      "rank": 16,
@@ -386,7 +386,7 @@
      "name": "DF • DOMZ 2",
      "role": "member",
      "th": 15,
-     "trophies": 479,
+     "trophies": 519,
      "donations": 99,
      "received": 325,
      "rank": 25,
@@ -732,7 +732,7 @@
  "wars": {
   "#LJVCL2R2": {
    "state": "preparation",
-   "fetched": "2026-12-26T08:55:42.331707+00:00",
+   "fetched": "2026-12-26T09:32:40.940351+00:00",
    "size": 30,
    "perMember": 2,
    "prepStart": "20261225T134011.000Z",
@@ -1308,9 +1308,9 @@
    "start": "20261225T070000.000Z",
    "end": "20261228T070000.000Z",
    "totalLoot": null,
-   "raidsCompleted": 6,
-   "totalAttacks": 138,
-   "districtsDestroyed": 53,
+   "raidsCompleted": 7,
+   "totalAttacks": 145,
+   "districtsDestroyed": 55,
    "members": [
     {
      "tag": "#L8UJC808U",
@@ -1329,9 +1329,9 @@
     {
      "tag": "#QL9R98L9G",
      "name": "DF • DOMZ 3",
-     "attacks": 1,
+     "attacks": 6,
      "limit": 6,
-     "looted": 1200
+     "looted": 28678
     },
     {
      "tag": "#CL2CU8LY",
@@ -1360,6 +1360,13 @@
      "attacks": 6,
      "limit": 6,
      "looted": 25996
+    },
+    {
+     "tag": "#Q9QYR99GU",
+     "name": "DF • DOMZ 2",
+     "attacks": 2,
+     "limit": 6,
+     "looted": 3958
     },
     {
      "tag": "#PGGUUULU2",
@@ -3234,9 +3241,9 @@
      {
       "tag": "#QL9R98L9G",
       "name": "DF • DOMZ 3",
-      "attacks": 1,
+      "attacks": 6,
       "limit": 6,
-      "looted": 1200
+      "looted": 28678
      },
      {
       "tag": "#CL2CU8LY",
@@ -3265,6 +3272,13 @@
       "attacks": 6,
       "limit": 6,
       "looted": 25996
+     },
+     {
+      "tag": "#Q9QYR99GU",
+      "name": "DF • DOMZ 2",
+      "attacks": 2,
+      "limit": 6,
+      "looted": 3958
      },
      {
       "tag": "#PGGUUULU2",
