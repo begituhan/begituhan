@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T12:11:11.754490+00:00",
+ "generated": "2026-12-27T13:06:23.108483+00:00",
  "clans": {
   "#LJVCL2R2": {
    "tag": "#LJVCL2R2",
@@ -9,7 +9,7 @@
    "type": "inviteOnly",
    "memberCount": 50,
    "warWins": 311,
-   "warTies": 26,
+   "warTies": 27,
    "warLosses": 164,
    "warWinStreak": 27,
    "warFrequency": "always",
@@ -58,7 +58,7 @@
      "th": 19,
      "trophies": 471,
      "donations": 5121,
-     "received": 4129,
+     "received": 4223,
      "rank": 3,
      "capitalContributions": 0,
      "league": "Titan League I",
@@ -102,7 +102,7 @@
      "role": "admin",
      "th": 19,
      "trophies": 757,
-     "donations": 1734,
+     "donations": 1769,
      "received": 0,
      "rank": 6,
      "capitalContributions": 0,
@@ -191,9 +191,9 @@
      "name": "seint sizuqa",
      "role": "admin",
      "th": 18,
-     "trophies": 246,
-     "donations": 591,
-     "received": 1142,
+     "trophies": 395,
+     "donations": 641,
+     "received": 1201,
      "rank": 12,
      "capitalContributions": 0,
      "league": "Titan League I",
@@ -222,7 +222,7 @@
      "role": "member",
      "th": 15,
      "trophies": 483,
-     "donations": 782,
+     "donations": 893,
      "received": 208,
      "rank": 14,
      "capitalContributions": 0,
@@ -267,7 +267,7 @@
      "role": "admin",
      "th": 19,
      "trophies": 0,
-     "donations": 618,
+     "donations": 628,
      "received": 824,
      "rank": 17,
      "capitalContributions": 0,
@@ -296,7 +296,7 @@
      "name": "Shogun125",
      "role": "member",
      "th": 16,
-     "trophies": 489,
+     "trophies": 497,
      "donations": 343,
      "received": 259,
      "rank": 19,
@@ -418,7 +418,7 @@
      "th": 15,
      "trophies": 478,
      "donations": 239,
-     "received": 1245,
+     "received": 1298,
      "rank": 27,
      "capitalContributions": 0,
      "league": "Unranked",
@@ -776,8 +776,8 @@
  },
  "wars": {
   "#LJVCL2R2": {
-   "state": "inWar",
-   "fetched": "2026-12-27T12:11:11.754490+00:00",
+   "state": "warEnded",
+   "fetched": "2026-12-27T13:06:23.108483+00:00",
    "size": 30,
    "perMember": 2,
    "prepStart": "20261225T134011.000Z",
@@ -789,7 +789,7 @@
     "level": 18,
     "stars": 90,
     "pct": 100.0,
-    "attacks": 43,
+    "attacks": 44,
     "badge": "https://api-assets.clashofclans.com/badges/200/CPOBwdCpXBgjvYC5Q315l4LRCIuW-qBjSIFHrLPIikQ.png",
     "members": [
      {
@@ -941,7 +941,14 @@
       "th": 18,
       "pos": 7,
       "defended": 2,
-      "attacks": [],
+      "attacks": [
+       {
+        "stars": 1,
+        "pct": 68,
+        "order": 97,
+        "defender": "#Y98U0QP9"
+       }
+      ],
       "best": {
        "stars": 3,
        "pct": 100,
@@ -1662,7 +1669,7 @@
       "name": "Only In OhiO",
       "th": 18,
       "pos": 8,
-      "defended": 1,
+      "defended": 2,
       "attacks": [],
       "best": {
        "stars": 3,
@@ -3424,20 +3431,6 @@
     "source": "warlog"
    },
    {
-    "id": "20251120T151412.000Z",
-    "end": "20251120T151412.000Z",
-    "opponent": "C-Money Clan",
-    "size": 5,
-    "perMember": 2,
-    "usStars": 15,
-    "usPct": 100.0,
-    "themStars": 14,
-    "themPct": 94.6,
-    "result": "menang",
-    "members": [],
-    "source": "warlog"
-   },
-   {
     "id": "20251122T165035.000Z",
     "end": "20251122T165035.000Z",
     "opponent": "الملوك",
@@ -4192,6 +4185,20 @@
     "result": "seri",
     "members": [],
     "source": "warlog"
+   },
+   {
+    "id": "20261227T124012.000Z",
+    "end": "20261227T124012.000Z",
+    "opponent": "Home",
+    "size": 30,
+    "perMember": 2,
+    "usStars": 90,
+    "usPct": 100.0,
+    "themStars": 90,
+    "themPct": 100.0,
+    "result": "seri",
+    "members": [],
+    "source": "warlog"
    }
   ]
  },
@@ -4501,11 +4508,11 @@
     ],
     [
      "R-1Az",
-     2530
+     2641
     ],
     [
      "Trouble_Maker",
-     1576
+     1641
     ],
     [
      "CrownDisini",
@@ -4537,22 +4544,6 @@
     ]
    ],
    "changes": [
-    {
-     "ts": "2026-12-21T06:47:21.138179+00:00",
-     "text": "DON: 天堂YMIR 2396 -> 2514 (+118)"
-    },
-    {
-     "ts": "2026-12-21T06:47:21.138179+00:00",
-     "text": "DON: R-1Az 830 -> 967 (+137)"
-    },
-    {
-     "ts": "2026-12-21T06:47:21.138179+00:00",
-     "text": "DON: CrownDisini 2540 -> 2609 (+69)"
-    },
-    {
-     "ts": "2026-12-21T09:16:01.338474+00:00",
-     "text": "DON: R-1Az 967 -> 984 (+17)"
-    },
     {
      "ts": "2026-12-21T09:16:01.338474+00:00",
      "text": "DON: CrownDisini 2609 -> 2639 (+30)"
@@ -5736,380 +5727,28 @@
     {
      "ts": "2026-12-27T12:11:11.754490+00:00",
      "text": "DON: Trouble_Maker 1704 -> 1734 (+30)"
+    },
+    {
+     "ts": "2026-12-27T13:06:23.108483+00:00",
+     "text": "DON: Trouble_Maker 1734 -> 1769 (+35)"
+    },
+    {
+     "ts": "2026-12-27T13:06:23.108483+00:00",
+     "text": "DON: seint sizuqa 591 -> 641 (+50)"
+    },
+    {
+     "ts": "2026-12-27T13:06:23.108483+00:00",
+     "text": "DON: R-1Az 782 -> 893 (+111)"
+    },
+    {
+     "ts": "2026-12-27T13:06:23.108483+00:00",
+     "text": "DON: Azkar Bakugan™ 618 -> 628 (+10)"
     }
    ],
    "warlogTried": true
   }
  },
  "history": [
-  {
-   "ts": "2026-12-16T00:45:15.988246+00:00",
-   "clanTag": "#LJVCL2R2",
-   "memberCount": 45,
-   "points": 94800,
-   "members_snapshot": [
-    [
-     "#LYP2VCU28",
-     "Mr. Shadow",
-     19,
-     2056,
-     2358,
-     350
-    ],
-    [
-     "#9UCPCYGR2",
-     "DamSatoru",
-     19,
-     1226,
-     2797,
-     192
-    ],
-    [
-     "#LPQV2UJ",
-     "Sudi Yampit 劉家揚",
-     19,
-     3333,
-     2078,
-     183
-    ],
-    [
-     "#99VR88UU2",
-     "M R A",
-     19,
-     8789,
-     3990,
-     177
-    ],
-    [
-     "#8L8U0RVU2",
-     "天堂YMIR",
-     18,
-     1665,
-     1604,
-     0
-    ],
-    [
-     "#G9U8GCGYG",
-     "Crownoside",
-     19,
-     1003,
-     1428,
-     0
-    ],
-    [
-     "#L0PYL0VCL",
-     "Wan.",
-     19,
-     512,
-     1434,
-     421
-    ],
-    [
-     "#L8UJC808U",
-     "LYRAAA",
-     17,
-     648,
-     87,
-     0
-    ],
-    [
-     "#GQGY8RUC8",
-     "iDraxo",
-     17,
-     1914,
-     363,
-     530
-    ],
-    [
-     "#92VCR9LU0",
-     "M R A",
-     17,
-     966,
-     2760,
-     134
-    ],
-    [
-     "#Q90RPUQV9",
-     "seint sizuqa",
-     18,
-     271,
-     410,
-     99
-    ],
-    [
-     "#LJLPV89UJ",
-     "GRIM REAPER--",
-     16,
-     393,
-     1143,
-     359
-    ],
-    [
-     "#GQLYQ90L0",
-     "iya",
-     15,
-     847,
-     0,
-     34
-    ],
-    [
-     "#8GQRCY0G0",
-     "R-1Az",
-     15,
-     820,
-     48,
-     522
-    ],
-    [
-     "#P20YU2PCL",
-     "Shogun125",
-     16,
-     169,
-     67,
-     11
-    ],
-    [
-     "#2JC8LL2YG",
-     "Noob Baru",
-     16,
-     1105,
-     433,
-     100
-    ],
-    [
-     "#L0V9QVRR0",
-     "Do'a Ibu",
-     16,
-     0,
-     0,
-     0
-    ],
-    [
-     "#GLGG8YJVV",
-     "CrownDisini",
-     17,
-     1305,
-     699,
-     0
-    ],
-    [
-     "#GG0P929GL",
-     "Bayanganmu",
-     17,
-     531,
-     492,
-     69
-    ],
-    [
-     "#9YY2GCU28",
-     "M R A",
-     15,
-     306,
-     1235,
-     0
-    ],
-    [
-     "#QQPGPL02P",
-     "Feit4N-QC",
-     15,
-     567,
-     760,
-     366
-    ],
-    [
-     "#82R2229RU",
-     "WhyNot#07",
-     15,
-     611,
-     317,
-     28
-    ],
-    [
-     "#PGGUUULU2",
-     "M R A",
-     16,
-     97,
-     1302,
-     58
-    ],
-    [
-     "#Y22RVPUC8",
-     "Lemon",
-     14,
-     4139,
-     1292,
-     263
-    ],
-    [
-     "#8PUP0Q0JU",
-     "Mrc",
-     13,
-     187,
-     158,
-     28
-    ],
-    [
-     "#8JC0808UQ",
-     "balon",
-     15,
-     0,
-     0,
-     15
-    ],
-    [
-     "#2RJ98J2QP",
-     "Andy Af",
-     14,
-     1347,
-     1731,
-     253
-    ],
-    [
-     "#GCPUPGP8G",
-     "Sudi Yampit 第二",
-     15,
-     97,
-     162,
-     80
-    ],
-    [
-     "#GG0GQV8VG",
-     "Bull forger 303",
-     15,
-     0,
-     0,
-     0
-    ],
-    [
-     "#QR9VQ0P88",
-     "L O T U S",
-     15,
-     0,
-     164,
-     0
-    ],
-    [
-     "#GUPV8JJ02",
-     "Setya",
-     13,
-     477,
-     1145,
-     0
-    ],
-    [
-     "#QPVQR2JVP",
-     "kepin",
-     13,
-     120,
-     1818,
-     146
-    ],
-    [
-     "#Y9GGYJ8U9",
-     "R-2Az",
-     13,
-     104,
-     1925,
-     47
-    ],
-    [
-     "#2G9Q88CY0",
-     "Dirfa Herrera",
-     14,
-     113,
-     682,
-     0
-    ],
-    [
-     "#R2C9CQ2V0",
-     "miquella",
-     13,
-     495,
-     1843,
-     26
-    ],
-    [
-     "#R8RGYVYG9",
-     "IZAMLORD",
-     13,
-     375,
-     1694,
-     182
-    ],
-    [
-     "#92Q0RJ0PC",
-     "Guitar man Amir",
-     13,
-     37,
-     139,
-     0
-    ],
-    [
-     "#99L829P0V",
-     "Dandi DND",
-     12,
-     145,
-     1482,
-     279
-    ],
-    [
-     "#V9U29VQR",
-     "AZKA BM",
-     13,
-     214,
-     0,
-     114
-    ],
-    [
-     "#R2G89P8PY",
-     "Z E R O",
-     11,
-     74,
-     739,
-     79
-    ],
-    [
-     "#G8LU9UGQG",
-     "Yandex",
-     12,
-     18,
-     140,
-     13
-    ],
-    [
-     "#R2QRY2UVR",
-     "IZAMLORD.354",
-     12,
-     109,
-     611,
-     0
-    ],
-    [
-     "#QCYUP0Y0R",
-     "NO PERMATUR COK",
-     12,
-     79,
-     767,
-     35
-    ],
-    [
-     "#RY20UPUUL",
-     "IZAMLORD.23",
-     11,
-     55,
-     806,
-     25
-    ],
-    [
-     "#GRJ2R2CQJ",
-     "-iCangzz",
-     10,
-     1,
-     0,
-     0
-    ]
-   ]
-  },
   {
    "ts": "2026-12-16T01:50:17.202193+00:00",
    "clanTag": "#LJVCL2R2",
@@ -84029,6 +83668,414 @@
      0
     ]
    ]
+  },
+  {
+   "ts": "2026-12-27T13:06:23.108483+00:00",
+   "clanTag": "#LJVCL2R2",
+   "memberCount": 50,
+   "points": 105650,
+   "members_snapshot": [
+    [
+     "#99VR88UU2",
+     "M R A",
+     19,
+     15475,
+     6718,
+     899
+    ],
+    [
+     "#LYP2VCU28",
+     "Mr. Shadow",
+     19,
+     3819,
+     3760,
+     795
+    ],
+    [
+     "#LPQV2UJ",
+     "Sudi Yampit 劉家揚",
+     19,
+     5121,
+     4223,
+     471
+    ],
+    [
+     "#L0PYL0VCL",
+     "Wan.",
+     19,
+     1779,
+     2838,
+     819
+    ],
+    [
+     "#8L8U0RVU2",
+     "天堂YMIR",
+     18,
+     2845,
+     2492,
+     770
+    ],
+    [
+     "#CL2CU8LY",
+     "Trouble_Maker",
+     19,
+     1769,
+     0,
+     757
+    ],
+    [
+     "#G9U8GCGYG",
+     "Crownoside",
+     19,
+     3439,
+     4578,
+     0
+    ],
+    [
+     "#L8UJC808U",
+     "LYRAAA",
+     17,
+     1270,
+     2489,
+     658
+    ],
+    [
+     "#UU02908R",
+     "ivank",
+     17,
+     33,
+     58,
+     412
+    ],
+    [
+     "#R2PYU2QJL",
+     "DEAN®PRO",
+     19,
+     369,
+     394,
+     0
+    ],
+    [
+     "#GQGY8RUC8",
+     "iDraxo",
+     17,
+     3144,
+     648,
+     639
+    ],
+    [
+     "#Q90RPUQV9",
+     "seint sizuqa",
+     18,
+     641,
+     1201,
+     395
+    ],
+    [
+     "#92VCR9LU0",
+     "M R A",
+     17,
+     547,
+     1657,
+     390
+    ],
+    [
+     "#8GQRCY0G0",
+     "R-1Az",
+     15,
+     893,
+     208,
+     483
+    ],
+    [
+     "#QC0VGQJ8G",
+     "Extreme Empire",
+     16,
+     168,
+     0,
+     368
+    ],
+    [
+     "#LJLPV89UJ",
+     "GRIM REAPER--",
+     16,
+     1279,
+     2074,
+     256
+    ],
+    [
+     "#2GJ89Y080",
+     "Azkar Bakugan™",
+     19,
+     628,
+     824,
+     0
+    ],
+    [
+     "#LYGGQQ2G2",
+     "Domz",
+     15,
+     67,
+     567,
+     416
+    ],
+    [
+     "#P20YU2PCL",
+     "Shogun125",
+     16,
+     343,
+     259,
+     497
+    ],
+    [
+     "#L00GCC898",
+     "Noctiss",
+     17,
+     10,
+     0,
+     139
+    ],
+    [
+     "#GG0P929GL",
+     "Bayanganmu",
+     17,
+     1181,
+     816,
+     519
+    ],
+    [
+     "#9YY2GCU28",
+     "M R A",
+     15,
+     322,
+     591,
+     384
+    ],
+    [
+     "#GLGG8YJVV",
+     "CrownDisini",
+     17,
+     3547,
+     1746,
+     0
+    ],
+    [
+     "#8U0V2RV8",
+     "Fire Fist",
+     17,
+     139,
+     1174,
+     0
+    ],
+    [
+     "#QQPGPL02P",
+     "Feit4N-QC",
+     15,
+     960,
+     925,
+     537
+    ],
+    [
+     "#LL8QVLQPL",
+     "RIOINUL",
+     16,
+     149,
+     262,
+     521
+    ],
+    [
+     "#90QJ8QYCV",
+     "Shanks",
+     15,
+     239,
+     1298,
+     478
+    ],
+    [
+     "#Q9QYR99GU",
+     "DF • DOMZ 2",
+     15,
+     133,
+     325,
+     519
+    ],
+    [
+     "#Y22RVPUC8",
+     "Lemon",
+     15,
+     5480,
+     2265,
+     510
+    ],
+    [
+     "#PGGUUULU2",
+     "M R A",
+     16,
+     70,
+     331,
+     94
+    ],
+    [
+     "#8JC0808UQ",
+     "balon",
+     15,
+     124,
+     0,
+     86
+    ],
+    [
+     "#2RJ98J2QP",
+     "Andy Af",
+     14,
+     2053,
+     1881,
+     639
+    ],
+    [
+     "#8PUP0Q0JU",
+     "Mrc",
+     14,
+     381,
+     282,
+     208
+    ],
+    [
+     "#GUPV8JJ02",
+     "Setya",
+     13,
+     611,
+     1575,
+     0
+    ],
+    [
+     "#Y9GGYJ8U9",
+     "R-2Az",
+     13,
+     248,
+     921,
+     389
+    ],
+    [
+     "#GCPUPGP8G",
+     "Sudi Yampit 第二",
+     15,
+     219,
+     162,
+     0
+    ],
+    [
+     "#QR9VQ0P88",
+     "L O T U S",
+     15,
+     0,
+     0,
+     0
+    ],
+    [
+     "#QPVQR2JVP",
+     "kepin",
+     13,
+     304,
+     2666,
+     357
+    ],
+    [
+     "#R2C9CQ2V0",
+     "miquella",
+     13,
+     827,
+     2489,
+     312
+    ],
+    [
+     "#2G9Q88CY0",
+     "Dirfa Herrera",
+     14,
+     199,
+     1422,
+     0
+    ],
+    [
+     "#R8RGYVYG9",
+     "IZAMLORD",
+     13,
+     702,
+     2405,
+     347
+    ],
+    [
+     "#99L829P0V",
+     "Dandi DND",
+     13,
+     225,
+     2134,
+     411
+    ],
+    [
+     "#92Q0RJ0PC",
+     "Guitar man Amir",
+     13,
+     39,
+     139,
+     0
+    ],
+    [
+     "#QL9R98L9G",
+     "DF • DOMZ 3",
+     12,
+     66,
+     430,
+     367
+    ],
+    [
+     "#R2QRY2UVR",
+     "IZAMLORD.354",
+     12,
+     77,
+     933,
+     339
+    ],
+    [
+     "#R2G89P8PY",
+     "Z E R O",
+     12,
+     93,
+     2113,
+     265
+    ],
+    [
+     "#G8LU9UGQG",
+     "Yandex",
+     12,
+     125,
+     212,
+     148
+    ],
+    [
+     "#RY20UPUUL",
+     "IZAMLORD.23",
+     11,
+     2,
+     729,
+     347
+    ],
+    [
+     "#QCYUP0Y0R",
+     "NO PERMATUR COK",
+     12,
+     79,
+     1124,
+     77
+    ],
+    [
+     "#GG0GQV8VG",
+     "Bull forger 303",
+     15,
+     0,
+     0,
+     0
+    ]
+   ]
   }
  ],
  "historySpanHours": {
@@ -84045,235 +84092,17 @@
     "war|20261219T102253.000Z",
     "war|20261221T105524.000Z",
     "war|20261223T103234.000Z",
-    "war|20261225T105115.000Z"
+    "war|20261225T105115.000Z",
+    "war|20261227T124011.000Z"
    ],
-   "pending": {
-    "war": {
-     "id": "war|20261227T124011.000Z",
-     "kind": "war",
-     "end": "20261227T124011.000Z",
-     "opponent": "Home",
-     "members": [
-      {
-       "tag": "#LYP2VCU28",
-       "name": "Mr. Shadow",
-       "th": 19,
-       "stars": 4,
-       "attacks": 2
-      },
-      {
-       "tag": "#CL2CU8LY",
-       "name": "Trouble_Maker",
-       "th": 19,
-       "stars": 6,
-       "attacks": 2
-      },
-      {
-       "tag": "#G9U8GCGYG",
-       "name": "Crownoside",
-       "th": 19,
-       "stars": 5,
-       "attacks": 2
-      },
-      {
-       "tag": "#L0PYL0VCL",
-       "name": "Wan.",
-       "th": 19,
-       "stars": 0,
-       "attacks": 0
-      },
-      {
-       "tag": "#LPQV2UJ",
-       "name": "Sudi Yampit 劉家揚",
-       "th": 19,
-       "stars": 6,
-       "attacks": 2
-      },
-      {
-       "tag": "#99VR88UU2",
-       "name": "M R A",
-       "th": 19,
-       "stars": 4,
-       "attacks": 2
-      },
-      {
-       "tag": "#Q90RPUQV9",
-       "name": "seint sizuqa",
-       "th": 18,
-       "stars": 0,
-       "attacks": 0
-      },
-      {
-       "tag": "#L8UJC808U",
-       "name": "LYRAAA",
-       "th": 17,
-       "stars": 6,
-       "attacks": 2
-      },
-      {
-       "tag": "#GLGG8YJVV",
-       "name": "CrownDisini",
-       "th": 17,
-       "stars": 5,
-       "attacks": 2
-      },
-      {
-       "tag": "#GG0P929GL",
-       "name": "Bayanganmu",
-       "th": 17,
-       "stars": 4,
-       "attacks": 2
-      },
-      {
-       "tag": "#92VCR9LU0",
-       "name": "M R A",
-       "th": 17,
-       "stars": 3,
-       "attacks": 1
-      },
-      {
-       "tag": "#LYGGQQ2G2",
-       "name": "Domz",
-       "th": 15,
-       "stars": 6,
-       "attacks": 2
-      },
-      {
-       "tag": "#8GQRCY0G0",
-       "name": "R-1Az",
-       "th": 15,
-       "stars": 5,
-       "attacks": 2
-      },
-      {
-       "tag": "#QQPGPL02P",
-       "name": "Feit4N-QC",
-       "th": 15,
-       "stars": 4,
-       "attacks": 2
-      },
-      {
-       "tag": "#LL8QVLQPL",
-       "name": "RIOINUL",
-       "th": 16,
-       "stars": 3,
-       "attacks": 1
-      },
-      {
-       "tag": "#90QJ8QYCV",
-       "name": "Shanks",
-       "th": 15,
-       "stars": 6,
-       "attacks": 2
-      },
-      {
-       "tag": "#9YY2GCU28",
-       "name": "M R A",
-       "th": 15,
-       "stars": 0,
-       "attacks": 0
-      },
-      {
-       "tag": "#Y22RVPUC8",
-       "name": "Lemon",
-       "th": 14,
-       "stars": 5,
-       "attacks": 2
-      },
-      {
-       "tag": "#2RJ98J2QP",
-       "name": "Andy Af",
-       "th": 14,
-       "stars": 4,
-       "attacks": 2
-      },
-      {
-       "tag": "#2G9Q88CY0",
-       "name": "Dirfa Herrera",
-       "th": 14,
-       "stars": 5,
-       "attacks": 2
-      },
-      {
-       "tag": "#PGGUUULU2",
-       "name": "M R A",
-       "th": 16,
-       "stars": 0,
-       "attacks": 0
-      },
-      {
-       "tag": "#QR9VQ0P88",
-       "name": "L O T U S",
-       "th": 15,
-       "stars": 3,
-       "attacks": 1
-      },
-      {
-       "tag": "#8PUP0Q0JU",
-       "name": "Mrc",
-       "th": 14,
-       "stars": 2,
-       "attacks": 1
-      },
-      {
-       "tag": "#GCPUPGP8G",
-       "name": "Sudi Yampit 第二",
-       "th": 15,
-       "stars": 6,
-       "attacks": 2
-      },
-      {
-       "tag": "#Y9GGYJ8U9",
-       "name": "R-2Az",
-       "th": 13,
-       "stars": 2,
-       "attacks": 2
-      },
-      {
-       "tag": "#R8RGYVYG9",
-       "name": "IZAMLORD",
-       "th": 13,
-       "stars": 6,
-       "attacks": 2
-      },
-      {
-       "tag": "#G8LU9UGQG",
-       "name": "Yandex",
-       "th": 12,
-       "stars": 6,
-       "attacks": 2
-      },
-      {
-       "tag": "#R2G89P8PY",
-       "name": "Z E R O",
-       "th": 12,
-       "stars": 3,
-       "attacks": 1
-      },
-      {
-       "tag": "#R2QRY2UVR",
-       "name": "IZAMLORD.354",
-       "th": 12,
-       "stars": 0,
-       "attacks": 0
-      },
-      {
-       "tag": "#RY20UPUUL",
-       "name": "IZAMLORD.23",
-       "th": 11,
-       "stars": 0,
-       "attacks": 0
-      }
-     ]
-    }
-   },
+   "pending": {},
    "players": {
     "#LYP2VCU28": {
      "name": "Mr. Shadow",
      "th": 19,
-     "warStars": 18,
-     "warAttacks": 12,
-     "wars": 6,
+     "warStars": 22,
+     "warAttacks": 14,
+     "wars": 7,
      "cwlStars": 0,
      "donations": 3819,
      "received": 3760,
@@ -84282,9 +84111,9 @@
     "#99VR88UU2": {
      "name": "M R A",
      "th": 19,
-     "warStars": 36,
-     "warAttacks": 12,
-     "wars": 6,
+     "warStars": 40,
+     "warAttacks": 14,
+     "wars": 7,
      "cwlStars": 0,
      "donations": 15475,
      "received": 6718,
@@ -84293,12 +84122,12 @@
     "#LPQV2UJ": {
      "name": "Sudi Yampit 劉家揚",
      "th": 19,
-     "warStars": 36,
-     "warAttacks": 12,
-     "wars": 6,
+     "warStars": 42,
+     "warAttacks": 14,
+     "wars": 7,
      "cwlStars": 0,
      "donations": 5121,
-     "received": 4129,
+     "received": 4223,
      "inClan": true
     },
     "#9UCPCYGR2": {
@@ -84315,9 +84144,9 @@
     "#G9U8GCGYG": {
      "name": "Crownoside",
      "th": 19,
-     "warStars": 29,
-     "warAttacks": 12,
-     "wars": 6,
+     "warStars": 34,
+     "warAttacks": 14,
+     "wars": 7,
      "cwlStars": 0,
      "donations": 3439,
      "received": 4578,
@@ -84328,7 +84157,7 @@
      "th": 19,
      "warStars": 31,
      "warAttacks": 11,
-     "wars": 6,
+     "wars": 7,
      "cwlStars": 0,
      "donations": 1779,
      "received": 2838,
@@ -84359,9 +84188,9 @@
     "#L8UJC808U": {
      "name": "LYRAAA",
      "th": 17,
-     "warStars": 33,
-     "warAttacks": 12,
-     "wars": 6,
+     "warStars": 39,
+     "warAttacks": 14,
+     "wars": 7,
      "cwlStars": 0,
      "donations": 1270,
      "received": 2489,
@@ -84381,20 +84210,20 @@
     "#Q90RPUQV9": {
      "name": "seint sizuqa",
      "th": 18,
-     "warStars": 19,
-     "warAttacks": 8,
-     "wars": 6,
+     "warStars": 20,
+     "warAttacks": 9,
+     "wars": 7,
      "cwlStars": 0,
-     "donations": 591,
-     "received": 1142,
+     "donations": 641,
+     "received": 1201,
      "inClan": true
     },
     "#92VCR9LU0": {
      "name": "M R A",
      "th": 17,
-     "warStars": 35,
-     "warAttacks": 12,
-     "wars": 6,
+     "warStars": 38,
+     "warAttacks": 13,
+     "wars": 7,
      "cwlStars": 0,
      "donations": 547,
      "received": 1657,
@@ -84425,11 +84254,11 @@
     "#8GQRCY0G0": {
      "name": "R-1Az",
      "th": 15,
-     "warStars": 33,
-     "warAttacks": 12,
-     "wars": 6,
+     "warStars": 38,
+     "warAttacks": 14,
+     "wars": 7,
      "cwlStars": 0,
-     "donations": 782,
+     "donations": 893,
      "received": 208,
      "inClan": true
     },
@@ -84469,9 +84298,9 @@
     "#GLGG8YJVV": {
      "name": "CrownDisini",
      "th": 17,
-     "warStars": 30,
-     "warAttacks": 12,
-     "wars": 6,
+     "warStars": 35,
+     "warAttacks": 14,
+     "wars": 7,
      "cwlStars": 0,
      "donations": 3547,
      "received": 1746,
@@ -84482,7 +84311,7 @@
      "th": 15,
      "warStars": 25,
      "warAttacks": 9,
-     "wars": 6,
+     "wars": 7,
      "cwlStars": 0,
      "donations": 322,
      "received": 591,
@@ -84491,9 +84320,9 @@
     "#GG0P929GL": {
      "name": "Bayanganmu",
      "th": 17,
-     "warStars": 35,
-     "warAttacks": 12,
-     "wars": 6,
+     "warStars": 39,
+     "warAttacks": 14,
+     "wars": 7,
      "cwlStars": 0,
      "donations": 1181,
      "received": 816,
@@ -84502,9 +84331,9 @@
     "#QQPGPL02P": {
      "name": "Feit4N-QC",
      "th": 15,
-     "warStars": 23,
-     "warAttacks": 9,
-     "wars": 6,
+     "warStars": 27,
+     "warAttacks": 11,
+     "wars": 7,
      "cwlStars": 0,
      "donations": 960,
      "received": 925,
@@ -84526,7 +84355,7 @@
      "th": 16,
      "warStars": 30,
      "warAttacks": 10,
-     "wars": 6,
+     "wars": 7,
      "cwlStars": 0,
      "donations": 70,
      "received": 331,
@@ -84546,9 +84375,9 @@
     "#8PUP0Q0JU": {
      "name": "Mrc",
      "th": 14,
-     "warStars": 13,
-     "warAttacks": 7,
-     "wars": 5,
+     "warStars": 15,
+     "warAttacks": 8,
+     "wars": 6,
      "cwlStars": 0,
      "donations": 381,
      "received": 282,
@@ -84557,9 +84386,9 @@
     "#Y22RVPUC8": {
      "name": "Lemon",
      "th": 15,
-     "warStars": 22,
-     "warAttacks": 12,
-     "wars": 6,
+     "warStars": 27,
+     "warAttacks": 14,
+     "wars": 7,
      "cwlStars": 0,
      "donations": 5480,
      "received": 2265,
@@ -84568,9 +84397,9 @@
     "#2RJ98J2QP": {
      "name": "Andy Af",
      "th": 14,
-     "warStars": 22,
-     "warAttacks": 12,
-     "wars": 6,
+     "warStars": 26,
+     "warAttacks": 14,
+     "wars": 7,
      "cwlStars": 0,
      "donations": 2053,
      "received": 1881,
@@ -84579,9 +84408,9 @@
     "#GCPUPGP8G": {
      "name": "Sudi Yampit 第二",
      "th": 15,
-     "warStars": 33,
-     "warAttacks": 11,
-     "wars": 6,
+     "warStars": 39,
+     "warAttacks": 13,
+     "wars": 7,
      "cwlStars": 0,
      "donations": 219,
      "received": 162,
@@ -84590,9 +84419,9 @@
     "#QR9VQ0P88": {
      "name": "L O T U S",
      "th": 15,
-     "warStars": 25,
-     "warAttacks": 9,
-     "wars": 6,
+     "warStars": 28,
+     "warAttacks": 10,
+     "wars": 7,
      "cwlStars": 0,
      "donations": 0,
      "received": 0,
@@ -84634,9 +84463,9 @@
     "#2G9Q88CY0": {
      "name": "Dirfa Herrera",
      "th": 14,
-     "warStars": 17,
-     "warAttacks": 7,
-     "wars": 6,
+     "warStars": 22,
+     "warAttacks": 9,
+     "wars": 7,
      "cwlStars": 0,
      "donations": 199,
      "received": 1422,
@@ -84645,9 +84474,9 @@
     "#Y9GGYJ8U9": {
      "name": "R-2Az",
      "th": 13,
-     "warStars": 20,
-     "warAttacks": 12,
-     "wars": 6,
+     "warStars": 22,
+     "warAttacks": 14,
+     "wars": 7,
      "cwlStars": 0,
      "donations": 248,
      "received": 921,
@@ -84678,9 +84507,9 @@
     "#R8RGYVYG9": {
      "name": "IZAMLORD",
      "th": 13,
-     "warStars": 21,
-     "warAttacks": 8,
-     "wars": 5,
+     "warStars": 27,
+     "warAttacks": 10,
+     "wars": 6,
      "cwlStars": 0,
      "donations": 702,
      "received": 2405,
@@ -84713,7 +84542,7 @@
      "th": 12,
      "warStars": 29,
      "warAttacks": 10,
-     "wars": 6,
+     "wars": 7,
      "cwlStars": 0,
      "donations": 77,
      "received": 933,
@@ -84722,9 +84551,9 @@
     "#G8LU9UGQG": {
      "name": "Yandex",
      "th": 12,
-     "warStars": 4,
-     "warAttacks": 2,
-     "wars": 1,
+     "warStars": 10,
+     "warAttacks": 4,
+     "wars": 2,
      "cwlStars": 0,
      "donations": 125,
      "received": 212,
@@ -84733,9 +84562,9 @@
     "#R2G89P8PY": {
      "name": "Z E R O",
      "th": 12,
-     "warStars": 11,
-     "warAttacks": 5,
-     "wars": 6,
+     "warStars": 14,
+     "warAttacks": 6,
+     "wars": 7,
      "cwlStars": 0,
      "donations": 93,
      "received": 2113,
@@ -84757,7 +84586,7 @@
      "th": 11,
      "warStars": 12,
      "warAttacks": 5,
-     "wars": 5,
+     "wars": 6,
      "cwlStars": 0,
      "donations": 2,
      "received": 729,
@@ -84803,7 +84632,7 @@
      "warAttacks": 0,
      "wars": 0,
      "cwlStars": 0,
-     "donations": 618,
+     "donations": 628,
      "received": 824,
      "inClan": true
     },
@@ -85085,9 +84914,9 @@
     "#LYGGQQ2G2": {
      "name": "Domz",
      "th": 15,
-     "warStars": 18,
-     "warAttacks": 6,
-     "wars": 3,
+     "warStars": 24,
+     "warAttacks": 8,
+     "wars": 4,
      "cwlStars": 0,
      "donations": 67,
      "received": 567,
@@ -85162,12 +84991,12 @@
     "#90QJ8QYCV": {
      "name": "Shanks",
      "th": 15,
-     "warStars": 12,
-     "warAttacks": 4,
-     "wars": 2,
+     "warStars": 18,
+     "warAttacks": 6,
+     "wars": 3,
      "cwlStars": 0,
      "donations": 239,
-     "received": 1245,
+     "received": 1298,
      "inClan": true
     },
     "#LR0Y0LCV2": {
@@ -85195,9 +85024,9 @@
     "#LL8QVLQPL": {
      "name": "RIOINUL",
      "th": 16,
-     "warStars": 6,
-     "warAttacks": 2,
-     "wars": 2,
+     "warStars": 9,
+     "warAttacks": 3,
+     "wars": 3,
      "cwlStars": 0,
      "donations": 149,
      "received": 262,
@@ -85228,11 +85057,11 @@
     "#CL2CU8LY": {
      "name": "Trouble_Maker",
      "th": 19,
-     "warStars": 6,
-     "warAttacks": 2,
-     "wars": 1,
+     "warStars": 12,
+     "warAttacks": 4,
+     "wars": 2,
      "cwlStars": 0,
-     "donations": 1734,
+     "donations": 1769,
      "received": 0,
      "inClan": true
     },
@@ -85958,10 +85787,8 @@
      "#R2QRY2UVR",
      "#RY20UPUUL"
     ]
-   }
-  ],
-  "pending": {
-   "war": {
+   },
+   {
     "id": "war|20261227T124011.000Z",
     "kind": "war",
     "end": "20261227T124011.000Z",
@@ -85976,12 +85803,6 @@
       "name": "Wan.",
       "th": 19,
       "pos": 4
-     },
-     {
-      "tag": "#Q90RPUQV9",
-      "name": "seint sizuqa",
-      "th": 18,
-      "pos": 7
      },
      {
       "tag": "#9YY2GCU28",
@@ -86009,6 +85830,12 @@
      }
     ],
     "one": [
+     {
+      "tag": "#Q90RPUQV9",
+      "name": "seint sizuqa",
+      "th": 18,
+      "pos": 7
+     },
      {
       "tag": "#92VCR9LU0",
       "name": "M R A",
@@ -86073,7 +85900,8 @@
      "#RY20UPUUL"
     ]
    }
-  }
+  ],
+  "pending": {}
  },
  "rules": {
   "minDonations": 1,
