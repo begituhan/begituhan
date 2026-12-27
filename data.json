@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T01:19:56.700315+00:00",
+ "generated": "2026-12-27T02:12:25.921464+00:00",
  "clans": {
   "#LJVCL2R2": {
    "tag": "#LJVCL2R2",
@@ -56,7 +56,7 @@
      "name": "Sudi Yampit 劉家揚",
      "role": "admin",
      "th": 19,
-     "trophies": 340,
+     "trophies": 380,
      "donations": 5121,
      "received": 4035,
      "rank": 3,
@@ -762,7 +762,7 @@
  "wars": {
   "#LJVCL2R2": {
    "state": "inWar",
-   "fetched": "2026-12-27T01:19:56.700315+00:00",
+   "fetched": "2026-12-27T02:12:25.921464+00:00",
    "size": 30,
    "perMember": 2,
    "prepStart": "20261225T134011.000Z",
@@ -772,9 +772,9 @@
     "tag": "#LJVCL2R2",
     "name": "BIG COMBAT",
     "level": 18,
-    "stars": 78,
-    "pct": 86.666664,
-    "attacks": 31,
+    "stars": 83,
+    "pct": 92.3,
+    "attacks": 34,
     "badge": "https://api-assets.clashofclans.com/badges/200/CPOBwdCpXBgjvYC5Q315l4LRCIuW-qBjSIFHrLPIikQ.png",
     "members": [
      {
@@ -864,6 +864,12 @@
         "pct": 100,
         "order": 20,
         "defender": "#QJGPUQQGJ"
+       },
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 62,
+        "defender": "#800YYQGLU"
        }
       ],
       "best": {
@@ -1141,6 +1147,12 @@
         "pct": 100,
         "order": 58,
         "defender": "#R0Q82J92P"
+       },
+       {
+        "stars": 2,
+        "pct": 69,
+        "order": 61,
+        "defender": "#G0CLC0VG2"
        }
       ],
       "best": {
@@ -1161,6 +1173,12 @@
         "pct": 100,
         "order": 51,
         "defender": "#GVL9L8CQ0"
+       },
+       {
+        "stars": 1,
+        "pct": 96,
+        "order": 63,
+        "defender": "#G0CLC0VG2"
        }
       ],
       "best": {
@@ -1694,7 +1712,7 @@
       "name": "NEVERMORE",
       "th": 17,
       "pos": 17,
-      "defended": 0,
+      "defended": 1,
       "attacks": [
        {
         "stars": 3,
@@ -1709,7 +1727,11 @@
         "defender": "#8GQRCY0G0"
        }
       ],
-      "best": null
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#LPQV2UJ"
+      }
      },
      {
       "tag": "#GCRVV9RYR",
@@ -1768,7 +1790,7 @@
       "name": "Ye' Thway",
       "th": 14,
       "pos": 21,
-      "defended": 0,
+      "defended": 2,
       "attacks": [
        {
         "stars": 3,
@@ -1783,7 +1805,11 @@
         "defender": "#R2QRY2UVR"
        }
       ],
-      "best": null
+      "best": {
+       "stars": 2,
+       "pct": 69,
+       "attacker": "#Y22RVPUC8"
+      }
      },
      {
       "tag": "#L80YVCVY2",
@@ -83444,8 +83470,8 @@
        "tag": "#LPQV2UJ",
        "name": "Sudi Yampit 劉家揚",
        "th": 19,
-       "stars": 3,
-       "attacks": 1
+       "stars": 6,
+       "attacks": 2
       },
       {
        "tag": "#99VR88UU2",
@@ -83535,15 +83561,15 @@
        "tag": "#Y22RVPUC8",
        "name": "Lemon",
        "th": 14,
-       "stars": 3,
-       "attacks": 1
+       "stars": 5,
+       "attacks": 2
       },
       {
        "tag": "#2RJ98J2QP",
        "name": "Andy Af",
        "th": 14,
-       "stars": 3,
-       "attacks": 1
+       "stars": 4,
+       "attacks": 2
       },
       {
        "tag": "#2G9Q88CY0",
@@ -85313,7 +85339,7 @@
     "kind": "war",
     "end": "20261227T124011.000Z",
     "opponent": "Home",
-    "usStars": 78,
+    "usStars": 83,
     "themStars": 81,
     "size": 30,
     "perMember": 2,
@@ -85393,12 +85419,6 @@
       "pos": 3
      },
      {
-      "tag": "#LPQV2UJ",
-      "name": "Sudi Yampit 劉家揚",
-      "th": 19,
-      "pos": 5
-     },
-     {
       "tag": "#92VCR9LU0",
       "name": "M R A",
       "th": 17,
@@ -85409,18 +85429,6 @@
       "name": "Feit4N-QC",
       "th": 15,
       "pos": 14
-     },
-     {
-      "tag": "#Y22RVPUC8",
-      "name": "Lemon",
-      "th": 14,
-      "pos": 18
-     },
-     {
-      "tag": "#2RJ98J2QP",
-      "name": "Andy Af",
-      "th": 14,
-      "pos": 19
      },
      {
       "tag": "#QR9VQ0P88",
