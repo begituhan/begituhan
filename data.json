@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T23:39:33.163131+00:00",
+ "generated": "2026-12-27T00:11:19.010525+00:00",
  "clans": {
   "#LJVCL2R2": {
    "tag": "#LJVCL2R2",
@@ -43,7 +43,7 @@
      "th": 19,
      "trophies": 777,
      "donations": 3721,
-     "received": 3703,
+     "received": 3758,
      "rank": 2,
      "capitalContributions": 0,
      "league": "Unranked",
@@ -222,7 +222,7 @@
      "role": "member",
      "th": 15,
      "trophies": 483,
-     "donations": 574,
+     "donations": 629,
      "received": 125,
      "rank": 14,
      "capitalContributions": 0,
@@ -762,7 +762,7 @@
  "wars": {
   "#LJVCL2R2": {
    "state": "inWar",
-   "fetched": "2026-12-26T23:39:33.163131+00:00",
+   "fetched": "2026-12-27T00:11:19.010525+00:00",
    "size": 30,
    "perMember": 2,
    "prepStart": "20261225T134011.000Z",
@@ -1066,7 +1066,7 @@
       "name": "Feit4N-QC",
       "th": 15,
       "pos": 14,
-      "defended": 0,
+      "defended": 1,
       "attacks": [
        {
         "stars": 3,
@@ -1075,16 +1075,24 @@
         "defender": "#GUPVRURCJ"
        }
       ],
-      "best": null
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#2QUQUUJUY"
+      }
      },
      {
       "tag": "#LL8QVLQPL",
       "name": "RIOINUL",
       "th": 16,
       "pos": 15,
-      "defended": 0,
+      "defended": 1,
       "attacks": [],
-      "best": null
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#2QUQUUJUY"
+      }
      },
      {
       "tag": "#90QJ8QYCV",
@@ -1363,9 +1371,9 @@
     "tag": "#2Q0908Q9Q",
     "name": "Home",
     "level": 11,
-    "stars": 75,
-    "pct": 84.23333,
-    "attacks": 27,
+    "stars": 81,
+    "pct": 90.9,
+    "attacks": 29,
     "badge": "https://api-assets.clashofclans.com/badges/200/qVGpMWSNy_hnxbDR-oqVs4H2QT91YeHp96TYDC97V24.png",
     "members": [
      {
@@ -1472,7 +1480,20 @@
       "th": 19,
       "pos": 6,
       "defended": 1,
-      "attacks": [],
+      "attacks": [
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 59,
+        "defender": "#QQPGPL02P"
+       },
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 60,
+        "defender": "#LL8QVLQPL"
+       }
+      ],
       "best": {
        "stars": 3,
        "pct": 100,
@@ -4163,10 +4184,6 @@
    ],
    "changes": [
     {
-     "ts": "2026-12-20T21:29:55.953389+00:00",
-     "text": "DON: El darat 0 -> 78 (+78)"
-    },
-    {
      "ts": "2026-12-20T22:18:52.885475+00:00",
      "text": "DON: M R A 0 -> 32 (+32)"
     },
@@ -5361,6 +5378,10 @@
     {
      "ts": "2026-12-26T23:07:06.149592+00:00",
      "text": "DON: R-1Az 491 -> 574 (+83)"
+    },
+    {
+     "ts": "2026-12-27T00:11:19.010525+00:00",
+     "text": "DON: R-1Az 574 -> 629 (+55)"
     }
    ],
    "warlogTried": true
@@ -83581,7 +83602,7 @@
      "wars": 6,
      "cwlStars": 0,
      "donations": 3721,
-     "received": 3703,
+     "received": 3758,
      "inClan": true
     },
     "#99VR88UU2": {
@@ -83734,7 +83755,7 @@
      "warAttacks": 12,
      "wars": 6,
      "cwlStars": 0,
-     "donations": 574,
+     "donations": 629,
      "received": 125,
      "inClan": true
     },
@@ -85261,7 +85282,7 @@
     "end": "20261227T124011.000Z",
     "opponent": "Home",
     "usStars": 78,
-    "themStars": 75,
+    "themStars": 81,
     "size": 30,
     "perMember": 2,
     "zero": [
