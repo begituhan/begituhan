@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T04:41:58.594952+00:00",
+ "generated": "2026-12-27T05:28:29.767019+00:00",
  "clans": {
   "#LJVCL2R2": {
    "tag": "#LJVCL2R2",
@@ -58,7 +58,7 @@
      "th": 19,
      "trophies": 439,
      "donations": 5121,
-     "received": 4089,
+     "received": 4119,
      "rank": 3,
      "capitalContributions": 0,
      "league": "Titan League I",
@@ -102,7 +102,7 @@
      "role": "admin",
      "th": 19,
      "trophies": 757,
-     "donations": 1644,
+     "donations": 1704,
      "received": 0,
      "rank": 6,
      "capitalContributions": 0,
@@ -222,7 +222,7 @@
      "role": "member",
      "th": 15,
      "trophies": 483,
-     "donations": 659,
+     "donations": 712,
      "received": 208,
      "rank": 14,
      "capitalContributions": 0,
@@ -403,7 +403,7 @@
      "th": 15,
      "trophies": 478,
      "donations": 239,
-     "received": 1082,
+     "received": 1165,
      "rank": 26,
      "capitalContributions": 0,
      "league": "Unranked",
@@ -762,7 +762,7 @@
  "wars": {
   "#LJVCL2R2": {
    "state": "inWar",
-   "fetched": "2026-12-27T04:41:58.594952+00:00",
+   "fetched": "2026-12-27T05:28:29.767019+00:00",
    "size": 30,
    "perMember": 2,
    "prepStart": "20261225T134011.000Z",
@@ -2036,8 +2036,8 @@
    "end": "20261228T070000.000Z",
    "totalLoot": null,
    "raidsCompleted": 8,
-   "totalAttacks": 177,
-   "districtsDestroyed": 67,
+   "totalAttacks": 184,
+   "districtsDestroyed": 70,
    "members": [
     {
      "tag": "#QQQ0LR9C9",
@@ -2089,6 +2089,13 @@
      "looted": 22035
     },
     {
+     "tag": "#8JC0808UQ",
+     "name": "balon",
+     "attacks": 6,
+     "limit": 6,
+     "looted": 21950
+    },
+    {
      "tag": "#2RJ98J2QP",
      "name": "Andy Af",
      "attacks": 6,
@@ -2105,9 +2112,9 @@
     {
      "tag": "#Q9QYR99GU",
      "name": "DF • DOMZ 2",
-     "attacks": 3,
+     "attacks": 4,
      "limit": 6,
-     "looted": 10464
+     "looted": 14016
     },
     {
      "tag": "#PGGUUULU2",
@@ -4043,6 +4050,13 @@
       "looted": 22035
      },
      {
+      "tag": "#8JC0808UQ",
+      "name": "balon",
+      "attacks": 6,
+      "limit": 6,
+      "looted": 21950
+     },
+     {
       "tag": "#2RJ98J2QP",
       "name": "Andy Af",
       "attacks": 6,
@@ -4059,9 +4073,9 @@
      {
       "tag": "#Q9QYR99GU",
       "name": "DF • DOMZ 2",
-      "attacks": 3,
+      "attacks": 4,
       "limit": 6,
-      "looted": 10464
+      "looted": 14016
      },
      {
       "tag": "#PGGUUULU2",
@@ -4268,14 +4282,6 @@
     ]
    ],
    "changes": [
-    {
-     "ts": "2026-12-20T23:02:51.923616+00:00",
-     "text": "DON: M R A 32 -> 142 (+110)"
-    },
-    {
-     "ts": "2026-12-20T23:02:51.923616+00:00",
-     "text": "DON: balon 30 -> 60 (+30)"
-    },
     {
      "ts": "2026-12-20T23:44:12.098560+00:00",
      "text": "DON: Noob Baru 1398 -> 1465 (+67)"
@@ -5467,6 +5473,14 @@
     {
      "ts": "2026-12-27T04:41:58.594952+00:00",
      "text": "DON: R-1Az 629 -> 659 (+30)"
+    },
+    {
+     "ts": "2026-12-27T05:28:29.767019+00:00",
+     "text": "DON: Trouble_Maker 1644 -> 1704 (+60)"
+    },
+    {
+     "ts": "2026-12-27T05:28:29.767019+00:00",
+     "text": "DON: R-1Az 659 -> 712 (+53)"
     }
    ],
    "warlogTried": true
@@ -83821,7 +83835,7 @@
      "wars": 6,
      "cwlStars": 0,
      "donations": 5121,
-     "received": 4089,
+     "received": 4119,
      "inClan": true
     },
     "#9UCPCYGR2": {
@@ -83952,7 +83966,7 @@
      "warAttacks": 12,
      "wars": 6,
      "cwlStars": 0,
-     "donations": 659,
+     "donations": 712,
      "received": 208,
      "inClan": true
     },
@@ -84690,7 +84704,7 @@
      "wars": 2,
      "cwlStars": 0,
      "donations": 239,
-     "received": 1082,
+     "received": 1165,
      "inClan": true
     },
     "#LR0Y0LCV2": {
@@ -84755,7 +84769,7 @@
      "warAttacks": 2,
      "wars": 1,
      "cwlStars": 0,
-     "donations": 1644,
+     "donations": 1704,
      "received": 0,
      "inClan": true
     },
