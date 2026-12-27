@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T03:03:05.252278+00:00",
+ "generated": "2026-12-27T03:53:04.872957+00:00",
  "clans": {
   "#LJVCL2R2": {
    "tag": "#LJVCL2R2",
@@ -566,7 +566,7 @@
      "name": "kepin",
      "role": "admin",
      "th": 13,
-     "trophies": 317,
+     "trophies": 357,
      "donations": 304,
      "received": 2666,
      "rank": 37,
@@ -762,7 +762,7 @@
  "wars": {
   "#LJVCL2R2": {
    "state": "inWar",
-   "fetched": "2026-12-27T03:03:05.252278+00:00",
+   "fetched": "2026-12-27T03:53:04.872957+00:00",
    "size": 30,
    "perMember": 2,
    "prepStart": "20261225T134011.000Z",
@@ -1148,7 +1148,7 @@
       "name": "Lemon",
       "th": 14,
       "pos": 18,
-      "defended": 1,
+      "defended": 2,
       "attacks": [
        {
         "stars": 3,
@@ -1164,9 +1164,9 @@
        }
       ],
       "best": {
-       "stars": 2,
-       "pct": 82,
-       "attacker": "#QQ2CRQJUV"
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#GCRVV9RYR"
       }
      },
      {
@@ -1174,7 +1174,7 @@
       "name": "Andy Af",
       "th": 14,
       "pos": 19,
-      "defended": 1,
+      "defended": 2,
       "attacks": [
        {
         "stars": 3,
@@ -1190,9 +1190,9 @@
        }
       ],
       "best": {
-       "stars": 2,
-       "pct": 59,
-       "attacker": "#QQ2CRQJUV"
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#GCRVV9RYR"
       }
      },
      {
@@ -1370,7 +1370,7 @@
       "name": "IZAMLORD.354",
       "th": 12,
       "pos": 29,
-      "defended": 1,
+      "defended": 2,
       "attacks": [],
       "best": {
        "stars": 3,
@@ -1383,7 +1383,7 @@
       "name": "IZAMLORD.23",
       "th": 11,
       "pos": 30,
-      "defended": 1,
+      "defended": 2,
       "attacks": [],
       "best": {
        "stars": 3,
@@ -1397,9 +1397,9 @@
     "tag": "#2Q0908Q9Q",
     "name": "Home",
     "level": 11,
-    "stars": 88,
-    "pct": 98.03333,
-    "attacks": 32,
+    "stars": 90,
+    "pct": 100.0,
+    "attacks": 36,
     "badge": "https://api-assets.clashofclans.com/badges/200/qVGpMWSNy_hnxbDR-oqVs4H2QT91YeHp96TYDC97V24.png",
     "members": [
      {
@@ -1766,7 +1766,20 @@
       "th": 15,
       "pos": 18,
       "defended": 1,
-      "attacks": [],
+      "attacks": [
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 67,
+        "defender": "#Y22RVPUC8"
+       },
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 68,
+        "defender": "#2RJ98J2QP"
+       }
+      ],
       "best": {
        "stars": 3,
        "pct": 100,
@@ -1986,7 +1999,20 @@
       "th": 12,
       "pos": 30,
       "defended": 1,
-      "attacks": [],
+      "attacks": [
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 69,
+        "defender": "#RY20UPUUL"
+       },
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 70,
+        "defender": "#R2QRY2UVR"
+       }
+      ],
       "best": {
        "stars": 3,
        "pct": 100,
@@ -85407,7 +85433,7 @@
     "end": "20261227T124011.000Z",
     "opponent": "Home",
     "usStars": 83,
-    "themStars": 88,
+    "themStars": 90,
     "size": 30,
     "perMember": 2,
     "zero": [
