@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T20:44:14.019342+00:00",
+ "generated": "2026-12-28T21:24:39.587615+00:00",
  "clans": {
   "#LJVCL2R2": {
    "tag": "#LJVCL2R2",
@@ -22,13 +22,13 @@
    "badge": "https://api-assets.clashofclans.com/badges/200/CPOBwdCpXBgjvYC5Q315l4LRCIuW-qBjSIFHrLPIikQ.png",
    "memberList": [
     {
-     "tag": "#99VR88UU2",
-     "name": "M R A",
-     "role": "leader",
+     "tag": "#LYP2VCU28",
+     "name": "Mr. Shadow",
+     "role": "admin",
      "th": 19,
-     "trophies": 30,
-     "donations": 374,
-     "received": 186,
+     "trophies": 39,
+     "donations": 0,
+     "received": 0,
      "rank": 1,
      "capitalContributions": 0,
      "league": "Unranked",
@@ -37,13 +37,13 @@
      "leagueTierIcon": "https://api-assets.clashofclans.com/leaguetiers/125/BvEu_UE53UzADvTRiU9AdyOrlvb1RqvBmMau_uX6xm0.png"
     },
     {
-     "tag": "#LYP2VCU28",
-     "name": "Mr. Shadow",
-     "role": "admin",
+     "tag": "#99VR88UU2",
+     "name": "M R A",
+     "role": "leader",
      "th": 19,
-     "trophies": 13,
-     "donations": 0,
-     "received": 0,
+     "trophies": 30,
+     "donations": 374,
+     "received": 186,
      "rank": 2,
      "capitalContributions": 0,
      "league": "Unranked",
@@ -236,8 +236,8 @@
      "name": "Shogun125",
      "role": "member",
      "th": 16,
-     "trophies": 0,
-     "donations": 0,
+     "trophies": 65,
+     "donations": 10,
      "received": 0,
      "rank": 15,
      "capitalContributions": 0,
@@ -598,7 +598,7 @@
      "th": 13,
      "trophies": 0,
      "donations": 0,
-     "received": 77,
+     "received": 87,
      "rank": 39,
      "capitalContributions": 0,
      "league": "Unranked",
@@ -732,7 +732,7 @@
  "wars": {
   "#LJVCL2R2": {
    "state": "inWar",
-   "fetched": "2026-12-28T20:44:14.019342+00:00",
+   "fetched": "2026-12-28T21:24:39.587615+00:00",
    "size": 35,
    "perMember": 2,
    "prepStart": "20261227T135416.000Z",
@@ -742,9 +742,9 @@
     "tag": "#LJVCL2R2",
     "name": "BIG COMBAT",
     "level": 18,
-    "stars": 69,
-    "pct": 66.02857,
-    "attacks": 30,
+    "stars": 78,
+    "pct": 74.6,
+    "attacks": 33,
     "badge": "https://api-assets.clashofclans.com/badges/200/CPOBwdCpXBgjvYC5Q315l4LRCIuW-qBjSIFHrLPIikQ.png",
     "members": [
      {
@@ -765,7 +765,7 @@
       "name": "Trouble_Maker",
       "th": 19,
       "pos": 2,
-      "defended": 0,
+      "defended": 1,
       "attacks": [
        {
         "stars": 1,
@@ -780,7 +780,11 @@
         "defender": "#20G88QYCY"
        }
       ],
-      "best": null
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#20G88QYCY"
+      }
      },
      {
       "tag": "#G9U8GCGYG",
@@ -1002,7 +1006,20 @@
       "th": 16,
       "pos": 15,
       "defended": 1,
-      "attacks": [],
+      "attacks": [
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 60,
+        "defender": "#90UR8YQLJ"
+       },
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 61,
+        "defender": "#2CGPYJPJ"
+       }
+      ],
       "best": {
        "stars": 2,
        "pct": 94,
@@ -1014,7 +1031,7 @@
       "name": "Domz",
       "th": 15,
       "pos": 16,
-      "defended": 0,
+      "defended": 1,
       "attacks": [
        {
         "stars": 3,
@@ -1029,14 +1046,18 @@
         "defender": "#9CLLC0PP"
        }
       ],
-      "best": null
+      "best": {
+       "stars": 1,
+       "pct": 93,
+       "attacker": "#GJ2RQVJRR"
+      }
      },
      {
       "tag": "#8GQRCY0G0",
       "name": "R-1Az",
       "th": 15,
       "pos": 17,
-      "defended": 0,
+      "defended": 1,
       "attacks": [
        {
         "stars": 1,
@@ -1051,7 +1072,11 @@
         "defender": "#P2UVQCLGQ"
        }
       ],
-      "best": null
+      "best": {
+       "stars": 2,
+       "pct": 92,
+       "attacker": "#GJ2RQVJRR"
+      }
      },
      {
       "tag": "#QQPGPL02P",
@@ -1309,7 +1334,14 @@
       "th": 13,
       "pos": 32,
       "defended": 1,
-      "attacks": [],
+      "attacks": [
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 64,
+        "defender": "#9QY00V8JR"
+       }
+      ],
       "best": {
        "stars": 3,
        "pct": 100,
@@ -1368,9 +1400,9 @@
     "tag": "#YGUQG8QY",
     "name": "BrazilianElite™",
     "level": 15,
-    "stars": 72,
-    "pct": 71.057144,
-    "attacks": 29,
+    "stars": 78,
+    "pct": 79.2,
+    "attacks": 32,
     "badge": "https://api-assets.clashofclans.com/badges/200/Sik9pXZvsqQ7Cw5jkpnv8ZZt-Di6pKYNnES8-141_vo.png",
     "members": [
      {
@@ -1379,7 +1411,14 @@
       "th": 19,
       "pos": 1,
       "defended": 1,
-      "attacks": [],
+      "attacks": [
+       {
+        "stars": 3,
+        "pct": 100,
+        "order": 62,
+        "defender": "#CL2CU8LY"
+       }
+      ],
       "best": {
        "stars": 2,
        "pct": 64,
@@ -1509,9 +1548,13 @@
       "name": "Axl_Hawk",
       "th": 18,
       "pos": 9,
-      "defended": 0,
+      "defended": 1,
       "attacks": [],
-      "best": null
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#P20YU2PCL"
+      }
      },
      {
       "tag": "#YJPU2J0PC",
@@ -1610,7 +1653,20 @@
       "th": 16,
       "pos": 15,
       "defended": 1,
-      "attacks": [],
+      "attacks": [
+       {
+        "stars": 1,
+        "pct": 93,
+        "order": 63,
+        "defender": "#LYGGQQ2G2"
+       },
+       {
+        "stars": 2,
+        "pct": 92,
+        "order": 65,
+        "defender": "#8GQRCY0G0"
+       }
+      ],
       "best": {
        "stars": 3,
        "pct": 100,
@@ -1635,9 +1691,13 @@
       "name": "apocalipse",
       "th": 15,
       "pos": 17,
-      "defended": 0,
+      "defended": 1,
       "attacks": [],
-      "best": null
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#P20YU2PCL"
+      }
      },
      {
       "tag": "#P20RC02Q9",
@@ -1971,9 +2031,13 @@
       "name": "Paulo Figue 2",
       "th": 11,
       "pos": 35,
-      "defended": 0,
+      "defended": 1,
       "attacks": [],
-      "best": null
+      "best": {
+       "stars": 3,
+       "pct": 100,
+       "attacker": "#R8RGYVYG9"
+      }
      }
     ]
    }
@@ -4304,10 +4368,6 @@
    "changes": [
     {
      "ts": "2026-12-23T08:06:50.659686+00:00",
-     "text": "DON: R-1Az 707 -> 804 (+97)"
-    },
-    {
-     "ts": "2026-12-23T08:06:50.659686+00:00",
      "text": "DON: CrownDisini 2867 -> 2897 (+30)"
     },
     {
@@ -5501,6 +5561,10 @@
     {
      "ts": "2026-12-28T20:44:14.019342+00:00",
      "text": "DON: Crownoside 250 -> 272 (+22)"
+    },
+    {
+     "ts": "2026-12-28T21:24:39.587615+00:00",
+     "text": "DON: Shogun125 0 -> 10 (+10)"
     }
    ],
    "warlogTried": true
@@ -84858,8 +84922,8 @@
        "tag": "#P20YU2PCL",
        "name": "Shogun125",
        "th": 16,
-       "stars": 0,
-       "attacks": 0
+       "stars": 6,
+       "attacks": 2
       },
       {
        "tag": "#LYGGQQ2G2",
@@ -84977,8 +85041,8 @@
        "tag": "#R8RGYVYG9",
        "name": "IZAMLORD",
        "th": 13,
-       "stars": 0,
-       "attacks": 0
+       "stars": 3,
+       "attacks": 1
       },
       {
        "tag": "#R2C9CQ2V0",
@@ -85199,7 +85263,7 @@
      "warAttacks": 0,
      "wars": 0,
      "cwlStars": 0,
-     "donations": 0,
+     "donations": 10,
      "received": 0,
      "inClan": true
     },
@@ -85453,7 +85517,7 @@
      "wars": 0,
      "cwlStars": 0,
      "donations": 0,
-     "received": 77,
+     "received": 87,
      "inClan": true
     },
     "#99L829P0V": {
@@ -87383,8 +87447,8 @@
     "kind": "war",
     "end": "20261229T125416.000Z",
     "opponent": "BrazilianElite™",
-    "usStars": 69,
-    "themStars": 72,
+    "usStars": 78,
+    "themStars": 78,
     "size": 35,
     "perMember": 2,
     "zero": [
@@ -87417,12 +87481,6 @@
       "name": "M R A",
       "th": 17,
       "pos": 14
-     },
-     {
-      "tag": "#P20YU2PCL",
-      "name": "Shogun125",
-      "th": 16,
-      "pos": 15
      },
      {
       "tag": "#LL8QVLQPL",
@@ -87459,12 +87517,6 @@
       "name": "R-2Az",
       "th": 13,
       "pos": 31
-     },
-     {
-      "tag": "#R8RGYVYG9",
-      "name": "IZAMLORD",
-      "th": 13,
-      "pos": 32
      },
      {
       "tag": "#R2C9CQ2V0",
@@ -87533,6 +87585,12 @@
       "name": "Setya",
       "th": 13,
       "pos": 29
+     },
+     {
+      "tag": "#R8RGYVYG9",
+      "name": "IZAMLORD",
+      "th": 13,
+      "pos": 32
      },
      {
       "tag": "#G8LU9UGQG",
